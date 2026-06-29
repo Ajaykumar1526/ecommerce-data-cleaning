@@ -1,0 +1,1561 @@
+order_id,customer_name,email,order_date,product_category,product_name,quantity,unit_price,total_amount,payment_method,country,customer_age,rating,discount_percent
+ORD10432,Priya Singh,priya432@example.com,,Clothing,Hoodie,6,$464.29,2785.74,credit card,Australia,22.0,5.0,7.0
+ORD11026,Anjali Reddy,anjali1026@example.com,2024-04-16,Beuty,Sunscreen,1,83.17,83.17,credit card,Germany,44.0,2.0,16.1
+ORD10354,Meena Reddy,meena354@example.com,14-Apr-2024,Sports & Outdoors,Dumbbell Set,9,290.86,2617.74,Net Banking,usa,66.0,1.0,23.0
+ORD10669,Manoj Menon,manoj669@example.com,11/11/2024,HOME & KITCHEN,Non-stick Pan,9,385.88,3472.92,UPI ,United Kingdom,57.0,3.0,20.9
+ORD10643,Ravi Pillai,ravi643@example.com,01-14-2024,Cloths,Running Shorts,6,383.71,2302.26,Credit Card,usa,47.0,1.0,13.1
+ORD10244,Arun Iyer,arun244@example.com,18-Feb-2024,Sports & Outdoors,Cricket Bat,,104.15,,Cash on Delivery,usa,26.0,,9.0
+ORD10059,,,20-Feb-2024,CLOTHING,Hoodie,8,469.59,3756.72,COD,United States,18.0,5.0,18.3
+ORD10598,Divya Menon,divya598@example.com,08-07-2024,sports & outdoors,Football,-10,383.59,-3835.9,UPI ,india,18.0,3.0,16.8
+ORD10237,Divya Pillai,divya237@example.com,25/02/2024,Cloths,Cotton T-Shirt,8,21.51,172.08,COD,usa,58.0,1.0,11.4
+ORD10500,Divya Singh,divya500@example.com,01-Jul-2023,beauty,Face Wash,4,409.68,1638.72,,usa,35.0,1.0,2.6
+ORD10030,Rahul Nair,rahul30@example.com,,Sports,Yoga Mat,8,430.77,3446.16,,india,25.0,3.0,28.2
+ORD10352,Suresh Reddy,suresh352@example.com,2023-10-03,GROCERY,Honey,6,$317.36,1904.16,Net Banking,Canada,40.0,3.0,15.1
+ORD11365,Rahul Singh,rahul1365@example.com,07-10-2023,Toy,RC Car,8 units,468.32,3746.56,Cash on Delivery,Australia,33.0,3.0,5.7
+ORD11281,Arun Menon,arun1281@example.com,07-Aug-2024,TOYS,Board Game,6,128.07,768.42,COD,United States,69.0,3.0,10.2
+ORD10836,Vijay Menon,vijay836@example.com,30/06/2024,Home & Kitchen,LED Lamp,10,396.77,3967.7,UPI ,UK,41.0,,1.7
+ORD10303,Manoj Rao,manoj303@example.com,06-07-2024,BOOKS,Biography,2,398.08,796.16,credit card,usa,42.0,3.0,13.5
+ORD10481,Divya Reddy,divya481@example.com,09-Feb-2024,toys,RC Car,3,41.38,124.14,Cash on Delivery,india,,3.0,10.1
+ORD11049,Suresh Singh,suresh1049@example.com,07-Jun-2024,GROCERY,Honey,1,400.06,400.06,UPI,usa,,5.0,20.4
+ORD10259,Priya Rao,priya259@example.com,08-Jan-2023,BOOKS,Biography,8,87.23,697.84,COD,USA,18.0,1.0,1.3
+ORD10518,Manoj Sharma,manoj518@example.com,04-Sep-2024,Sports & Outdoors,Yoga Mat,5,38.63,193.15,Credit Card,USA,,,17.7
+ORD11425,Meena Pillai,,11-Mar-2023,sports & outdoors,Football,8,330.07,2640.56,Credit Card,United Kingdom,49.0,2.0,21.2
+ORD10175,,,07/12/2024,Groceries,Green Tea,9,320.52,2884.68,Cash on Delivery,United Kingdom,59.0,2.0,5.8
+ORD10220,  Arun Gupta  ,arun220@example.com,28/04/2024,Toy,Building Blocks,8,220.93,1767.44,credit card,Australia,26.0,4.0,20.2
+ORD10654,Manoj Nair,manoj654@example.com,11/04/2023,Beuty,Sunscreen,10,75.61,756.1,Cash on Delivery,India,42.0,3.0,27.1
+ORD11388,Anjali Rao,anjali1388@example.com,08/10/2023,GROCERY,Olive Oil,6,259.59,1557.54,Cash on Delivery,India,26.0,-1.0,11.6
+ORD10381,  Arun Pillai  ,arun381@example.com,11-03-2024,Toys,Board Game,7,54.56,381.92,COD,india,46.0,1.0,27.1
+ORD11043,Lakshmi Kumar,lakshmi1043@example.com,28-Dec-2024,Sports & Outdoors,Dumbbell Set,2,$230.33,460.66,UPI,usa,40.0,,11.3
+ORD10275,Aditya Nair,aditya275@example.com,22/05/2024,Home and Kitchen,Non-stick Pan,8,18740.5,149924.0,UPI,Germany,20.0,4.0,3.6
+ORD11263,Arun Menon,arun1263@example.com,2024-07-06,Beuty,Moisturizer,4,486.63,1946.52,Credit Card,usa,69.0,4.0,17.7
+ORD11063,Anjali Gupta,anjali1063@example.com,08-20-2023,ELECTRONICS,Earbuds,2,454.82,909.64,COD,Canada,39.0,3.0,9.3
+ORD11105,  Karthik Reddy  ,karthik1105@example.com,27-Aug-2024,Sports,Dumbbell Set,-2,205.23,-410.46,UPI ,United Kingdom,31.0,1.0,0.4
+ORD10124,Meena Pillai,meena124@example.com,2024-07-18,clothing,Hoodie,8,294.16,2303.28,Net Banking,Canada,35.0,3.0,10.8
+ORD10298,Priya Sharma,priya298@example.com,11-05-2024,Cloths,Jacket,10,109.88,1098.8,credit card,Australia,44.0,6.0,15.2
+ORD10591,Sneha Gupta,sneha591@example.com,2024-07-04,clothing,Denim Jeans,2,375.85,751.7,UPI ,india,49.0,1.0,15.9
+ORD11137,Divya Sharma,divya1137@example.com,10/07/2023,Groceries,Almonds,8,437.56,,Net Banking,United States,51.0,3.0,10.7
+ORD11401,Karthik Singh,karthik1401@example.com,02/03/2023,Sports & Outdoors,Cricket Bat,10,215.03,2150.3,,Germany,35.0,2.0,8.8
+ORD10985,Priya Reddy,,2024-11-05,sports & outdoors,Dumbbell Set,7,41.92,293.44,UPI ,Canada,67.0,,25.2
+ORD11426,Pooja Menon,pooja1426@example.com,2023-09-23,beauty,Moisturizer,8,261.26,2090.08,COD,UK,53.0,,18.5
+ORD10808,Sneha Singh,sneha808@example.com,2023-11-17,home & kitchen,Blender,6,421.9,2531.4,Cash on Delivery,Australia,47.0,4.0,28.3
+ORD10561,Divya Reddy,divya561@example.com,30-Jun-2024,HOME & KITCHEN,Blender,3,417.84,1253.52,credit card,india,62.0,1.0,19.1
+ORD10065,Vijay Iyer,vijay65@example.com,18/11/2024,BOOKS,Self-help Guide,8,280.86,2246.88,credit card,UK,21.0,,24.1
+ORD10141,Meena Nair,,06-13-2024,Home and Kitchen,LED Lamp,8,378.96,3031.68,credit card,india,45.0,4.0,2.4
+ORD10781,,,08-09-2023,Cloths,Denim Jeans,1,171.33,171.33,credit card,usa,52.0,4.0,3.0
+ORD10394,Anjali Sharma,anjali394@example.com,2024-09-20,Electronic,Power Bank,3,271.51,814.53,UPI,usa,38.0,1.0,3.6
+ORD10274,Lakshmi Sharma,,2024-05-14,toys,Puzzle Set,9,310.79,2797.11,Credit Card,United States,43.0,4.0,27.0
+ORD11096,Suresh Gupta,suresh1096@example.com,01-Sep-2024,electronics,Power Bank,9,368.25,3314.25,Cash on Delivery,Germany,50.0,1.0,13.3
+ORD10629,Divya Pillai,divya629@example.com,02/01/2023,TOYS,Puzzle Set,10,223.6,2236.0,Credit Card,india,23.0,2.0,17.9
+ORD10755,Vijay Reddy,vijay755@example.com,2024-01-26,toys,Building Blocks,2,80.02,160.04,Cash on Delivery,United Kingdom,67.0,2.0,25.5
+ORD10353,Divya Nair,divya353@example.com,30-Aug-2024,HOME & KITCHEN,Blender,8,296.25,2470.0,COD,USA,29.0,4.0,13.2
+ORD10162,Anjali Nair,anjali162@example.com,11-04-2023,Groceries,Almonds,3,100.81,302.43,UPI ,Germany,40.0,1.0,7.6
+ORD11300,Sneha Sharma,sneha1300@example.com,10-16-2023,sports & outdoors,Dumbbell Set,2,237.25,474.5,credit card,USA,63.0,6.0,9.1
+ORD10184,Divya Sharma,divya184@example.com,14/08/2024,grocery,Almonds,6,487.9,2927.4,COD,United States,66.0,5.0,28.6
+ORD11252,Sneha Nair,sneha1252@example.com,12-04-2023,sports & outdoors,Football,9,124.45,1070.05,COD,United States,61.0,,4.8
+ORD11216,Karthik Pillai,karthik1216@example.com,10-15-2024,BOOKS,Biography,6,203.9,1223.4,UPI,United Kingdom,66.0,5.0,25.3
+ORD10203,Vijay Menon,vijay203@example.com,08-29-2024,BOOKS,Biography,9,153.26,1379.34,Net Banking,India,37.0,2.0,21.5
+ORD10514,  Lakshmi Menon  ,lakshmi514@example.com,2023-11-12,CLOTHING,Hoodie,5,15885.5,,Credit Card,usa,41.0,4.0,13.5
+ORD10782,Lakshmi Gupta,lakshmi782example.com,2024-08-27,CLOTHING,Denim Jeans,1,152.4,152.4,Net Banking,Australia,41.0,4.0,3.3
+ORD10615,Rahul Sharma,rahul615@example.com,29/04/2023,BOOKS,Comic Book,5,481.85,2409.25,Credit Card,Australia,44.0,5.0,7.8
+ORD11409,  Suresh Reddy  ,suresh1409@example.com,18-Mar-2024,Book,Biography,,347.13,,Debit Card,UK,30.0,3.0,16.9
+ORD11116,Divya Reddy,divya1116@example.com,03-06-2024,CLOTHING,Jacket,6,75.91,455.46,Cash on Delivery,Germany,58.0,3.0,13.1
+ORD10261,  Aditya Pillai  ,aditya261@example.com,2024-05-24,Beuty,Lipstick,10,177.43,1774.3,Debit Card,United Kingdom,56.0,5.0,21.5
+ORD10554,,,17/06/2024,Beuty,Sunscreen,10,429.32,4293.2,UPI,UK,33.0,2.0,4.2
+ORD10023,Arun Sharma,arun23@example.com,2024-07-17,ELECTRONICS,Earbuds,1,223.9,223.9,COD,Germany,38.0,3.0,19.9
+ORD11283,Sneha Nair,sneha1283@example.com,2023-07-11,Beauty,Sunscreen,4,135.37,541.48,credit card,india,52.0,5.0,27.7
+ORD11474,Anjali Kumar,anjali1474@example.com,24/02/2024,BOOKS,Cookbook,3,470.57,1411.71,Cash on Delivery,Germany,52.0,5.0,13.9
+ORD10049,Divya Menon,divya49@example.com,08-09-2024,Cloths,Denim Jeans,8,493.35,3946.8,UPI,United States,68.0,2.0,14.8
+ORD10306,Lakshmi Singh,lakshmi306@example.com,2023-01-06,Beuty,Moisturizer,1,425.09,375.09,Credit Card,Germany,62.0,1.0,11.1
+ORD10099,Aditya Nair,aditya99@example.com,30-Aug-2023,beauty,Shampoo,1,137.94,137.94,UPI ,usa,32.0,5.0,26.0
+ORD11091,Divya Sharma,divya1091example.com,2024-09-10,Books,Cookbook,3,413.86,1191.58,Debit Card,India,29.0,,3.4
+ORD11357,Manoj Kumar,manoj1357@example.com,04-18-2024,Beuty,Shampoo,1,469.95,469.95,Credit Card,India,49.0,2.0,26.8
+ORD11457,Meena Nair,meena1457example.com,2024-06-20,Toy,Board Game,8,260.39,2083.12,UPI,india,32.0,2.0,1.3
+ORD10428,Pooja Sharma,pooja428@example.com,,Books,Comic Book,2,156.75,313.5,,India,36.0,1.0,3.6
+ORD10693,Vijay Menon,vijay693@example.com,05/09/2023,BOOKS,Comic Book,8,13786.5,110292.0,COD,USA,52.0,1.0,18.1
+ORD10829,Anjali Reddy,anjali829@example.com,01-01-2024,GROCERY,Almonds,3,107.07,321.21,UPI,Germany,44.0,2.0,1.3
+ORD10493,Karthik Gupta,karthik493example.com,02/12/2023,Grocery,Almonds,10,463.92,4639.2,UPI ,United States,-5.0,2.0,5.4
+ORD10984,Vijay Rao,vijay984@example.com,2023-01-29,Beuty,Face Wash,4,499.22,2096.88,UPI,Australia,26.0,1.0,12.2
+ORD10168,Sneha Menon,sneha168@example.com,2024-05-13,Beauty,Sunscreen,9,125.63,1130.67,UPI ,Canada,54.0,2.0,22.2
+ORD11373,Rahul Kumar,rahul1373@example.com,02-17-2024,Groceries,Basmati Rice,6,414.65,2487.9,,india,,5.0,17.0
+ORD10535,Arun Gupta,arun535@example.com,2024-09-05,Book,Comic Book,-2,401.22,-802.44,Cash on Delivery,Canada,69.0,5.0,26.5
+ORD10374,Karthik Pillai,karthik374@example.com,24/03/2024,Electronic,Power Bank,4,55.21,220.84,UPI,USA,38.0,2.0,17.2
+ORD11178,Ravi Menon,ravi1178@example.com,13-Jun-2024,books,Comic Book,6,495.44,2972.64,COD,United Kingdom,44.0,4.0,15.6
+ORD10566,Ravi Rao,ravi566@example.com,02-14-2024,BEAUTY,Lipstick,7,137.19,960.33,UPI,India,62.0,2.0,13.6
+ORD10636,Arun Pillai,arun636@example.com,16/12/2024,Home and Kitchen,LED Lamp,4,97.31,389.24,,UK,49.0,5.0,6.1
+ORD11132,Arun Pillai,arun1132@example.com,30-Jun-2023,TOYS,Board Game,1,493.93,493.93,Credit Card,india,50.0,2.0,4.1
+ORD10680,Sneha Gupta,sneha680example.com,05-17-2024,Beuty,Moisturizer,3,126.77,380.31,credit card,United States,66.0,,7.4
+ORD10239,Rahul Gupta,rahul239@example.com,09-22-2024,Beauty,Moisturizer,10,410.5,4105.0,Net Banking,Germany,30.0,4.0,17.4
+ORD10051,Ravi Nair,ravi51@example.com,01-Feb-2023,Home and Kitchen,Cutlery Set,9,292.42,2631.78,Credit Card,India,23.0,5.0,17.2
+ORD10070,  Lakshmi Pillai  ,lakshmi70@example.com,2023-12-01,Toys,Puzzle Set,3,340.13,1020.39,Debit Card,Germany,21.0,1.0,28.6
+ORD10626,Karthik Kumar,karthik626@example.com,02-May-2023,Home & Kitchen,LED Lamp,-6,1758.5,-10551.0,UPI ,usa,,5.0,30.0
+ORD10076,Pooja Rao,pooja76@example.com,2023-03-06,Beauty,Lipstick,4,216.05,864.2,,usa,30.0,1.0,22.6
+ORD10864,  Rahul Nair  ,rahul864@example.com,05/06/2023,grocery,Basmati Rice,4,202.88,811.52,Debit Card,Germany,38.0,5.0,29.9
+ORD10607,Karthik Rao,karthik607@example.com,29-Mar-2024,Home and Kitchen,Non-stick Pan,6,166.72,1000.32,Credit Card,usa,24.0,2.0,14.9
+ORD10861,Suresh Iyer,suresh861@example.com,2024-10-13,Beuty,Shampoo,8,$179.69,1437.52,Cash on Delivery,UK,,2.0,17.2
+ORD10173,,,14/01/2024,Sports,Yoga Mat,8,$149.42,1195.36,Cash on Delivery,usa,35.0,1.0,22.2
+ORD10411,  Rahul Sharma  ,rahul411@example.com,,Home and Kitchen,Non-stick Pan,3,42.33,126.99,COD,Germany,68.0,1.0,22.4
+ORD11085,Meena Pillai,meena1085@example.com,09-Jul-2023,sports & outdoors,Yoga Mat,1,166.4,166.4,Net Banking,United States,32.0,3.0,12.9
+ORD10135,Anjali Reddy,anjali135@example.com,17/05/2024,Book,Self-help Guide,4,105.37,421.48,COD,india,20.0,3.0,26.9
+ORD11172,Anjali Kumar,anjali1172@example.com,01-14-2023,beauty,Lipstick,3,496.64,1489.92,UPI,UK,60.0,3.0,11.9
+ORD10439,Priya Menon,priya439@example.com,2024-01-25,clothing,Running Shorts,4,$459.22,1836.88,UPI ,UK,24.0,4.0,11.5
+ORD10342,Sneha Nair,sneha342@example.com,26-Aug-2023,grocery,Basmati Rice,5,217.62,1088.1,Net Banking,Australia,64.0,5.0,17.3
+ORD11083,,,17-Nov-2024,Home and Kitchen,Cutlery Set,7,168.7,1180.9,COD,UK,36.0,2.0,24.6
+ORD10383,,,14-May-2024,books,Biography,-6,97.94,-587.64,Cash on Delivery,USA,65.0,3.0,7.7
+ORD10998,Karthik Kumar,,25/11/2024,Books,Cookbook,5,260.52,1302.6,UPI,Germany,58.0,,4.7
+ORD10780,Anjali Reddy,anjali780@example.com,01-Nov-2024,grocery,Honey,2,195.71,391.42,UPI ,United States,66.0,,7.7
+ORD10888,Aditya Singh,aditya888@example.com,2023-04-29,Book,Comic Book,5,430.74,2153.7,Cash on Delivery,United Kingdom,66.0,4.0,13.1
+ORD10123,Arun Gupta,arun123@example.com,11/04/2023,Toys,Puzzle Set,4,209.26,837.04,Net Banking,usa,21.0,5.0,8.7
+ORD10706,Sneha Nair,,2023-11-13,Books,Cookbook,9,$143.78,1294.02,Debit Card,Australia,60.0,4.0,28.7
+ORD10923,Divya Gupta,divya923@example.com,19-Jun-2024,Grocery,Almonds,7,313.18,2192.26,Cash on Delivery,India,28.0,5.0,28.1
+ORD10482,Manoj Kumar,manoj482@example.com,07-Jul-2023,Electronics,Bluetooth Speaker,1,,,credit card,UK,24.0,3.0,24.5
+ORD10970,  Rahul Gupta  ,rahul970@example.com,10-04-2024,Beuty,Shampoo,10,457.7,4577.0,Debit Card,usa,0.0,4.0,25.4
+ORD11487,Priya Nair,priya1487@example.com,18-Aug-2024,Book,Comic Book,3,256.49,769.47,credit card,Australia,-5.0,,13.9
+ORD10724,Arun Sharma,arun724@example.com,2023-03-19,Electronics,Power Bank,7,,,UPI,United States,21.0,1.0,18.4
+ORD10678,Ravi Reddy,ravi678@example.com,11-Aug-2024,Electronics,Wireless Mouse,2,350.71,701.42,Cash on Delivery,UK,20.0,5.0,0.5
+ORD11032,Sneha Reddy,sneha1032@example.com,30-Jan-2024,Electronics,Bluetooth Speaker,1,30.56,30.56,UPI ,usa,37.0,2.0,18.0
+ORD10497,Aditya Pillai,aditya497@example.com,03-Oct-2023,Grocery,Basmati Rice,2,374.5,749.0,UPI ,Germany,70.0,2.0,16.0
+ORD10862,Lakshmi Rao,lakshmi862@example.com,2024-02-14,Groceries,Olive Oil,6,460.93,2765.58,Credit Card,Australia,41.0,5.0,28.7
+ORD10067,Sneha Menon,sneha67@example.com,07/10/2024,Book,Comic Book,6,322.64,1935.84,COD,india,59.0,1.0,22.9
+ORD10999,Lakshmi Iyer,lakshmi999@example.com,,CLOTHING,Denim Jeans,6,266.29,1597.74,Credit Card,USA,54.0,5.0,22.3
+ORD10029,Suresh Kumar,suresh29@example.com,07-06-2024,Electronic,USB-C Cable,4,312.34,1249.36,Credit Card,Australia,20.0,1.0,12.5
+ORD11440,Suresh Kumar,suresh1440@example.com,08-19-2024,ELECTRONICS,Wireless Mouse,2,,,Cash on Delivery,USA,64.0,2.0,15.2
+ORD11101,Sneha Reddy,sneha1101@example.com,20/08/2023,SPORTS & OUTDOORS,Cricket Bat,9,294.84,2653.56,Net Banking,india,64.0,4.0,14.2
+ORD10932,Arun Reddy,arun932@example.com,01-28-2023,clothing,Hoodie,-5,499.34,-2496.7,Debit Card,USA,,2.0,17.5
+ORD10700,Rahul Sharma,rahul700@example.com,07/03/2023,Electronics,Wireless Mouse,3,460.01,1380.03,Cash on Delivery,United Kingdom,29.0,2.0,22.4
+ORD10772,Meena Sharma,meena772@example.com,02-Apr-2024,Books,Self-help Guide,10,178.7,1787.0,,Germany,67.0,2.0,19.2
+ORD11170,Priya Singh,priya1170@example.com,12-07-2024,clothing,Hoodie,7,76.37,534.59,Net Banking,United States,21.0,5.0,25.2
+ORD11284,Priya Pillai,priya1284@example.com,05-25-2024,home & kitchen,Non-stick Pan,2,15.13,30.26,Cash on Delivery,United Kingdom,32.0,2.0,20.4
+ORD10576,,,26/04/2024,Groceries,Green Tea,5,152.38,761.9,Net Banking,Germany,,3.0,10.6
+ORD11111,Meena Singh,meena1111@example.com,11/10/2024,Book,Cookbook,9,460.64,4145.76,Cash on Delivery,usa,58.0,3.0,25.6
+ORD10813,,,04-03-2023,HOME & KITCHEN,Storage Box,5,341.8,1709.0,Debit Card,USA,,4.0,6.4
+ORD10485,Sneha Reddy,sneha485@example.com,28/06/2023,sports & outdoors,Dumbbell Set,4,115.4,461.6,Credit Card,India,53.0,1.0,26.7
+ORD10730,Suresh Singh,suresh730@example.com,2023-09-26,toys,Puzzle Set,5,318.25,1591.25,Net Banking,Australia,26.0,5.0,6.5
+ORD10420,Pooja Iyer,pooja420@example.com,20/10/2024,home & kitchen,Non-stick Pan,6,376.67,2260.02,UPI,USA,70.0,,20.5
+ORD10922,  Manoj Rao  ,manoj922@example.com,18/04/2023,beauty,Face Wash,7,462.28,3235.96,COD,Canada,58.0,4.0,5.6
+ORD10366,Pooja Kumar,pooja366@example.com,09-08-2023,Beuty,Moisturizer,8,134.94,1079.52,credit card,UK,68.0,,27.0
+ORD11103,Pooja Sharma,pooja1103@example.com,07-Oct-2023,sports & outdoors,Yoga Mat,2,136.16,272.32,Cash on Delivery,United Kingdom,42.0,3.0,3.7
+ORD10415,Vijay Iyer,,29-Aug-2023,grocery,Green Tea,6,415.74,2494.44,UPI ,United States,49.0,1.0,14.3
+ORD11347,Rahul Rao,rahul1347@example.com,2024-02-26,books,Cookbook,7,498.31,3488.17,Net Banking,Australia,67.0,2.0,22.0
+ORD10350,Lakshmi Gupta,lakshmi350@example.com,01-04-2023,BEAUTY,Lipstick,,333.93,,UPI,USA,29.0,2.0,19.1
+ORD11325,  Anjali Reddy  ,,11-10-2023,Books,Self-help Guide,9,218.23,1964.07,Debit Card,Germany,18.0,5.0,29.3
+ORD10820,Arun Pillai,arun820@example.com,02-15-2023,Beuty,Lipstick,3,83.16,249.48,credit card,United States,34.0,1.0,8.9
+ORD10906,Divya Menon,divya906@example.com,08-17-2024,Electronic,USB-C Cable,1,88.59,88.59,credit card,United Kingdom,44.0,1.0,9.7
+ORD10199,Aditya Rao,aditya199@example.com,31-Dec-2023,clothing,Running Shorts,7,446.75,3127.25,UPI ,Canada,64.0,5.0,24.0
+ORD11455,,,04-09-2023,Toys,Puzzle Set,9,112.62,963.58,,usa,42.0,3.0,4.3
+ORD11479,,,2023-10-29,GROCERY,Almonds,5,72.52,362.6,Cash on Delivery,Canada,39.0,2.0,23.8
+ORD10950,Manoj Gupta,manoj950@example.com,05/10/2023,Book,Fiction Novel,10,126.75,1267.5,UPI ,usa,32.0,1.0,15.4
+ORD11245,Meena Singh,meena1245@example.com,22/03/2024,Clothing,Jacket,4,67.46,269.84,COD,India,51.0,4.0,18.9
+ORD10754,Anjali Rao,anjali754@example.com,2024-03-31,Sports & Outdoors,Cycling Helmet,1,51.34,51.34,Net Banking,United States,62.0,3.0,11.8
+ORD11085,Meena Pillai,meena1085@example.com,09-Jul-2023,sports & outdoors,Yoga Mat,1,166.4,166.4,Net Banking,United States,32.0,3.0,12.9
+ORD11179,Vijay Sharma,vijay1179@example.com,29-Sep-2024,beauty,Face Wash,2,118.68,237.36,COD,Canada,26.0,5.0,8.8
+ORD10744,Ravi Kumar,ravi744@example.com,09-27-2024,CLOTHING,Hoodie,4,269.62,1078.48,COD,Canada,18.0,4.0,6.4
+ORD10513,Manoj Sharma,manoj513@example.com,2024-03-29,BEAUTY,Moisturizer,6,423.94,2543.64,COD,Canada,25.0,2.0,5.0
+ORD11175,Aditya Reddy,aditya1175@example.com,2023-04-10,Books,Fiction Novel,4,414.36,1657.44,Credit Card,Canada,58.0,4.0,22.5
+ORD11456,Lakshmi Rao,lakshmi1456@example.com,02/06/2024,Toys,Puzzle Set,9,340.98,3068.82,Cash on Delivery,India,47.0,5.0,28.5
+ORD10534,  Pooja Reddy  ,pooja534@example.com,01-04-2024,Home and Kitchen,Cutlery Set,4,22.7,90.8,UPI ,india,36.0,4.0,7.6
+ORD10240,Karthik Sharma,karthik240@example.com,31/01/2023,electronics,Bluetooth Speaker,8,476.53,3812.24,,Germany,19.0,4.0,23.0
+ORD10044,Priya Pillai,priya44@example.com,2024-04-13,beauty,Lipstick,1,,,UPI,usa,51.0,,12.6
+ORD11423,Suresh Reddy,suresh1423@example.com,04-Dec-2023,GROCERY,Almonds,8,435.85,3486.8,,India,21.0,3.0,6.1
+ORD10247,Priya Singh,priya247@example.com,02-Dec-2024,ELECTRONICS,Earbuds,1,82.73,82.73,Net Banking,UK,37.0,4.0,9.3
+ORD11372,Suresh Gupta,suresh1372example.com,11-17-2023,beauty,Sunscreen,2,206.66,413.32,Debit Card,Australia,32.0,1.0,15.2
+ORD11160,Suresh Iyer,suresh1160@example.com,12-18-2024,grocery,Green Tea,2,346.38,692.76,credit card,Australia,53.0,2.0,2.0
+ORD10949,Ravi Gupta,ravi949@example.com,06-Mar-2023,clothing,Cotton T-Shirt,9,87.17,784.53,Credit Card,Canada,41.0,5.0,19.4
+ORD11004,Suresh Menon,suresh1004@example.com,06-02-2024,Books,Biography,2,163.92,327.84,UPI ,usa,61.0,4.0,28.9
+ORD10490,Karthik Menon,karthik490@example.com,13-Aug-2023,TOYS,Building Blocks,4,70.67,282.68,UPI ,india,23.0,,4.9
+ORD10115,Arun Iyer,arun115@example.com,19-Mar-2024,sports & outdoors,Dumbbell Set,2,391.8,783.6,Debit Card,Australia,47.0,,22.1
+ORD10339,Anjali Reddy,anjali339@example.com,08-13-2023,CLOTHING,Running Shorts,3,247.14,741.42,UPI ,Germany,34.0,4.0,1.6
+ORD10185,Lakshmi Gupta,lakshmi185@example.com,12/08/2023,Sports & Outdoors,Cycling Helmet,4,464.1,1856.4,COD,india,20.0,1.0,150.0
+ORD11204,  Pooja Gupta  ,pooja1204@example.com,10-03-2024,Toy,RC Car,6 units,59.2,355.2,Credit Card,india,25.0,5.0,26.8
+ORD11271,Lakshmi Reddy,lakshmi1271@example.com,22/08/2023,Books,Cookbook,6,189.55,1137.3,Debit Card,Canada,62.0,1.0,17.4
+ORD10589,Aditya Rao,aditya589@example.com,03-15-2023,books,Comic Book,6,251.51,1459.06,UPI ,USA,27.0,3.0,4.5
+ORD11118,Rahul Menon,rahul1118@example.com,22-Jun-2024,TOYS,Board Game,10,160.22,1602.2,credit card,usa,18.0,3.0,29.3
+ORD11196,Meena Singh,meena1196@example.com,,Book,Biography,-7,251.8,-1762.6,Cash on Delivery,Germany,60.0,5.0,26.8
+ORD10078,Aditya Gupta,aditya78@example.com,09/10/2023,GROCERY,Olive Oil,3,9136.0,27408.0,COD,Australia,44.0,,22.8
+ORD10361,Suresh Nair,suresh361@example.com,2023-02-03,Books,Cookbook,4,414.35,1657.4,Credit Card,Germany,40.0,4.0,20.2
+ORD11105,  Karthik Reddy  ,karthik1105@example.com,27-Aug-2024,Sports,Dumbbell Set,-2,205.23,-410.46,UPI ,United Kingdom,31.0,1.0,0.4
+ORD10607,Karthik Rao,karthik607@example.com,29-Mar-2024,Home and Kitchen,Non-stick Pan,6,166.72,1000.32,Credit Card,usa,24.0,2.0,14.9
+ORD10764,Pooja Iyer,pooja764@example.com,27/07/2024,Electronic,Wireless Mouse,6,29.78,178.68,,USA,20.0,,1.0
+ORD10596,Karthik Sharma,karthik596@example.com,18/03/2023,HOME & KITCHEN,Cutlery Set,2,369.46,738.92,Credit Card,Germany,,5.0,24.4
+ORD10785,Divya Kumar,divya785example.com,04-15-2024,electronics,Power Bank,9,444.09,3996.81,UPI ,Canada,21.0,-1.0,8.2
+ORD10015,Priya Singh,priya15@example.com,2024-06-30,Toy,Board Game,1,7.92,7.92,Net Banking,United Kingdom,45.0,4.0,27.6
+ORD11391,,,02/08/2023,Beuty,Moisturizer,4,123.73,494.92,Net Banking,Australia,37.0,5.0,21.5
+ORD11197,Meena Menon,meena1197@example.com,27-Aug-2024,HOME & KITCHEN,Cutlery Set,,312.47,,credit card,india,67.0,4.0,9.5
+ORD10198,Priya Iyer,priya198@example.com,05-02-2024,Toys,Puzzle Set,2,183.82,367.64,COD,United Kingdom,61.0,5.0,12.8
+ORD11219,  Rahul Nair  ,rahul1219@example.com,29/01/2023,Beauty,Moisturizer,,415.87,,UPI,UK,41.0,4.0,3.3
+ORD10324,Priya Singh,priya324@example.com,16-Mar-2024,Home and Kitchen,Non-stick Pan,2,218.6,,,UK,52.0,,23.0
+ORD10548,Vijay Iyer,vijay548@example.com,25-Jan-2023,BEAUTY,Face Wash,1,334.71,334.71,UPI ,India,27.0,,21.1
+ORD10309,Sneha Sharma,sneha309@example.com,14-Sep-2024,grocery,Green Tea,1,63.57,63.57,credit card,United Kingdom,41.0,4.0,5.3
+ORD11491,Suresh Menon,suresh1491@example.com,16/06/2024,toys,RC Car,7,,,UPI ,USA,57.0,3.0,10.9
+ORD10429,Sneha Nair,sneha429@example.com,2024-10-08,Grocery,Almonds,1,239.43,239.43,credit card,Australia,19.0,1.0,2.5
+ORD10570,,,10/08/2023,Toys,Puzzle Set,9,317.9,2861.1,UPI ,United Kingdom,52.0,4.0,7.9
+ORD10679,,,26-Jul-2024,TOYS,Action Figure,5,72.04,360.2,UPI,UK,19.0,4.0,3.1
+ORD10413,Aditya Menon,aditya413@example.com,2024-11-25,Sports,Dumbbell Set,-9,144.32,-1298.88,UPI ,Australia,18.0,3.0,10.8
+ORD11446,Anjali Singh,anjali1446@example.com,2024-03-13,Home and Kitchen,Non-stick Pan,-4,144.44,-577.76,Credit Card,Germany,39.0,2.0,0.7
+ORD10259,Priya Rao,priya259@example.com,08-Jan-2023,BOOKS,Biography,8,87.23,697.84,COD,USA,18.0,1.0,1.3
+ORD10367,Pooja Rao,pooja367@example.com,08-05-2023,electronics,Bluetooth Speaker,9,184.55,1660.95,COD,United States,65.0,5.0,19.1
+ORD10844,Ravi Rao,ravi844example.com,2023-06-16,books,Cookbook,9,342.81,3085.29,credit card,Australia,37.0,5.0,10.4
+ORD10952,Manoj Iyer,manoj952@example.com,06-Oct-2023,Books,Self-help Guide,3,131.57,344.71,COD,United Kingdom,67.0,2.0,10.3
+ORD11400,Sneha Sharma,sneha1400@example.com,10-31-2024,Beauty,Moisturizer,7,423.0,2961.0,credit card,United Kingdom,58.0,1.0,10.7
+ORD10944,Lakshmi Gupta,lakshmi944@example.com,12-13-2024,Groceries,Basmati Rice,1,287.35,287.35,credit card,usa,65.0,,22.3
+ORD10529,Vijay Kumar,vijay529@example.com,12-18-2024,Sports,Cycling Helmet,6,19.45,116.7,Credit Card,UK,68.0,4.0,5.5
+ORD10824,Ravi Reddy,ravi824@example.com,12/06/2023,Books,Comic Book,6,249.25,1495.5,UPI ,Germany,42.0,2.0,19.9
+ORD10056,Pooja Sharma,pooja56@example.com,08-19-2023,Book,Comic Book,10,35.83,358.3,credit card,Australia,52.0,3.0,7.4
+ORD10073,Vijay Pillai,vijay73@example.com,28-Jan-2023,Home and Kitchen,LED Lamp,10,482.46,4824.6,Net Banking,United Kingdom,70.0,5.0,5.4
+ORD10916,Manoj Pillai,manoj916@example.com,2024-06-05,Book,Biography,7,226.41,1684.87,credit card,USA,69.0,1.0,18.5
+ORD10526,Pooja Nair,pooja526@example.com,29/09/2024,Groceries,Basmati Rice,9,377.74,3399.66,COD,United States,24.0,4.0,23.6
+ORD10966,Lakshmi Gupta,lakshmi966@example.com,01-07-2024,Electronic,Wireless Mouse,10,107.73,1077.3,Credit Card,United Kingdom,20.0,2.0,28.1
+ORD10382,Aditya Sharma,aditya382@example.com,05-Feb-2023,books,Self-help Guide,4,144.74,578.96,COD,india,51.0,2.0,4.4
+ORD10043,Sneha Rao,sneha43@example.com,02-10-2024,home & kitchen,Cutlery Set,3,188.75,566.25,UPI,india,27.0,2.0,27.9
+ORD10597,Meena Singh,meena597@example.com,02/08/2024,toys,Board Game,5,13.23,66.15,UPI ,United States,57.0,1.0,9.2
+ORD10677,Anjali Singh,anjali677@example.com,04-08-2023,home & kitchen,Blender,6,202.91,1217.46,,USA,33.0,5.0,26.9
+ORD11226,Ravi Singh,ravi1226@example.com,11-Nov-2024,Electronics,Earbuds,9 units,338.47,3046.23,Net Banking,UK,41.0,5.0,18.1
+ORD11326,Suresh Kumar,suresh1326@example.com,12/08/2023,sports & outdoors,Football,8,156.07,1248.56,COD,Germany,56.0,5.0,6.8
+ORD10101,Arun Menon,arun101@example.com,2024-01-17,Clothing,Jacket,2,439.56,879.12,UPI ,usa,,,14.3
+ORD10718,Rahul Reddy,rahul718@example.com,15-Aug-2023,Toy,Action Figure,-2,458.06,-916.12,UPI,UK,35.0,1.0,13.1
+ORD11084,Ravi Nair,ravi1084@example.com,17/10/2024,BOOKS,Fiction Novel,8,379.37,3034.96,UPI ,Canada,40.0,5.0,0.4
+ORD10107,Ravi Sharma,ravi107@example.com,13-May-2023,home & kitchen,Blender,6,231.5,1389.0,UPI,India,18.0,2.0,23.6
+ORD11249,Anjali Kumar,anjali1249@example.com,2024-02-02,TOYS,RC Car,8,131.74,1053.92,Debit Card,Canada,55.0,4.0,5.3
+ORD11089,Priya Nair,,2024-03-03,Toy,RC Car,9,262.38,2361.42,Cash on Delivery,United Kingdom,19.0,5.0,12.8
+ORD10649,Rahul Nair,rahul649@example.com,2023-08-18,Toys,Building Blocks,,111.94,,credit card,India,36.0,4.0,27.5
+ORD11144,Priya Reddy,priya1144@example.com,21-Mar-2023,HOME & KITCHEN,Cutlery Set,6,221.94,1331.64,Credit Card,Germany,52.0,3.0,19.9
+ORD10331,Vijay Nair,vijay331@example.com,18-Aug-2023,TOYS,Action Figure,5,$465.5,2327.5,credit card,Canada,55.0,4.0,28.7
+ORD10759,Vijay Singh,vijay759@example.com,03/09/2023,Groceries,Almonds,6,103.61,571.66,credit card,Germany,59.0,4.0,16.4
+ORD10692,Anjali Gupta,anjali692@example.com,03-21-2024,clothing,Denim Jeans,10,356.28,3562.8,COD,Germany,64.0,1.0,19.1
+ORD10752,Divya Reddy,divya752@example.com,2023-05-27,Toy,Action Figure,5,84.07,420.35,Cash on Delivery,United States,150.0,5.0,27.9
+ORD10908,Anjali Pillai,anjali908@example.com,2024-08-25,Toy,Building Blocks,2,32.63,,UPI ,United States,25.0,5.0,22.6
+ORD10128,Pooja Sharma,pooja128@example.com,08/05/2024,Toys,RC Car,1,258.76,258.76,UPI ,usa,0.0,3.0,18.2
+ORD10660,Karthik Sharma,karthik660example.com,24-Apr-2023,Clothing,Cotton T-Shirt,10,311.5,3115.0,UPI ,India,44.0,2.0,9.6
+ORD11006,Suresh Rao,suresh1006@example.com,21-May-2024,toys,Puzzle Set,3,351.18,1053.54,UPI,Canada,,4.0,20.5
+ORD11452,Meena Pillai,meena1452@example.com,26/12/2023,BEAUTY,Shampoo,10,302.56,3025.6,credit card,UK,19.0,2.0,3.1
+ORD10889,  Divya Reddy  ,divya889@example.com,30-Aug-2023,Beuty,Shampoo,2,339.03,678.06,COD,usa,21.0,,21.9
+ORD10861,Suresh Iyer,suresh861@example.com,2024-10-13,Beuty,Shampoo,8,$179.69,1437.52,Cash on Delivery,UK,,2.0,17.2
+ORD10583,Sneha Nair,sneha583@example.com,2024-01-09,home & kitchen,Blender,3,480.5,1441.5,Credit Card,UK,30.0,1.0,27.0
+ORD10297,Aditya Menon,aditya297@example.com,2023-04-12,Sports & Outdoors,Cycling Helmet,8,215.8,1726.4,UPI,Canada,36.0,4.0,28.1
+ORD10316,,,25-Oct-2023,clothing,Jacket,5,312.34,1561.7,Credit Card,india,47.0,3.0,10.0
+ORD10351,Anjali Sharma,anjali351@example.com,28/02/2024,Grocery,Basmati Rice,2,,,Net Banking,UK,65.0,1.0,8.4
+ORD10270,Pooja Nair,pooja270@example.com,2023-04-18,HOME & KITCHEN,Blender,,303.79,,Debit Card,Germany,67.0,,29.4
+ORD11225,Karthik Sharma,karthik1225@example.com,2024-09-04,Books,Biography,5,390.67,1953.35,Debit Card,United Kingdom,59.0,2.0,0.4
+ORD10567,  Divya Rao  ,divya567@example.com,2024-12-09,beauty,Shampoo,9,,,UPI,USA,37.0,,9.0
+ORD11047,Rahul Gupta,rahul1047@example.com,2023-04-08,home & kitchen,Non-stick Pan,1,$334.71,334.71,Debit Card,United States,36.0,3.0,0.5
+ORD11382,Manoj Menon,manoj1382@example.com,06-Jun-2024,toys,Board Game,8,181.83,1454.64,,Canada,66.0,5.0,12.0
+ORD11447,Sneha Rao,sneha1447@example.com,09-22-2024,grocery,Green Tea,7,$43.54,304.78,UPI ,Australia,63.0,4.0,13.3
+ORD11265,Manoj Sharma,manoj1265@example.com,19/04/2024,Beuty,Lipstick,7,125.52,878.64,UPI,United Kingdom,41.0,1.0,18.4
+ORD10332,Priya Gupta,priya332@example.com,09/05/2023,BEAUTY,Lipstick,10,384.98,3849.8,UPI ,Germany,53.0,4.0,12.6
+ORD10032,Lakshmi Pillai,lakshmi32@example.com,2023-06-01,Beauty,Shampoo,5,230.09,,credit card,United States,68.0,5.0,26.1
+ORD10846,Vijay Nair,vijay846@example.com,23-Mar-2023,beauty,Lipstick,8,229.51,1836.08,UPI ,United Kingdom,38.0,5.0,19.1
+ORD10522,Priya Iyer,priya522@example.com,17-Aug-2024,Clothing,Denim Jeans,9,396.77,3570.93,UPI ,Australia,60.0,5.0,7.8
+ORD10464,Sneha Kumar,,19-Mar-2024,CLOTHING,Denim Jeans,8,435.06,3480.48,Net Banking,United States,31.0,2.0,13.1
+ORD10483,Meena Rao,meena483@example.com,2024-09-12,Sports,Yoga Mat,,266.27,,UPI,UK,32.0,1.0,13.5
+ORD10432,Priya Singh,priya432@example.com,,Clothing,Hoodie,6,$464.29,2785.74,credit card,Australia,22.0,5.0,7.0
+ORD10506,Pooja Reddy,pooja506@example.com,07/07/2024,ELECTRONICS,Bluetooth Speaker,3,110.98,332.94,Debit Card,UK,53.0,2.0,28.9
+ORD10371,Divya Menon,,03-29-2024,TOYS,Action Figure,3,324.41,973.23,COD,United States,0.0,2.0,20.2
+ORD10271,Pooja Nair,pooja271@example.com,10-16-2024,Sports,Football,2,197.83,395.66,UPI ,United States,0.0,2.0,8.0
+ORD10416,  Vijay Rao  ,vijay416@example.com,12-15-2023,Toys,Board Game,3,345.81,,credit card,UK,38.0,3.0,14.3
+ORD11484,,,15/09/2023,BEAUTY,Sunscreen,5,6.94,34.7,,UK,61.0,4.0,1.6
+ORD10231,Suresh Singh,suresh231@example.com,28/07/2023,Book,Comic Book,9,235.09,2115.81,Cash on Delivery,usa,61.0,2.0,2.5
+ORD10614,Lakshmi Singh,lakshmi614@example.com,30-Nov-2024,Clothing,Running Shorts,5,331.71,1608.55,UPI ,Canada,-5.0,5.0,7.7
+ORD11334,Pooja Iyer,pooja1334@example.com,01-01-2023,SPORTS & OUTDOORS,Yoga Mat,2,395.1,790.2,Credit Card,usa,,1.0,25.5
+ORD10974,Priya Iyer,priya974@example.com,27/06/2024,Books,Cookbook,2,463.49,926.98,COD,Australia,55.0,3.0,27.8
+ORD10163,Priya Pillai,,12-02-2024,home & kitchen,LED Lamp,6,22.6,135.6,COD,Canada,65.0,5.0,16.1
+ORD10621,  Sneha Kumar  ,,22/05/2024,Cloths,Denim Jeans,3,17.87,53.61,COD,USA,24.0,5.0,26.5
+ORD10462,Meena Kumar,meena462@example.com,02/02/2024,Books,Cookbook,3,56.42,169.26,Net Banking,India,61.0,2.0,12.9
+ORD10745,Suresh Pillai,suresh745@example.com,05-03-2023,HOME & KITCHEN,Blender,1,220.37,220.37,COD,United States,56.0,3.0,27.8
+ORD11235,Rahul Iyer,rahul1235@example.com,2023-08-27,Home and Kitchen,Cutlery Set,8,188.69,1509.52,Credit Card,India,42.0,4.0,20.9
+ORD10192,Pooja Singh,pooja192@example.com,02-24-2024,Grocery,Olive Oil,8,86.08,688.64,Debit Card,United Kingdom,48.0,3.0,22.7
+ORD10527,Aditya Singh,aditya527@example.com,2024-01-26,Book,Comic Book,9,159.61,1436.49,Credit Card,usa,26.0,1.0,29.8
+ORD10063,Aditya Gupta,aditya63@example.com,2024-11-19,toys,RC Car,1,360.95,360.95,Net Banking,USA,20.0,,17.8
+ORD11382,Manoj Menon,manoj1382@example.com,06-Jun-2024,toys,Board Game,8,181.83,1454.64,,Canada,66.0,5.0,12.0
+ORD10918,Suresh Singh,suresh918@example.com,2023-05-18,beauty,Lipstick,2,252.54,505.08,Credit Card,India,27.0,3.0,28.4
+ORD11246,Pooja Menon,,12-09-2024,Sports,Cycling Helmet,8,139.49,1115.92,credit card,India,62.0,3.0,19.2
+ORD10650,Meena Iyer,meena650@example.com,01/02/2024,electronics,Earbuds,1,35.13,35.13,Net Banking,UK,26.0,4.0,4.8
+ORD10921,Rahul Kumar,rahul921@example.com,2023-09-03,Beauty,Moisturizer,4,18.47,73.88,Net Banking,Germany,44.0,3.0,4.1
+ORD10818,Sneha Singh,sneha818@example.com,12-Dec-2024,Groceries,Almonds,4,155.27,621.08,Cash on Delivery,India,44.0,5.0,0.7
+ORD10289,Lakshmi Nair,lakshmi289@example.com,2023-04-22,Home and Kitchen,Non-stick Pan,9,203.2,1828.8,Debit Card,Australia,48.0,4.0,19.4
+ORD10602,Karthik Singh,karthik602example.com,11-28-2023,Book,Cookbook,2,475.1,950.2,credit card,india,43.0,3.0,23.6
+ORD10218,Pooja Menon,,29/05/2023,Toys,Building Blocks,3,330.57,991.71,UPI ,USA,26.0,1.0,0.8
+ORD11112,Sneha Singh,sneha1112@example.com,26-Jul-2023,Sports & Outdoors,Dumbbell Set,1,1191.5,1191.5,UPI,Canada,54.0,3.0,10.2
+ORD11260,Pooja Gupta,pooja1260@example.com,16-Sep-2023,Sports & Outdoors,Cricket Bat,5,384.05,1920.25,credit card,USA,39.0,5.0,26.5
+ORD11048,Suresh Gupta,suresh1048@example.com,30-Jan-2023,sports & outdoors,Cycling Helmet,3,251.29,753.87,Debit Card,Australia,-5.0,4.0,19.8
+ORD11348,Divya Reddy,divya1348@example.com,2023-05-16,electronics,Bluetooth Speaker,7,10679.0,74753.0,COD,Germany,32.0,2.0,19.5
+ORD11050,Suresh Reddy,suresh1050@example.com,05/12/2023,TOYS,Building Blocks,9,44.93,404.37,Cash on Delivery,United States,40.0,4.0,23.8
+ORD11286,Aditya Nair,aditya1286@example.com,27-Feb-2023,Beuty,Face Wash,,323.41,,Cash on Delivery,Germany,42.0,2.0,6.1
+ORD10344,Aditya Reddy,aditya344@example.com,11-23-2024,Clothing,Running Shorts,2,375.33,,UPI ,india,49.0,4.0,13.1
+ORD10439,Priya Menon,priya439@example.com,2024-01-25,clothing,Running Shorts,4,$459.22,1836.88,UPI ,UK,24.0,4.0,11.5
+ORD10668,Lakshmi Pillai,lakshmi668@example.com,16-Jan-2023,sports & outdoors,Dumbbell Set,2,282.71,565.42,Credit Card,UK,29.0,4.0,28.9
+ORD10907,Vijay Reddy,vijay907@example.com,2023-06-03,sports & outdoors,Dumbbell Set,3,362.97,,UPI,UK,43.0,2.0,-10.0
+ORD10582,Pooja Singh,pooja582example.com,17/06/2023,beauty,Moisturizer,5,443.63,2218.15,COD,India,37.0,2.0,25.0
+ORD10793,Arun Pillai,arun793@example.com,04/04/2024,SPORTS & OUTDOORS,Cricket Bat,7,269.6,1887.2,credit card,UK,24.0,1.0,28.7
+ORD10886,Aditya Gupta,aditya886@example.com,25-Mar-2023,Clothing,Hoodie,5,489.62,2448.1,credit card,USA,56.0,5.0,0.6
+ORD10865,Lakshmi Nair,lakshmi865@example.com,31-Dec-2024,Home and Kitchen,LED Lamp,2,22.62,45.24,credit card,Germany,63.0,3.0,22.9
+ORD10560,,,12-02-2024,TOYS,Action Figure,7,194.67,1362.69,credit card,usa,36.0,3.0,12.9
+ORD10931,Lakshmi Pillai,lakshmi931@example.com,14/07/2024,Home & Kitchen,Storage Box,6,96.56,579.36,Credit Card,India,68.0,4.0,13.9
+ORD10674,Ravi Rao,ravi674example.com,28/10/2023,Home and Kitchen,Blender,6,469.7,,Cash on Delivery,Canada,70.0,2.0,13.5
+ORD10486,Pooja Reddy,pooja486@example.com,11-07-2024,beauty,Moisturizer,,$410.29,,UPI,usa,,2.0,16.3
+ORD10422,Anjali Gupta,anjali422@example.com,05-Jan-2024,BOOKS,Cookbook,,303.67,,Debit Card,UK,30.0,3.0,26.6
+ORD11110,Anjali Sharma,anjali1110@example.com,04-09-2024,toys,RC Car,7,265.57,1858.99,credit card,usa,58.0,2.0,19.2
+ORD11033,Anjali Menon,anjali1033@example.com,15-Sep-2023,CLOTHING,Denim Jeans,,52.08,,UPI,UK,36.0,1.0,21.8
+ORD10277,Vijay Reddy,vijay277@example.com,26-Dec-2023,home & kitchen,Cutlery Set,,495.25,,UPI ,UK,32.0,,3.3
+ORD11212,Lakshmi Menon,lakshmi1212@example.com,30/10/2024,sports & outdoors,Football,8,133.74,,UPI ,India,50.0,4.0,1.1
+ORD11203,Divya Singh,divya1203@example.com,01/01/2024,Home and Kitchen,LED Lamp,6,24.0,144.0,UPI,usa,58.0,,1.2
+ORD10787,Aditya Singh,aditya787@example.com,2024-04-30,electronics,Earbuds,10,352.2,3522.0,Cash on Delivery,Canada,,3.0,21.5
+ORD10236,Manoj Kumar,manoj236@example.com,14/09/2023,GROCERY,Basmati Rice,7,17.56,122.92,UPI,USA,,4.0,18.8
+ORD11359,Rahul Singh,rahul1359@example.com,2023-06-12,TOYS,Action Figure,2,176.55,303.1,Debit Card,UK,18.0,4.0,6.6
+ORD11304,Meena Rao,meena1304@example.com,16/04/2023,HOME & KITCHEN,Cutlery Set,3,188.51,565.53,Credit Card,Germany,59.0,,29.0
+ORD10422,Anjali Gupta,anjali422@example.com,05-Jan-2024,BOOKS,Cookbook,,303.67,,Debit Card,UK,30.0,3.0,26.6
+ORD10798,Ravi Sharma,ravi798@example.com,29-Aug-2023,Toy,Building Blocks,8,354.77,2838.16,UPI,United Kingdom,24.0,,20.2
+ORD11080,Sneha Iyer,sneha1080@example.com,15-Aug-2023,CLOTHING,Cotton T-Shirt,2,320.11,640.22,credit card,United Kingdom,69.0,5.0,25.9
+ORD10208,Vijay Nair,vijay208@example.com,13/04/2023,Book,Biography,1,131.49,131.49,COD,Canada,68.0,4.0,25.2
+ORD10405,Karthik Pillai,karthik405@example.com,04-Nov-2023,Groceries,Almonds,8,363.04,2904.32,credit card,india,66.0,3.0,3.3
+ORD10438,  Manoj Kumar  ,manoj438@example.com,2024-07-08,Home & Kitchen,Storage Box,4,60.16,240.64,Cash on Delivery,Germany,33.0,3.0,29.0
+ORD11298,,,17/09/2023,Toys,RC Car,3,258.99,776.97,UPI,UK,47.0,5.0,12.9
+ORD10058,Aditya Gupta,aditya58@example.com,07-Feb-2023,Grocery,Olive Oil,1,328.18,328.18,Cash on Delivery,USA,59.0,1.0,26.5
+ORD10736,Anjali Reddy,anjali736@example.com,09-11-2024,HOME & KITCHEN,Non-stick Pan,7,499.18,3594.26,Cash on Delivery,USA,63.0,5.0,27.3
+ORD11333,Vijay Nair,,08-Sep-2023,Cloths,Running Shorts,9,224.89,2024.01,Credit Card,United States,68.0,5.0,10.5
+ORD10845,Rahul Sharma,rahul845@example.com,01-05-2023,Beuty,Moisturizer,-10,431.85,-4318.5,,Canada,50.0,5.0,27.3
+ORD11214,Sneha Rao,sneha1214@example.com,,TOYS,Building Blocks,9,280.79,,Net Banking,UK,21.0,1.0,17.4
+ORD10621,  Sneha Kumar  ,,22/05/2024,Cloths,Denim Jeans,3,17.87,53.61,COD,USA,24.0,5.0,26.5
+ORD10774,  Meena Reddy  ,meena774@example.com,20-Feb-2023,Toy,RC Car,5,237.44,1187.2,Debit Card,United Kingdom,37.0,5.0,23.3
+ORD11259,Lakshmi Nair,lakshmi1259@example.com,24/07/2024,Toys,Action Figure,6,83.88,503.28,Debit Card,Germany,53.0,4.0,10.6
+ORD10858,Priya Gupta,priya858@example.com,2023-08-17,Groceries,Olive Oil,7,376.99,2638.93,COD,United States,56.0,4.0,22.6
+ORD11412,Anjali Singh,anjali1412@example.com,2024-09-16,Sports & Outdoors,Dumbbell Set,5,11.36,56.8,UPI ,USA,66.0,3.0,12.4
+ORD10552,Vijay Gupta,vijay552@example.com,2023-01-12,electronics,Power Bank,9,478.43,4305.87,credit card,India,18.0,,4.8
+ORD10617,Arun Singh,arun617@example.com,2024-09-29,TOYS,Building Blocks,4,263.75,1055.0,Net Banking,UK,43.0,,21.5
+ORD11200,Divya Gupta,divya1200@example.com,,Groceries,Green Tea,6,457.44,2744.64,COD,United States,40.0,2.0,22.5
+ORD11312,Divya Gupta,divya1312@example.com,2024-09-04,Clothing,Hoodie,4,386.71,1546.84,Cash on Delivery,india,25.0,1.0,14.2
+ORD10756,Ravi Iyer,ravi756@example.com,31/07/2024,clothing,Running Shorts,1,459.09,,credit card,United Kingdom,54.0,2.0,22.9
+ORD10233,Divya Menon,divya233@example.com,2023-03-21,SPORTS & OUTDOORS,Cricket Bat,4,479.7,1918.8,Credit Card,United States,44.0,4.0,23.6
+ORD10910,Divya Iyer,divya910@example.com,09-21-2023,Electronics,Bluetooth Speaker,7,133.05,931.35,COD,usa,44.0,4.0,13.2
+ORD10196,Suresh Kumar,suresh196@example.com,07/05/2023,BOOKS,Self-help Guide,4,393.09,,,india,55.0,3.0,0.3
+ORD10715,Anjali Menon,anjali715@example.com,20-Aug-2024,HOME & KITCHEN,Blender,2,108.15,216.3,Cash on Delivery,UK,32.0,3.0,22.2
+ORD11311,Ravi Gupta,,21-May-2024,Clothing,Cotton T-Shirt,8,$479.63,3937.04,Cash on Delivery,United Kingdom,31.0,1.0,25.8
+ORD10081,Vijay Rao,vijay81@example.com,2023-12-18,Sports,Cycling Helmet,8 units,367.7,2941.6,UPI ,Canada,70.0,3.0,17.0
+ORD10316,,,25-Oct-2023,clothing,Jacket,5,312.34,1561.7,Credit Card,india,47.0,3.0,10.0
+ORD11036,Meena Singh,meena1036@example.com,12/04/2024,beauty,Lipstick,9,464.31,4178.79,COD,Canada,51.0,1.0,7.0
+ORD11202,,,2024-10-27,Beauty,Face Wash,1,21.79,21.79,Credit Card,Canada,37.0,2.0,22.2
+ORD10111,Priya Nair,priya111@example.com,27-Apr-2023,Electronics,Bluetooth Speaker,1,215.87,,UPI,United States,39.0,5.0,11.2
+ORD11328,Manoj Sharma,manoj1328example.com,17-Apr-2024,home & kitchen,Storage Box,4,128.44,513.76,Debit Card,Australia,63.0,5.0,3.3
+ORD10842,Aditya Nair,,16/01/2023,HOME & KITCHEN,LED Lamp,6,,,Net Banking,India,42.0,5.0,21.3
+ORD11318,Suresh Pillai,suresh1318@example.com,15/08/2024,SPORTS & OUTDOORS,Cricket Bat,3,,,Credit Card,India,56.0,3.0,3.6
+ORD10427,Anjali Gupta,anjali427@example.com,08-13-2024,home & kitchen,Blender,7,,,UPI,Germany,49.0,3.0,19.7
+ORD11317,Aditya Singh,aditya1317@example.com,2023-01-06,toys,Board Game,6,,,UPI ,Canada,49.0,3.0,3.6
+ORD11435,Vijay Kumar,vijay1435@example.com,,Clothing,Hoodie,5,325.08,1625.4,UPI ,usa,69.0,1.0,14.7
+ORD10701,Karthik Reddy,karthik701@example.com,2023-09-05,Sports & Outdoors,Cycling Helmet,9,103.96,935.64,Cash on Delivery,Germany,50.0,3.0,5.8
+ORD10310,Priya Kumar,priya310@example.com,05-03-2024,ELECTRONICS,Bluetooth Speaker,2,351.26,702.52,COD,UK,40.0,,15.1
+ORD10714,Sneha Rao,sneha714@example.com,02/06/2024,home & kitchen,LED Lamp,5,488.28,2441.4,UPI ,Canada,37.0,2.0,14.4
+ORD10433,Arun Gupta,arun433@example.com,02-28-2024,ELECTRONICS,Bluetooth Speaker,6,98.39,590.34,Debit Card,United States,50.0,4.0,17.0
+ORD10806,Manoj Rao,manoj806@example.com,2023-01-23,BOOKS,Biography,7,153.92,1077.44,Cash on Delivery,Canada,53.0,2.0,0.6
+ORD10478,Ravi Gupta,ravi478@example.com,07-Apr-2023,HOME & KITCHEN,Cutlery Set,1,321.35,321.35,credit card,india,34.0,1.0,4.2
+ORD11155,Aditya Gupta,aditya1155@example.com,09-Jan-2024,grocery,Green Tea,1,246.97,246.97,COD,India,35.0,1.0,16.0
+ORD10978,Priya Kumar,priya978@example.com,16/02/2023,TOYS,Puzzle Set,8,299.6,2396.8,Net Banking,United Kingdom,68.0,5.0,0.9
+ORD11177,,,27/07/2024,beauty,Face Wash,2,497.66,995.32,COD,india,37.0,3.0,18.8
+ORD10309,Sneha Sharma,sneha309@example.com,14-Sep-2024,grocery,Green Tea,1,63.57,63.57,credit card,United Kingdom,41.0,4.0,5.3
+ORD10554,,,17/06/2024,Beuty,Sunscreen,10,429.32,4293.2,UPI,UK,33.0,2.0,4.2
+ORD10451,Arun Rao,arun451@example.com,24/09/2023,Beauty,Face Wash,,293.52,,UPI ,Australia,24.0,5.0,4.2
+ORD10380,,,,HOME & KITCHEN,Non-stick Pan,1,150.08,150.08,UPI,United States,41.0,0.0,18.8
+ORD10904,Karthik Iyer,karthik904@example.com,2024-12-07,books,Biography,10,169.85,1698.5,UPI ,United States,47.0,3.0,13.5
+ORD10544,Suresh Rao,suresh544@example.com,2024-03-27,Beauty,Shampoo,2,350.52,701.04,COD,USA,70.0,4.0,22.3
+ORD11013,Priya Kumar,priya1013@example.com,30-Mar-2023,Toy,Puzzle Set,6,144.85,869.1,UPI,UK,69.0,4.0,5.3
+ORD10847,Arun Reddy,arun847@example.com,08-31-2024,GROCERY,Almonds,5,154.59,772.95,COD,UK,25.0,6.0,4.9
+ORD10705,Suresh Pillai,suresh705@example.com,2024-03-18,Sports & Outdoors,Cricket Bat,6,386.19,2417.14,COD,UK,,3.0,16.5
+ORD11057,Lakshmi Rao,lakshmi1057@example.com,12/11/2024,Sports,Football,6,90.78,544.68,UPI,USA,51.0,3.0,18.0
+ORD11034,Vijay Rao,vijay1034@example.com,18-Dec-2024,Home and Kitchen,Blender,5,24.48,122.4,Net Banking,usa,66.0,4.0,9.1
+ORD10817,Sneha Pillai,sneha817@example.com,2024-11-18,Electronics,Bluetooth Speaker,2,151.12,302.24,credit card,India,,1.0,13.5
+ORD10494,  Vijay Pillai  ,vijay494@example.com,2023-05-10,SPORTS & OUTDOORS,Football,3,91.24,273.72,Credit Card,india,67.0,5.0,-10.0
+ORD10254,Anjali Kumar,anjali254@example.com,27/06/2023,electronics,USB-C Cable,6,334.18,2005.08,credit card,India,22.0,2.0,28.1
+ORD10322,Sneha Gupta,sneha322@example.com,15-Sep-2023,grocery,Olive Oil,10,450.38,4503.8,Debit Card,india,37.0,1.0,6.7
+ORD11289,Meena Kumar,meena1289@example.com,05/08/2024,Book,Comic Book,9,485.41,4368.69,Debit Card,United Kingdom,41.0,5.0,15.2
+ORD11227,Anjali Iyer,anjali1227@example.com,25-Dec-2023,GROCERY,Basmati Rice,5,14.18,70.9,COD,India,65.0,1.0,28.1
+ORD10451,Arun Rao,arun451@example.com,24/09/2023,Beauty,Face Wash,,293.52,,UPI ,Australia,24.0,5.0,4.2
+ORD11466,Anjali Rao,anjali1466@example.com,06-Mar-2023,SPORTS & OUTDOORS,Yoga Mat,2,330.89,661.78,Cash on Delivery,Germany,41.0,2.0,25.7
+ORD10987,Aditya Rao,aditya987@example.com,20-Nov-2024,Clothing,Hoodie,5,339.58,1797.9,credit card,india,62.0,,27.8
+ORD11233,Karthik Sharma,karthik1233@example.com,24/03/2024,home & kitchen,Storage Box,1,108.52,108.52,Cash on Delivery,usa,52.0,2.0,19.1
+ORD11010,Suresh Reddy,,01-23-2023,Toys,Puzzle Set,7,92.9,650.3,COD,Germany,26.0,5.0,10.4
+ORD11098,Meena Kumar,meena1098@example.com,04-13-2023,Groceries,Honey,9,85.95,773.55,Credit Card,United Kingdom,52.0,5.0,17.3
+ORD10086,Manoj Sharma,manoj86@example.com,03-15-2024,Books,Biography,2,372.14,744.28,credit card,United Kingdom,28.0,3.0,27.0
+ORD11476,Ravi Singh,ravi1476@example.com,05-27-2023,Home and Kitchen,LED Lamp,5,385.52,1927.6,UPI,Germany,34.0,1.0,11.7
+ORD10365,Meena Rao,meena365@example.com,25-Jan-2023,Grocery,Honey,6,362.41,2174.46,COD,USA,68.0,5.0,19.4
+ORD10265,Arun Iyer,arun265@example.com,21-May-2023,Home & Kitchen,Cutlery Set,7,380.07,2660.49,UPI ,Germany,66.0,1.0,13.7
+ORD10287,  Divya Pillai  ,divya287example.com,2024-12-19,Home & Kitchen,Non-stick Pan,6,73.98,443.88,Net Banking,India,65.0,,28.9
+ORD10864,  Rahul Nair  ,rahul864@example.com,05/06/2023,grocery,Basmati Rice,4,202.88,811.52,Debit Card,Germany,38.0,5.0,29.9
+ORD10358,Vijay Gupta,,2023-02-06,sports & outdoors,Football,10,144.45,1444.5,Cash on Delivery,United Kingdom,67.0,2.0,13.4
+ORD10543,  Ravi Iyer  ,ravi543@example.com,12/05/2024,Grocery,Honey,1,113.68,113.68,UPI,Australia,29.0,5.0,-10.0
+ORD11174,Rahul Nair,rahul1174@example.com,10/04/2024,BEAUTY,Shampoo,,453.02,,COD,India,44.0,1.0,22.8
+ORD10901,Karthik Gupta,karthik901@example.com,09-16-2023,Toys,Board Game,5,349.85,1749.25,COD,usa,55.0,3.0,20.5
+ORD10468,Divya Reddy,divya468@example.com,2023-12-05,Toys,Puzzle Set,10,462.17,4621.7,,United Kingdom,52.0,1.0,29.8
+ORD11106,Arun Singh,arun1106@example.com,23/02/2023,Sports & Outdoors,Dumbbell Set,2,$316.27,632.54,credit card,USA,24.0,2.0,150.0
+ORD10221,Suresh Sharma,suresh221@example.com,07-24-2024,Cloths,Running Shorts,5,182.6,913.0,Debit Card,USA,57.0,4.0,10.7
+ORD10113,Pooja Menon,pooja113@example.com,25-May-2024,toys,Board Game,10,425.18,4251.8,Cash on Delivery,UK,53.0,2.0,17.2
+ORD11079,Arun Rao,arun1079@example.com,10/09/2023,books,Biography,8,174.86,1398.88,credit card,india,24.0,2.0,3.2
+ORD11471,Sneha Menon,sneha1471@example.com,05-Jan-2023,Beauty,Lipstick,4,115.4,461.6,Credit Card,UK,,,14.9
+ORD10174,Pooja Reddy,pooja174@example.com,30-Nov-2024,clothing,Jacket,3,194.67,584.01,Credit Card,USA,21.0,3.0,27.7
+ORD11470,Aditya Gupta,aditya1470@example.com,06-30-2023,toys,RC Car,1,324.26,324.26,Cash on Delivery,USA,61.0,1.0,15.4
+ORD11187,Sneha Sharma,sneha1187@example.com,2024-09-14,Grocery,Basmati Rice,3,56.91,170.73,Credit Card,UK,45.0,3.0,2.5
+ORD11285,Arun Nair,arun1285@example.com,06/08/2024,TOYS,Board Game,8,257.42,,COD,USA,19.0,5.0,18.4
+ORD11223,Arun Reddy,arun1223@example.com,2024-12-25,TOYS,Building Blocks,1,326.73,326.73,COD,United States,36.0,3.0,5.2
+ORD10018,Vijay Rao,vijay18@example.com,12-30-2023,HOME & KITCHEN,Blender,9,271.4,2442.6,Debit Card,Australia,33.0,4.0,9.8
+ORD11296,,,13-Mar-2023,toys,Building Blocks,5,419.74,2098.7,Net Banking,India,38.0,3.0,28.5
+ORD10285,Suresh Pillai,suresh285@example.com,05-31-2023,Clothing,Jacket,3,341.32,1023.96,Debit Card,Australia,60.0,1.0,29.3
+ORD10938,Anjali Gupta,anjali938@example.com,19/05/2024,CLOTHING,Cotton T-Shirt,9,111.67,1005.03,Cash on Delivery,india,62.0,2.0,22.0
+ORD10425,Pooja Iyer,,15/05/2024,Toy,Action Figure,3,36.19,108.57,Credit Card,UK,33.0,1.0,13.1
+ORD11244,Manoj Menon,manoj1244@example.com,10-Nov-2023,Grocery,Almonds,4,241.28,965.12,credit card,United States,40.0,5.0,25.4
+ORD10031,Rahul Gupta,rahul31@example.com,30-Mar-2024,GROCERY,Almonds,2,248.85,497.7,UPI ,United States,44.0,5.0,1.0
+ORD10893,Pooja Iyer,pooja893@example.com,18/05/2023,TOYS,Building Blocks,3,$50.23,150.69,Cash on Delivery,United Kingdom,63.0,,150.0
+ORD10210,Karthik Singh,karthik210@example.com,09-30-2023,electronics,Wireless Mouse,8,203.51,1628.08,,india,45.0,4.0,5.7
+ORD10575,Lakshmi Reddy,lakshmi575@example.com,30-Jul-2024,sports & outdoors,Yoga Mat,10,98.25,982.5,Debit Card,United States,25.0,1.0,11.3
+ORD10214,Lakshmi Nair,lakshmi214@example.com,02-Nov-2024,Books,Comic Book,10,251.56,2515.6,credit card,USA,38.0,4.0,-10.0
+ORD10585,Pooja Iyer,pooja585@example.com,03-Jul-2024,Beauty,Shampoo,7,233.97,1637.79,credit card,Canada,24.0,,10.8
+ORD10998,Karthik Kumar,,25/11/2024,Books,Cookbook,5,260.52,1302.6,UPI,Germany,58.0,,4.7
+ORD10479,Pooja Sharma,pooja479@example.com,2023-08-02,Book,Self-help Guide,3,441.78,1325.34,COD,Germany,42.0,4.0,-10.0
+ORD11067,Arun Kumar,arun1067@example.com,09-Sep-2023,Beauty,Sunscreen,4,9862.0,39448.0,credit card,india,31.0,2.0,8.1
+ORD11220,Manoj Gupta,manoj1220@example.com,23/12/2023,TOYS,Action Figure,1,186.33,186.33,COD,Germany,30.0,5.0,14.8
+ORD10810,Anjali Sharma,anjali810@example.com,03-08-2024,Beuty,Lipstick,4,323.46,1293.84,credit card,United States,33.0,3.0,24.0
+ORD10188,Ravi Gupta,ravi188@example.com,06-16-2024,clothing,Running Shorts,2,478.53,957.06,Credit Card,india,26.0,,26.2
+ORD10354,Meena Reddy,meena354@example.com,14-Apr-2024,Sports & Outdoors,Dumbbell Set,9,290.86,2617.74,Net Banking,usa,66.0,1.0,23.0
+ORD11149,Pooja Sharma,pooja1149@example.com,2023-12-02,sports & outdoors,Dumbbell Set,1,450.73,450.73,credit card,Australia,43.0,2.0,10.0
+ORD11208,  Rahul Nair  ,rahul1208@example.com,25-May-2023,BOOKS,Self-help Guide,6,75.97,455.82,Debit Card,Germany,,3.0,29.0
+ORD10147,Lakshmi Sharma,lakshmi147@example.com,14-Apr-2024,TOYS,Building Blocks,10,155.43,1554.3,Net Banking,UK,54.0,5.0,19.2
+ORD11469,Pooja Reddy,pooja1469example.com,05/08/2023,Beauty,Lipstick,6,355.94,2135.64,Debit Card,Canada,32.0,3.0,21.0
+ORD11068,Divya Iyer,divya1068@example.com,07-Nov-2024,Groceries,Basmati Rice,,139.82,,Credit Card,usa,23.0,3.0,11.6
+ORD10083,Anjali Sharma,anjali83@example.com,13/04/2023,Toys,Building Blocks,2,387.86,775.72,Credit Card,United States,46.0,2.0,13.3
+ORD10722,,,05-Dec-2023,grocery,Basmati Rice,5,37.14,185.7,Credit Card,india,22.0,5.0,9.6
+ORD10048,Manoj Iyer,manoj48@example.com,09-26-2023,electronics,Wireless Mouse,4,285.79,1143.16,UPI,Canada,38.0,0.0,11.6
+ORD11159,Lakshmi Sharma,lakshmi1159@example.com,05-30-2024,CLOTHING,Hoodie,-1,$393.25,-393.25,UPI ,India,46.0,2.0,4.8
+ORD10155,Vijay Nair,vijay155@example.com,03-29-2024,home & kitchen,Blender,5,217.88,1089.4,Debit Card,USA,29.0,1.0,12.4
+ORD10453,Anjali Pillai,anjali453@example.com,2023-07-08,sports & outdoors,Cycling Helmet,1,29.21,29.21,UPI ,Germany,46.0,4.0,22.5
+ORD11185,Aditya Reddy,aditya1185@example.com,27-Feb-2023,GROCERY,Almonds,5,293.62,1468.1,Credit Card,Canada,30.0,,20.4
+ORD10989,Lakshmi Reddy,lakshmi989@example.com,2024-05-08,electronics,USB-C Cable,1,15113.0,15113.0,credit card,usa,,4.0,16.6
+ORD11094,Pooja Sharma,pooja1094@example.com,24-Apr-2024,Groceries,Olive Oil,6,48.69,292.14,Net Banking,Canada,49.0,1.0,3.4
+ORD10873,Suresh Singh,suresh873@example.com,11-06-2024,Beauty,Moisturizer,10,,,Net Banking,United Kingdom,20.0,4.0,3.1
+ORD11279,Arun Rao,arun1279@example.com,09-Mar-2024,Electronic,Wireless Mouse,2,260.8,521.6,Net Banking,usa,26.0,5.0,10.7
+ORD11391,,,02/08/2023,Beuty,Moisturizer,4,123.73,494.92,Net Banking,Australia,37.0,5.0,21.5
+ORD11497,Sneha Pillai,sneha1497example.com,16-Dec-2023,Home and Kitchen,Cutlery Set,-10,97.26,-972.6,Net Banking,USA,33.0,2.0,26.7
+ORD10179,Aditya Sharma,aditya179@example.com,2024-04-05,sports & outdoors,Dumbbell Set,9,349.46,3145.14,Net Banking,UK,19.0,4.0,19.3
+ORD11191,Divya Rao,divya1191@example.com,18-Oct-2024,toys,Board Game,,113.2,,Credit Card,United States,,1.0,12.5
+ORD11063,Anjali Gupta,anjali1063@example.com,08-20-2023,ELECTRONICS,Earbuds,2,454.82,909.64,COD,Canada,39.0,3.0,9.3
+ORD11490,Sneha Pillai,sneha1490@example.com,2023-03-09,beauty,Lipstick,6,315.52,1893.12,credit card,usa,63.0,4.0,-10.0
+ORD11255,Karthik Singh,karthik1255@example.com,09/10/2023,BOOKS,Cookbook,1,36.23,36.23,COD,USA,70.0,1.0,29.6
+ORD11193,Divya Sharma,divya1193@example.com,12-07-2023,Toys,Action Figure,4,129.23,516.92,Cash on Delivery,Australia,41.0,5.0,16.9
+ORD10363,Pooja Singh,pooja363@example.com,11-Apr-2023,Sports,Cricket Bat,2,319.93,639.86,Cash on Delivery,Australia,28.0,6.0,19.7
+ORD10426,Pooja Kumar,pooja426@example.com,06/07/2024,Home and Kitchen,LED Lamp,9,206.47,1858.23,COD,Canada,41.0,3.0,10.8
+ORD11336,  Lakshmi Menon  ,lakshmi1336@example.com,01/06/2024,TOYS,RC Car,7,240.44,1683.08,credit card,Australia,46.0,5.0,18.3
+ORD11247,Anjali Iyer,anjali1247@example.com,14-Jun-2023,Sports,Cricket Bat,6,198.24,1189.44,Cash on Delivery,India,63.0,5.0,23.4
+ORD10346,,,22-Sep-2024,SPORTS & OUTDOORS,Football,5,282.75,1413.75,UPI,USA,26.0,4.0,17.8
+ORD11281,Arun Menon,arun1281@example.com,07-Aug-2024,TOYS,Board Game,6,128.07,768.42,COD,United States,69.0,3.0,10.2
+ORD11288,Manoj Rao,manoj1288@example.com,2024-05-22,Grocery,Almonds,,$188.66,,UPI,United States,34.0,2.0,4.6
+ORD11393,Karthik Nair,karthik1393example.com,2024-11-26,Clothing,Cotton T-Shirt,7,370.8,2595.6,Debit Card,United States,21.0,4.0,6.5
+ORD10707,Vijay Nair,vijay707@example.com,30/03/2024,Home and Kitchen,Cutlery Set,7,287.42,2011.94,credit card,Canada,63.0,4.0,27.8
+ORD11344,Priya Menon,priya1344@example.com,17-Jun-2024,clothing,Cotton T-Shirt,,85.8,,UPI,usa,46.0,1.0,14.6
+ORD10634,Lakshmi Sharma,lakshmi634@example.com,31/12/2023,Electronic,Wireless Mouse,9,486.91,4382.19,UPI ,Canada,53.0,1.0,25.3
+ORD10765,Lakshmi Rao,lakshmi765@example.com,04-Apr-2023,books,Cookbook,5,447.74,2238.7,Cash on Delivery,india,44.0,3.0,4.7
+ORD10679,,,26-Jul-2024,TOYS,Action Figure,5,72.04,360.2,UPI,UK,19.0,4.0,3.1
+ORD10243,Meena Rao,meena243@example.com,05-24-2024,electronics,Bluetooth Speaker,4,215.39,861.56,Debit Card,india,,5.0,14.0
+ORD10869,Lakshmi Nair,lakshmi869@example.com,2024-07-31,Sports & Outdoors,Cycling Helmet,9,479.92,4319.28,credit card,United Kingdom,40.0,2.0,7.8
+ORD10578,Anjali Nair,anjali578@example.com,28/07/2024,Sports,Dumbbell Set,5,156.15,780.75,Cash on Delivery,Australia,36.0,4.0,20.3
+ORD11386,Vijay Nair,vijay1386@example.com,06-28-2024,Books,Comic Book,7,348.65,,credit card,USA,,3.0,1.9
+ORD11078,Sneha Gupta,sneha1078@example.com,2023-03-30,Home and Kitchen,Cutlery Set,5,7180.5,35902.5,UPI,usa,58.0,6.0,9.1
+ORD10962,Ravi Kumar,ravi962@example.com,12-05-2023,TOYS,Action Figure,10,152.59,1525.9,Debit Card,USA,,,15.6
+ORD10471,Sneha Gupta,sneha471@example.com,2023-05-19,GROCERY,Green Tea,5,418.63,2093.15,Debit Card,United States,21.0,1.0,19.5
+ORD10435,Vijay Nair,vijay435@example.com,09/06/2024,BEAUTY,Shampoo,9,296.83,2671.47,credit card,Australia,39.0,1.0,8.1
+ORD11475,Ravi Singh,ravi1475@example.com,29/05/2024,sports & outdoors,Cycling Helmet,7,52.99,370.93,credit card,Germany,40.0,3.0,17.0
+ORD10588,Lakshmi Nair,lakshmi588@example.com,09-18-2024,SPORTS & OUTDOORS,Dumbbell Set,4 units,101.77,507.08,,Australia,,3.0,15.2
+ORD10308,,,06-18-2023,toys,Action Figure,2,259.39,518.78,Debit Card,UK,41.0,5.0,5.6
+ORD11432,Suresh Reddy,suresh1432@example.com,01/08/2024,Toy,Board Game,9,221.29,1991.61,Cash on Delivery,india,25.0,2.0,25.8
+ORD10430,Pooja Pillai,pooja430example.com,2023-06-16,grocery,Honey,7,16962.5,118737.5,UPI ,india,59.0,1.0,27.1
+ORD11029,Pooja Iyer,pooja1029@example.com,12/12/2023,Cloths,Denim Jeans,5,459.57,2297.85,Credit Card,UK,54.0,1.0,10.7
+ORD10398,Rahul Rao,rahul398@example.com,2023-10-22,Clothing,Hoodie,9,379.68,3417.12,UPI ,Canada,23.0,3.0,9.2
+ORD10423,Aditya Reddy,aditya423@example.com,07-Nov-2023,Sports & Outdoors,Dumbbell Set,3,197.34,592.02,Cash on Delivery,UK,22.0,1.0,28.4
+ORD10370,Sneha Nair,sneha370@example.com,25-Apr-2023,clothing,Jacket,5,292.73,1463.65,Net Banking,Australia,23.0,5.0,17.1
+ORD10054,Anjali Kumar,anjali54@example.com,02/06/2023,Cloths,Jacket,8,341.8,2734.4,credit card,UK,56.0,1.0,24.1
+ORD11452,Meena Pillai,meena1452@example.com,26/12/2023,BEAUTY,Shampoo,10,302.56,3025.6,credit card,UK,19.0,2.0,3.1
+ORD10599,Priya Gupta,priya599@example.com,02/02/2023,Toy,RC Car,5,107.1,535.5,Credit Card,Germany,18.0,5.0,9.8
+ORD10613,Meena Reddy,meena613@example.com,03-30-2023,grocery,Almonds,7,177.6,1243.2,Credit Card,Germany,52.0,4.0,8.8
+ORD10312,Manoj Pillai,manoj312@example.com,2023-07-31,GROCERY,Green Tea,-8,446.23,-3569.84,Credit Card,Canada,32.0,4.0,20.9
+ORD10964,  Rahul Kumar  ,rahul964@example.com,2023-04-07,books,Self-help Guide,6,16622.5,99685.0,UPI,Australia,,1.0,24.3
+ORD10997,,,10-Dec-2024,Grocery,Green Tea,5,342.9,1714.5,credit card,india,150.0,1.0,21.0
+ORD11272,,,11-Feb-2023,books,Self-help Guide,9,,,,India,19.0,5.0,12.9
+ORD10109,Divya Iyer,divya109@example.com,2024-12-03,home & kitchen,Non-stick Pan,10,397.1,3971.0,Credit Card,India,21.0,4.0,21.1
+ORD10661,Arun Rao,arun661@example.com,2023-07-24,Beauty,Face Wash,10,214.71,2147.1,Net Banking,USA,18.0,,13.1
+ORD10743,Karthik Rao,karthik743@example.com,14/09/2023,Sports & Outdoors,Dumbbell Set,6,242.06,1452.36,Cash on Delivery,Australia,29.0,1.0,7.2
+ORD10100,Vijay Kumar,vijay100@example.com,16-Jun-2024,Home & Kitchen,Storage Box,3,100.4,301.2,UPI,United Kingdom,38.0,1.0,16.6
+ORD10538,Divya Pillai,divya538@example.com,,Sports,Dumbbell Set,2,141.8,283.6,UPI ,usa,38.0,-1.0,0.5
+ORD10720,Aditya Pillai,aditya720@example.com,02/07/2024,Groceries,Green Tea,2,429.87,859.74,credit card,UK,68.0,3.0,4.2
+ORD11430,Lakshmi Sharma,lakshmi1430@example.com,06-15-2023,Home & Kitchen,Cutlery Set,2,,,Net Banking,USA,31.0,3.0,5.8
+ORD10266,Suresh Iyer,suresh266@example.com,30-Oct-2024,Beauty,Lipstick,7,463.36,3243.52,credit card,United States,58.0,1.0,20.6
+ORD11046,Sneha Iyer,,06-Feb-2023,toys,Board Game,,488.67,,Cash on Delivery,Germany,40.0,3.0,8.0
+ORD10296,Ravi Menon,ravi296@example.com,23/12/2023,Beauty,Lipstick,8,397.05,3176.4,UPI,usa,24.0,2.0,5.0
+ORD11107,Meena Iyer,meena1107@example.com,,books,Fiction Novel,3,375.03,1125.09,UPI ,Australia,50.0,1.0,8.3
+ORD10461,Priya Nair,priya461@example.com,2023-04-07,clothing,Cotton T-Shirt,5,456.92,2284.6,Cash on Delivery,Canada,66.0,4.0,22.2
+ORD11075,Pooja Gupta,pooja1075@example.com,06-21-2024,Home and Kitchen,Storage Box,1,496.63,496.63,Cash on Delivery,Canada,63.0,4.0,16.1
+ORD11031,Pooja Pillai,pooja1031@example.com,06-Jan-2024,grocery,Honey,1,298.36,298.36,Cash on Delivery,usa,56.0,1.0,6.5
+ORD11415,,,18-Nov-2024,BOOKS,Fiction Novel,,234.7,,UPI ,India,49.0,,6.7
+ORD10377,Vijay Menon,,03-12-2023,Beuty,Lipstick,5,268.52,1342.6,UPI,United States,31.0,5.0,23.4
+ORD10286,Meena Rao,meena286@example.com,14/08/2024,Home & Kitchen,LED Lamp,3,214.8,644.4,Net Banking,india,49.0,5.0,17.4
+ORD11495,Aditya Singh,aditya1495@example.com,,Sports & Outdoors,Dumbbell Set,9,436.0,3924.0,Debit Card,UK,32.0,,7.1
+ORD11000,Pooja Nair,pooja1000@example.com,03/06/2024,Beauty,Moisturizer,10,148.79,1487.9,credit card,Germany,56.0,2.0,15.3
+ORD10126,Aditya Reddy,aditya126@example.com,10-26-2024,HOME & KITCHEN,Blender,3,77.37,232.11,Cash on Delivery,India,60.0,3.0,26.4
+ORD10327,  Manoj Iyer  ,manoj327@example.com,01-27-2023,Clothing,Running Shorts,1,482.72,,UPI ,India,32.0,4.0,0.9
+ORD10292,Pooja Singh,pooja292@example.com,27/10/2024,Grocery,Basmati Rice,3,399.7,1199.1,Debit Card,Germany,40.0,4.0,7.7
+ORD10590,Rahul Singh,rahul590@example.com,2024-07-05,toys,Action Figure,4,207.26,829.04,UPI ,United Kingdom,57.0,5.0,21.7
+ORD10924,Arun Pillai,arun924@example.com,26-Jan-2024,sports & outdoors,Football,9,$495.12,4456.08,UPI,india,53.0,2.0,0.5
+ORD10528,Priya Rao,priya528@example.com,24-Jul-2024,toys,Action Figure,6,54.5,277.0,Cash on Delivery,United Kingdom,51.0,1.0,11.3
+ORD11131,Ravi Sharma,ravi1131@example.com,18-Jul-2023,Toy,Action Figure,7,103.67,725.69,credit card,India,47.0,1.0,9.8
+ORD10355,Arun Iyer,arun355@example.com,17-Oct-2023,Book,Fiction Novel,4,7.45,29.8,COD,Australia,63.0,4.0,4.0
+ORD11422,Meena Rao,meena1422example.com,08/12/2024,Beuty,Shampoo,1,112.55,112.55,credit card,USA,45.0,3.0,19.2
+ORD11269,  Manoj Pillai  ,manoj1269@example.com,29-May-2023,CLOTHING,Cotton T-Shirt,-9,2770.5,-24934.5,Credit Card,Germany,22.0,2.0,14.2
+ORD10170,Rahul Pillai,rahul170@example.com,22-Jul-2024,Home and Kitchen,Non-stick Pan,,282.21,,UPI ,Canada,58.0,4.0,5.2
+ORD11027,Ravi Pillai,ravi1027@example.com,2024-09-29,Sports,Yoga Mat,1,429.76,429.76,UPI,India,24.0,5.0,12.5
+ORD11198,Ravi Gupta,ravi1198@example.com,06-Sep-2023,ELECTRONICS,Bluetooth Speaker,7,,,Credit Card,UK,20.0,2.0,3.2
+ORD10670,Priya Reddy,priya670@example.com,2023-09-09,Electronics,USB-C Cable,6,18.26,109.56,Credit Card,usa,51.0,2.0,23.3
+ORD11150,Divya Iyer,divya1150@example.com,08-29-2024,sports & outdoors,Yoga Mat,4,27.68,110.72,Net Banking,india,36.0,2.0,7.7
+ORD11319,Rahul Rao,rahul1319example.com,11-20-2024,toys,RC Car,9,304.03,2736.27,COD,United States,,,0.9
+ORD10209,Ravi Sharma,ravi209@example.com,2023-07-23,Grocery,Basmati Rice,3,203.33,609.99,UPI,Canada,68.0,2.0,24.8
+ORD10914,Ravi Menon,ravi914@example.com,21/12/2024,SPORTS & OUTDOORS,Yoga Mat,,415.2,,,United States,18.0,3.0,22.9
+ORD11142,Suresh Rao,suresh1142@example.com,01-12-2024,clothing,Cotton T-Shirt,10,49.69,496.9,Credit Card,Canada,29.0,,15.1
+ORD10140,Sneha Iyer,sneha140@example.com,08/05/2024,SPORTS & OUTDOORS,Dumbbell Set,,181.64,,COD,india,29.0,5.0,16.0
+ORD11121,Anjali Kumar,anjali1121@example.com,15/03/2023,BEAUTY,Shampoo,2,211.12,422.24,Net Banking,UK,42.0,3.0,3.6
+ORD11054,Anjali Nair,anjali1054@example.com,04-13-2024,SPORTS & OUTDOORS,Cycling Helmet,8,,,Credit Card,Canada,54.0,2.0,3.8
+ORD11113,Divya Pillai,divya1113@example.com,2024-06-03,toys,Building Blocks,,396.35,,COD,United States,51.0,3.0,5.7
+ORD11236,Manoj Sharma,manoj1236@example.com,01-15-2023,BEAUTY,Lipstick,1,421.31,421.31,Credit Card,UK,49.0,1.0,17.4
+ORD11242,Meena Rao,meena1242@example.com,11/11/2024,Clothing,Denim Jeans,3,238.55,715.65,Cash on Delivery,usa,44.0,5.0,7.5
+ORD11087,Divya Nair,,09-Dec-2023,grocery,Green Tea,5,157.76,,Cash on Delivery,Canada,50.0,,9.8
+ORD11217,Suresh Pillai,,2024-02-20,Groceries,Basmati Rice,10,395.82,3958.2,Credit Card,UK,33.0,4.0,3.5
+ORD10788,Vijay Reddy,vijay788@example.com,2024-05-25,Beauty,Lipstick,4,59.51,238.04,Cash on Delivery,Canada,56.0,3.0,18.0
+ORD10010,Rahul Kumar,rahul10@example.com,,toys,RC Car,3,17.27,51.81,Net Banking,USA,42.0,2.0,10.5
+ORD10777,Arun Menon,arun777@example.com,2023-01-30,Electronics,Power Bank,4,380.45,1521.8,UPI,usa,38.0,3.0,0.1
+ORD10282,Pooja Singh,pooja282@example.com,16/06/2023,Book,Self-help Guide,6,377.68,2266.08,Debit Card,Australia,29.0,5.0,19.4
+ORD10291,Rahul Gupta,rahul291@example.com,04-Jan-2024,Toy,Board Game,1,443.18,443.18,UPI,india,51.0,5.0,23.6
+ORD10601,Rahul Rao,rahul601@example.com,2023-01-20,Beuty,Shampoo,2,16215.0,32430.0,Net Banking,india,60.0,,22.8
+ORD10543,  Ravi Iyer  ,ravi543@example.com,12/05/2024,Grocery,Honey,1,113.68,113.68,UPI,Australia,29.0,5.0,-10.0
+ORD10129,Vijay Menon,vijay129@example.com,2024-07-06,sports & outdoors,Cricket Bat,8,3522.5,28180.0,Debit Card,usa,56.0,,19.8
+ORD10323,Priya Iyer,priya323@example.com,2024-12-20,SPORTS & OUTDOORS,Football,1,,,Credit Card,india,70.0,,28.4
+ORD10899,Suresh Pillai,suresh899@example.com,2024-11-28,Clothing,Running Shorts,1,,,UPI,UK,30.0,4.0,5.9
+ORD10532,Anjali Menon,anjali532@example.com,25/04/2023,beauty,Sunscreen,5,337.52,1687.6,,Canada,34.0,4.0,5.9
+ORD10631,Arun Nair,,,grocery,Olive Oil,1,68.25,68.25,UPI,United States,54.0,,0.9
+ORD11293,Aditya Kumar,aditya1293@example.com,2024-11-11,Sports,Football,5,284.42,1422.1,UPI ,United Kingdom,60.0,5.0,4.2
+ORD10551,Arun Reddy,arun551@example.com,2023-01-14,Clothing,Jacket,5,495.29,2476.45,Net Banking,usa,39.0,1.0,14.6
+ORD10867,Karthik Kumar,karthik867@example.com,11/04/2023,Toy,Action Figure,2,214.12,428.24,Debit Card,Canada,64.0,2.0,15.4
+ORD10986,Rahul Rao,rahul986example.com,11-11-2024,Toy,RC Car,7,200.23,1401.61,UPI,india,69.0,2.0,18.6
+ORD10158,Meena Singh,meena158@example.com,29/12/2024,Sports & Outdoors,Football,3,252.83,758.49,credit card,United States,47.0,,9.7
+ORD10619,Karthik Nair,karthik619@example.com,01-15-2023,Electronic,Earbuds,5,376.57,1882.85,UPI ,usa,44.0,1.0,23.8
+ORD11419,Rahul Singh,rahul1419@example.com,22-Jan-2024,Home and Kitchen,Blender,6,290.43,1742.58,Cash on Delivery,Germany,19.0,5.0,27.2
+ORD11114,Pooja Menon,pooja1114@example.com,04-Sep-2023,books,Self-help Guide,1,266.92,266.92,Credit Card,UK,23.0,5.0,27.3
+ORD10195,Lakshmi Nair,lakshmi195@example.com,09-03-2024,beauty,Face Wash,3,173.45,520.35,Debit Card,USA,25.0,4.0,4.2
+ORD11366,Meena Rao,meena1366@example.com,10-Apr-2023,Groceries,Olive Oil,10,21.83,218.3,Credit Card,India,57.0,1.0,24.3
+ORD11061,Rahul Nair,rahul1061@example.com,06-Aug-2024,HOME & KITCHEN,LED Lamp,,$78.94,,COD,United States,66.0,3.0,29.9
+ORD10410,  Anjali Gupta  ,,11-13-2024,ELECTRONICS,Power Bank,,337.59,,UPI ,United States,40.0,,13.5
+ORD10096,Pooja Kumar,pooja96@example.com,2023-09-20,electronics,Earbuds,6,284.95,1709.7,UPI,USA,70.0,3.0,7.5
+ORD10628,Arun Kumar,arun628@example.com,2024-11-11,books,Biography,2,225.61,451.22,credit card,Germany,50.0,,19.1
+ORD10156,,,27/07/2023,sports & outdoors,Football,4,391.01,1564.04,UPI ,United States,,1.0,6.7
+ORD10419,Sneha Rao,sneha419@example.com,2024-06-07,GROCERY,Olive Oil,10,434.53,4345.3,UPI ,Canada,29.0,1.0,22.7
+ORD11270,Rahul Menon,rahul1270@example.com,16-Mar-2024,electronics,USB-C Cable,3,30.36,91.08,Debit Card,UK,57.0,2.0,24.4
+ORD10477,Lakshmi Kumar,lakshmi477@example.com,2023-08-20,BEAUTY,Sunscreen,1,187.68,187.68,Debit Card,United Kingdom,44.0,5.0,15.2
+ORD11434,Lakshmi Menon,lakshmi1434@example.com,08/10/2023,BEAUTY,Sunscreen,8,377.23,3017.84,,Germany,61.0,,21.0
+ORD10694,Lakshmi Iyer,lakshmi694@example.com,07-01-2024,home & kitchen,Cutlery Set,7,461.17,3228.19,COD,usa,59.0,4.0,21.3
+ORD11124,  Divya Singh  ,,20/06/2024,BOOKS,Biography,8,189.99,1519.92,Credit Card,India,63.0,,22.6
+ORD10447,Ravi Kumar,ravi447@example.com,09/03/2023,HOME & KITCHEN,LED Lamp,8,382.24,3057.92,Credit Card,UK,44.0,2.0,29.7
+ORD10664,Ravi Singh,ravi664@example.com,12-Oct-2024,ELECTRONICS,Bluetooth Speaker,9,372.25,3350.25,Credit Card,India,55.0,1.0,9.1
+ORD10178,,,07-Nov-2023,Electronics,Power Bank,5,6.83,34.15,Debit Card,India,42.0,4.0,29.7
+ORD10390,Lakshmi Gupta,lakshmi390@example.com,,HOME & KITCHEN,Non-stick Pan,6,483.12,2898.72,COD,Canada,30.0,3.0,10.8
+ORD11341,Arun Singh,arun1341@example.com,23-Jun-2024,beauty,Lipstick,9,353.69,3183.21,Debit Card,Germany,51.0,3.0,29.4
+ORD11134,Lakshmi Singh,lakshmi1134@example.com,2024-11-02,Sports & Outdoors,Dumbbell Set,2,251.42,,Cash on Delivery,india,58.0,,2.6
+ORD11292,Pooja Kumar,pooja1292@example.com,31-Jul-2023,books,Comic Book,8,355.91,2847.28,UPI,india,61.0,1.0,4.9
+ORD10651,Arun Nair,arun651@example.com,23/01/2023,Toy,Action Figure,7,87.27,610.89,,India,50.0,1.0,10.9
+ORD10618,Anjali Reddy,,2023-10-06,HOME & KITCHEN,Blender,,134.67,,credit card,United States,18.0,1.0,20.7
+ORD10682,Suresh Iyer,suresh682@example.com,2024-01-01,Sports & Outdoors,Cricket Bat,8,210.91,1687.28,COD,USA,67.0,4.0,20.6
+ORD10936,,,2024-02-08,BOOKS,Cookbook,10,131.77,1317.7,credit card,United States,40.0,2.0,22.7
+ORD10849,Arun Singh,arun849@example.com,2024-03-30,Toys,RC Car,9,21.72,195.48,,UK,54.0,2.0,17.7
+ORD10802,Suresh Reddy,suresh802@example.com,10-10-2024,TOYS,Building Blocks,9,91.99,827.91,credit card,Australia,35.0,1.0,29.2
+ORD10704,Pooja Sharma,,12-Aug-2024,Sports,Dumbbell Set,4,$399.67,1598.68,Cash on Delivery,UK,,4.0,14.3
+ORD10294,Anjali Rao,anjali294@example.com,29/04/2024,Home & Kitchen,Storage Box,7,498.24,3487.68,UPI,United States,58.0,,24.3
+ORD10584,Vijay Iyer,vijay584@example.com,2024-08-18,Books,Self-help Guide,5,452.24,2261.2,,United Kingdom,63.0,1.0,2.0
+ORD10941,Manoj Nair,manoj941@example.com,27/05/2024,sports & outdoors,Cycling Helmet,2,156.92,313.84,UPI,India,68.0,3.0,7.7
+ORD10088,Pooja Pillai,pooja88@example.com,13/07/2024,electronics,Bluetooth Speaker,9,235.22,2066.98,Cash on Delivery,United Kingdom,65.0,5.0,23.3
+ORD10041,Aditya Pillai,aditya41@example.com,12/05/2024,Home and Kitchen,Non-stick Pan,10,329.75,3297.5,credit card,india,23.0,6.0,6.4
+ORD11005,  Arun Sharma  ,arun1005@example.com,06/03/2023,Clothing,Cotton T-Shirt,6,146.09,876.54,UPI ,usa,,2.0,15.6
+ORD10620,Pooja Reddy,pooja620@example.com,21-Jul-2023,electronics,USB-C Cable,7,1494.0,10458.0,UPI,India,56.0,4.0,4.1
+ORD11377,Pooja Reddy,pooja1377@example.com,02-28-2023,grocery,Honey,4,408.94,,credit card,india,,,21.6
+ORD11442,Manoj Kumar,manoj1442@example.com,28-Oct-2024,Toys,RC Car,2,283.97,567.94,UPI,UK,62.0,5.0,11.1
+ORD11403,  Vijay Reddy  ,vijay1403@example.com,05-Mar-2023,Clothing,Cotton T-Shirt,1,148.55,148.55,Debit Card,Australia,37.0,1.0,24.8
+ORD11253,Vijay Rao,vijay1253@example.com,05-Jul-2024,sports & outdoors,Cycling Helmet,3,355.16,1065.48,Cash on Delivery,USA,69.0,4.0,14.4
+ORD10290,  Sneha Pillai  ,sneha290@example.com,2024-12-20,ELECTRONICS,Bluetooth Speaker,9,$47.09,423.81,Debit Card,India,40.0,5.0,21.8
+ORD11473,Manoj Sharma,manoj1473@example.com,2023-10-29,Cloths,Hoodie,6,220.06,1320.36,Net Banking,Australia,26.0,3.0,17.7
+ORD11320,Meena Singh,meena1320@example.com,05-23-2023,Grocery,Honey,8,151.81,1214.48,Credit Card,usa,40.0,3.0,4.1
+ORD10348,Lakshmi Singh,lakshmi348@example.com,2024-05-29,TOYS,RC Car,1,176.27,176.27,credit card,India,30.0,1.0,27.3
+ORD10571,  Karthik Gupta  ,karthik571@example.com,02-26-2023,Home and Kitchen,Cutlery Set,10,317.51,3175.1,credit card,India,42.0,4.0,25.7
+ORD10611,Sneha Reddy,sneha611@example.com,22-Jan-2023,Beauty,Face Wash,10,288.57,2885.7,UPI,Canada,45.0,3.0,9.4
+ORD11467,Pooja Singh,pooja1467@example.com,04/03/2024,Cloths,Running Shorts,10,102.67,1026.7,Debit Card,UK,46.0,2.0,4.7
+ORD11410,,,03-May-2024,Home and Kitchen,Non-stick Pan,3,441.4,1324.2,Debit Card,India,53.0,-1.0,19.7
+ORD11140,Ravi Reddy,ravi1140@example.com,11-21-2023,SPORTS & OUTDOORS,Cricket Bat,1,217.02,217.02,Net Banking,india,54.0,3.0,13.6
+ORD11030,,,03-10-2023,Sports & Outdoors,Cycling Helmet,6,305.65,1833.9,Cash on Delivery,UK,61.0,1.0,28.2
+ORD10741,Vijay Rao,,2024-09-02,clothing,Cotton T-Shirt,7,$281.83,1972.81,Debit Card,USA,32.0,4.0,7.2
+ORD10458,Meena Pillai,meena458@example.com,15-Dec-2023,Cloths,Jacket,5,92.32,,Debit Card,United States,27.0,5.0,22.7
+ORD10375,Ravi Nair,ravi375@example.com,02-Aug-2024,CLOTHING,Hoodie,8,117.7,941.6,Credit Card,Canada,45.0,,29.7
+ORD10333,Vijay Menon,vijay333@example.com,03-08-2024,Clothing,Running Shorts,7,441.31,3089.17,COD,United States,,2.0,26.0
+ORD10816,Ravi Singh,ravi816@example.com,16/11/2023,Cloths,Running Shorts,6,471.52,2829.12,Credit Card,UK,52.0,4.0,18.2
+ORD11375,  Divya Kumar  ,divya1375@example.com,2024-12-14,Toy,RC Car,3,229.88,689.64,UPI,UK,63.0,4.0,2.1
+ORD11138,Arun Reddy,arun1138@example.com,01/11/2023,Home and Kitchen,Cutlery Set,8,376.57,3012.56,Cash on Delivery,USA,62.0,4.0,13.3
+ORD10879,  Priya Gupta  ,priya879@example.com,10-06-2023,Electronics,Wireless Mouse,9,,,Cash on Delivery,india,43.0,5.0,17.5
+ORD11444,Priya Singh,priya1444@example.com,12/01/2024,Home & Kitchen,Non-stick Pan,9,65.54,589.86,COD,usa,50.0,1.0,16.6
+ORD10610,Suresh Gupta,suresh610@example.com,2024-07-03,Cloths,Cotton T-Shirt,6,135.03,810.18,UPI,Canada,51.0,2.0,15.1
+ORD10328,Rahul Nair,rahul328@example.com,09-13-2023,Toy,Building Blocks,2,147.27,294.54,Cash on Delivery,Canada,47.0,2.0,20.5
+ORD10318,Suresh Singh,suresh318@example.com,2023-06-01,SPORTS & OUTDOORS,Football,2,410.18,820.36,Cash on Delivery,USA,55.0,4.0,13.9
+ORD11211,Aditya Gupta,aditya1211@example.com,03/09/2024,Books,Biography,8,457.99,3663.92,Debit Card,USA,43.0,1.0,16.1
+ORD11058,Priya Rao,priya1058@example.com,23/06/2023,Sports & Outdoors,Cricket Bat,7,278.45,,Credit Card,United States,52.0,4.0,19.1
+ORD10167,Suresh Pillai,suresh167@example.com,06-24-2023,grocery,Basmati Rice,8,384.41,3075.28,credit card,Germany,68.0,4.0,10.5
+ORD10012,Priya Pillai,priya12@example.com,2023-06-23,SPORTS & OUTDOORS,Cricket Bat,7,334.14,2338.98,Credit Card,UK,45.0,3.0,6.4
+ORD10171,Anjali Singh,anjali171@example.com,08-31-2023,Clothing,Denim Jeans,8,72.92,583.36,UPI,Canada,53.0,2.0,17.3
+ORD10260,Manoj Nair,manoj260@example.com,,BEAUTY,Sunscreen,4,33.33,133.32,,USA,51.0,2.0,19.8
+ORD10887,Priya Rao,priya887@example.com,24/05/2023,electronics,Bluetooth Speaker,7,305.74,2140.18,COD,India,33.0,1.0,19.8
+ORD10930,Ravi Rao,ravi930@example.com,12-07-2024,Beuty,Moisturizer,5,307.74,1538.7,UPI ,USA,46.0,3.0,18.7
+ORD10859,  Sneha Menon  ,sneha859@example.com,25/09/2023,ELECTRONICS,Bluetooth Speaker,5,,,COD,Canada,26.0,4.0,25.0
+ORD10138,Anjali Nair,anjali138@example.com,19-Sep-2024,Electronic,Wireless Mouse,6,290.07,1740.42,COD,Australia,23.0,2.0,27.9
+ORD10549,Anjali Reddy,anjali549@example.com,08-25-2024,Home & Kitchen,Non-stick Pan,3,,,Credit Card,USA,39.0,2.0,23.9
+ORD10982,Arun Singh,arun982example.com,2024-11-29,beauty,Face Wash,3,499.25,1497.75,Cash on Delivery,Canada,40.0,2.0,22.5
+ORD10915,Arun Iyer,arun915@example.com,05-Aug-2023,GROCERY,Almonds,6,299.53,1797.18,UPI,usa,66.0,,8.5
+ORD10839,Aditya Iyer,aditya839@example.com,12-13-2024,grocery,Green Tea,10,162.64,1626.4,UPI,Germany,35.0,5.0,16.0
+ORD10558,Aditya Reddy,aditya558@example.com,12-Apr-2024,home & kitchen,Storage Box,8,56.1,448.8,UPI ,India,44.0,1.0,6.9
+ORD10139,Priya Sharma,priya139@example.com,2024-06-20,SPORTS & OUTDOORS,Cricket Bat,8,262.86,2102.88,Cash on Delivery,USA,31.0,1.0,1.6
+ORD11361,Rahul Menon,,22/01/2023,grocery,Honey,1,$472.29,472.29,credit card,United Kingdom,47.0,3.0,22.7
+ORD10943,Ravi Singh,ravi943@example.com,2023-09-23,Cloths,Denim Jeans,7,394.12,2708.84,,usa,54.0,3.0,5.7
+ORD10224,Manoj Kumar,manoj224@example.com,2023-11-05,SPORTS & OUTDOORS,Cycling Helmet,9,175.36,1578.24,Net Banking,usa,68.0,3.0,12.1
+ORD11381,Ravi Rao,ravi1381@example.com,,electronics,USB-C Cable,,,,Cash on Delivery,United Kingdom,58.0,1.0,4.0
+ORD10409,Manoj Reddy,manoj409@example.com,03-Nov-2024,CLOTHING,Jacket,-8,88.68,-709.44,COD,United States,21.0,3.0,1.2
+ORD10325,Priya Rao,priya325@example.com,12-Feb-2024,Beuty,Face Wash,4,375.0,1450.0,Credit Card,United States,,3.0,29.9
+ORD10299,,,22/11/2023,Electronics,Wireless Mouse,3,371.92,1115.76,UPI ,Canada,21.0,2.0,21.8
+ORD11097,Pooja Iyer,pooja1097@example.com,2024-05-01,books,Fiction Novel,6,5033.5,30201.0,Credit Card,United States,37.0,1.0,25.0
+ORD11494,Lakshmi Sharma,lakshmi1494@example.com,07-19-2023,Electronic,Wireless Mouse,9,10.33,92.97,Cash on Delivery,usa,63.0,3.0,21.1
+ORD10721,Suresh Rao,suresh721@example.com,2023-07-18,SPORTS & OUTDOORS,Yoga Mat,6,78.66,471.96,credit card,United States,-5.0,3.0,13.1
+ORD11445,Suresh Reddy,suresh1445@example.com,24/04/2023,sports & outdoors,Cricket Bat,9,$269.7,2427.3,UPI,USA,59.0,2.0,25.2
+ORD11022,Anjali Sharma,anjali1022@example.com,13/09/2024,GROCERY,Honey,10,57.39,573.9,Net Banking,USA,53.0,4.0,29.4
+ORD10942,Manoj Nair,manoj942@example.com,23/05/2024,Groceries,Basmati Rice,5,339.95,1699.75,UPI ,India,,1.0,19.3
+ORD10573,Vijay Nair,vijay573@example.com,2023-05-20,TOYS,Building Blocks,10,298.25,2982.5,COD,United States,19.0,,26.0
+ORD10503,  Priya Reddy  ,priya503example.com,21/12/2024,toys,Building Blocks,5,194.62,973.1,Net Banking,Australia,64.0,2.0,25.4
+ORD10605,Aditya Nair,aditya605@example.com,03-24-2024,Cloths,Cotton T-Shirt,9,37.95,,Cash on Delivery,United Kingdom,46.0,2.0,10.7
+ORD11378,Meena Menon,meena1378@example.com,13-Jun-2024,CLOTHING,Hoodie,5,476.43,2382.15,Cash on Delivery,Australia,,1.0,5.5
+ORD10003,Vijay Menon,vijay3@example.com,01-01-2023,Electronics,Earbuds,5,4164.5,20822.5,Debit Card,United Kingdom,58.0,3.0,23.4
+ORD10428,Pooja Sharma,pooja428@example.com,,Books,Comic Book,2,156.75,313.5,,India,36.0,1.0,3.6
+ORD10467,Manoj Nair,manoj467@example.com,28-Nov-2024,Beauty,Shampoo,8,429.61,3436.88,Credit Card,USA,54.0,1.0,29.9
+ORD10321,  Suresh Sharma  ,suresh321@example.com,01-06-2023,electronics,USB-C Cable,2,289.02,578.04,UPI,india,69.0,1.0,6.1
+ORD10005,,,2023-12-14,ELECTRONICS,Wireless Mouse,9,70.49,634.41,Net Banking,Canada,40.0,1.0,3.0
+ORD10222,Lakshmi Gupta,lakshmi222@example.com,2024-03-01,Grocery,Basmati Rice,10,283.42,2834.2,Cash on Delivery,india,49.0,3.0,25.5
+ORD10547,Vijay Nair,vijay547@example.com,12-10-2023,BOOKS,Cookbook,9,162.37,1461.33,UPI ,india,21.0,4.0,11.8
+ORD10807,Karthik Rao,karthik807@example.com,22-Sep-2023,Books,Cookbook,9,355.52,,Net Banking,Canada,27.0,4.0,8.4
+ORD10039,Lakshmi Iyer,lakshmi39@example.com,02-28-2023,clothing,Running Shorts,8,462.46,3699.68,UPI,Australia,46.0,5.0,9.3
+ORD10542,Vijay Menon,vijay542@example.com,02-16-2023,Home and Kitchen,Non-stick Pan,10,136.8,1368.0,Credit Card,United Kingdom,64.0,2.0,20.4
+ORD10242,Vijay Pillai,vijay242@example.com,12-Dec-2024,BOOKS,Self-help Guide,6,67.6,405.6,Debit Card,Canada,66.0,3.0,9.7
+ORD10136,Rahul Gupta,rahul136@example.com,08-Jul-2023,Toy,Board Game,1,91.53,41.53,UPI ,Germany,41.0,5.0,28.8
+ORD11234,Priya Reddy,priya1234@example.com,06-13-2024,toys,Puzzle Set,6,22087.5,132525.0,UPI,United Kingdom,53.0,-1.0,16.9
+ORD11376,Ravi Kumar,ravi1376@example.com,24/02/2023,home & kitchen,Cutlery Set,5,207.41,1037.05,UPI ,usa,67.0,4.0,9.7
+ORD10834,Sneha Nair,sneha834@example.com,19-May-2024,Toys,RC Car,9,389.46,3505.14,Cash on Delivery,United Kingdom,19.0,5.0,21.5
+ORD11088,Meena Iyer,meena1088@example.com,2024-02-12,Home and Kitchen,Storage Box,3,414.81,1244.43,Credit Card,United Kingdom,47.0,2.0,26.3
+ORD11108,Meena Reddy,meena1108@example.com,06/11/2024,Toys,Puzzle Set,10,164.42,1644.2,UPI ,Australia,62.0,5.0,15.0
+ORD10811,Karthik Reddy,karthik811@example.com,04-15-2023,Electronics,USB-C Cable,-8,39.72,-317.76,UPI ,usa,62.0,5.0,29.8
+ORD11420,Arun Gupta,arun1420@example.com,05/03/2023,electronics,Earbuds,7,280.17,1911.19,COD,USA,57.0,5.0,28.3
+ORD10581,Suresh Pillai,suresh581@example.com,16-Aug-2024,Books,Fiction Novel,4,106.33,425.32,Credit Card,UK,37.0,4.0,9.0
+ORD11041,Divya Reddy,divya1041example.com,27/05/2024,toys,RC Car,1,,,Debit Card,India,33.0,3.0,27.5
+ORD11397,Manoj Sharma,manoj1397@example.com,2024-03-29,BOOKS,Comic Book,,292.55,,Debit Card,United Kingdom,22.0,2.0,7.5
+ORD11443,Karthik Reddy,karthik1443@example.com,04/10/2023,Sports & Outdoors,Cricket Bat,4,20098.5,80394.0,Net Banking,usa,67.0,5.0,27.1
+ORD10376,Ravi Pillai,ravi376@example.com,24-Jun-2024,Clothing,Jacket,2,48.43,96.86,UPI ,Australia,46.0,,19.4
+ORD10314,,,12-Sep-2023,Sports & Outdoors,Yoga Mat,8,5.32,42.56,UPI,United Kingdom,27.0,5.0,1.0
+ORD10442,Ravi Kumar,ravi442@example.com,2023-07-03,HOME & KITCHEN,LED Lamp,3,119.75,359.25,UPI,Australia,45.0,,23.2
+ORD10319,Priya Menon,priya319example.com,11-05-2024,Grocery,Green Tea,3,490.97,1472.91,UPI ,United States,59.0,5.0,23.6
+ORD11417,Sneha Menon,sneha1417@example.com,17-Aug-2023,Sports,Dumbbell Set,10,272.84,2728.4,Net Banking,Australia,32.0,1.0,15.4
+ORD10855,Karthik Kumar,karthik855@example.com,06-28-2024,BEAUTY,Moisturizer,4,476.41,1905.64,Credit Card,USA,34.0,2.0,2.3
+ORD11176,  Arun Nair  ,arun1176@example.com,05-Jul-2023,HOME & KITCHEN,Non-stick Pan,2,393.99,787.98,UPI,UK,55.0,2.0,22.9
+ORD10424,Sneha Iyer,sneha424@example.com,24-Jan-2023,Beauty,Sunscreen,,64.44,,Debit Card,India,48.0,2.0,20.8
+ORD10553,Vijay Pillai,vijay553@example.com,01-Apr-2023,sports & outdoors,Football,1,390.65,340.65,Credit Card,Canada,61.0,5.0,-10.0
+ORD10594,Pooja Iyer,pooja594@example.com,06-Apr-2024,Home and Kitchen,Blender,,317.75,,Credit Card,india,62.0,5.0,23.0
+ORD10967,,,15/11/2024,clothing,Running Shorts,3,497.37,1492.11,Debit Card,USA,53.0,1.0,20.0
+ORD11232,Aditya Kumar,aditya1232@example.com,26/03/2024,Sports & Outdoors,Dumbbell Set,4,428.77,1715.08,COD,usa,37.0,,15.8
+ORD11299,Divya Kumar,divya1299@example.com,28-Oct-2023,BEAUTY,Shampoo,6,497.16,2982.96,Debit Card,Germany,42.0,1.0,27.2
+ORD10070,  Lakshmi Pillai  ,lakshmi70@example.com,2023-12-01,Toys,Puzzle Set,3,340.13,1020.39,Debit Card,Germany,21.0,1.0,28.6
+ORD10672,Sneha Iyer,,18-Oct-2024,Electronics,Earbuds,2,302.32,604.64,credit card,India,60.0,5.0,10.2
+ORD10227,Ravi Singh,ravi227@example.com,11-09-2023,Groceries,Olive Oil,3,484.18,1452.54,UPI,Germany,25.0,1.0,15.7
+ORD10767,Divya Kumar,divya767@example.com,08-25-2023,toys,Action Figure,10,,,Net Banking,Australia,,3.0,1.3
+ORD10892,Karthik Nair,karthik892@example.com,2024-11-20,Home & Kitchen,Non-stick Pan,8,90.02,720.16,credit card,India,48.0,4.0,4.1
+ORD10736,Anjali Reddy,anjali736@example.com,09-11-2024,HOME & KITCHEN,Non-stick Pan,7,499.18,3594.26,Cash on Delivery,USA,63.0,5.0,27.3
+ORD11450,Lakshmi Reddy,lakshmi1450@example.com,29-Jul-2023,Beauty,Moisturizer,1,38.41,38.41,Credit Card,Australia,70.0,3.0,6.9
+ORD10066,Lakshmi Pillai,lakshmi66@example.com,01-17-2023,Cloths,Denim Jeans,10,164.2,1642.0,COD,Australia,66.0,,25.9
+ORD10393,Lakshmi Reddy,lakshmi393@example.com,24/12/2024,GROCERY,Basmati Rice,10,488.36,4883.6,COD,Canada,22.0,5.0,26.9
+ORD10579,Arun Menon,arun579@example.com,2023-05-09,BOOKS,Fiction Novel,4,381.32,1525.28,COD,india,40.0,4.0,17.6
+ORD10024,Anjali Nair,anjali24@example.com,2024-04-17,Electronic,Power Bank,1,314.58,314.58,COD,usa,69.0,,29.8
+ORD10211,Vijay Iyer,vijay211@example.com,2023-03-02,Book,Self-help Guide,7,121.57,850.99,COD,Germany,62.0,4.0,7.7
+ORD11205,Priya Iyer,priya1205@example.com,08-Oct-2024,SPORTS & OUTDOORS,Cycling Helmet,3,177.84,533.52,UPI,usa,40.0,5.0,10.9
+ORD10843,Anjali Sharma,anjali843@example.com,2024-03-09,CLOTHING,Jacket,10,$291.89,2918.9,Net Banking,UK,58.0,3.0,0.1
+ORD10536,Anjali Rao,anjali536@example.com,06-Nov-2024,grocery,Green Tea,7,493.32,3453.24,Net Banking,UK,55.0,2.0,29.3
+ORD11350,Arun Nair,arun1350@example.com,25-Nov-2023,sports & outdoors,Cycling Helmet,7,406.34,2844.38,Net Banking,UK,33.0,5.0,2.8
+ORD10711,Anjali Sharma,anjali711@example.com,24-Dec-2024,Toys,Board Game,3,8.49,25.47,Credit Card,United States,32.0,5.0,26.8
+ORD10085,Karthik Singh,karthik85@example.com,01-Dec-2023,Grocery,Basmati Rice,,34.93,,UPI ,india,52.0,3.0,29.2
+ORD11404,Divya Sharma,divya1404@example.com,2023-11-21,ELECTRONICS,Earbuds,10,33.02,,Cash on Delivery,UK,22.0,1.0,15.7
+ORD10272,Divya Menon,divya272@example.com,10/03/2024,GROCERY,Green Tea,7,118.24,827.68,Debit Card,UK,23.0,3.0,26.2
+ORD11167,Sneha Reddy,sneha1167@example.com,10/12/2023,HOME & KITCHEN,Blender,5,13366.5,66832.5,Net Banking,Canada,66.0,4.0,21.0
+ORD10710,Pooja Reddy,pooja710@example.com,2024-11-14,ELECTRONICS,USB-C Cable,9,87.99,791.91,Credit Card,India,61.0,2.0,5.4
+ORD11405,Arun Singh,arun1405@example.com,04-09-2023,sports & outdoors,Cricket Bat,2,136.59,273.18,Net Banking,USA,24.0,1.0,26.0
+ORD10630,  Vijay Iyer  ,vijay630@example.com,10-08-2024,beauty,Shampoo,4,208.73,784.92,UPI,india,26.0,5.0,2.1
+ORD11128,Sneha Sharma,sneha1128@example.com,11-02-2024,books,Fiction Novel,2,250.84,501.68,COD,Germany,26.0,2.0,11.6
+ORD11454,Priya Kumar,priya1454@example.com,2023-07-03,TOYS,RC Car,1,$142.9,142.9,,usa,33.0,5.0,29.7
+ORD10505,Karthik Pillai,karthik505@example.com,09/08/2023,SPORTS & OUTDOORS,Dumbbell Set,,75.51,,Net Banking,Canada,21.0,4.0,5.3
+ORD10273,Ravi Gupta,ravi273@example.com,26/11/2024,Electronic,Earbuds,6,412.56,2475.36,Net Banking,Germany,26.0,4.0,29.1
+ORD11239,Suresh Kumar,suresh1239@example.com,,BEAUTY,Shampoo,8,91.27,730.16,,India,22.0,,22.1
+ORD10362,Ravi Pillai,ravi362@example.com,02/07/2023,Beuty,Shampoo,1,284.62,284.62,Net Banking,india,26.0,1.0,29.8
+ORD10622,Arun Nair,arun622@example.com,08-08-2023,Cloths,Cotton T-Shirt,10,11980.5,119805.0,Net Banking,United Kingdom,68.0,3.0,0.5
+ORD10002,,,04/10/2024,Sports & Outdoors,Dumbbell Set,10,200.84,2008.4,Cash on Delivery,Canada,55.0,,1.4
+ORD10006,Divya Gupta,divya6@example.com,08-Nov-2024,Cloths,Jacket,2,484.65,969.3,UPI ,United States,150.0,4.0,21.9
+ORD10311,Pooja Reddy,pooja311@example.com,2023-05-31,grocery,Basmati Rice,8,,,Credit Card,UK,48.0,5.0,6.8
+ORD11055,Manoj Reddy,manoj1055@example.com,16-Sep-2023,BEAUTY,Shampoo,,21199.5,,Net Banking,India,23.0,5.0,4.2
+ORD10712,Sneha Rao,sneha712@example.com,22-Nov-2023,Beuty,Moisturizer,10,116.52,,COD,USA,67.0,2.0,19.0
+ORD10665,Suresh Reddy,suresh665@example.com,2024-06-13,Grocery,Almonds,7,481.69,3371.83,UPI ,Canada,53.0,1.0,20.8
+ORD11305,Manoj Pillai,manoj1305@example.com,30-Nov-2023,Book,Cookbook,1,63.12,63.12,UPI,United Kingdom,62.0,5.0,23.7
+ORD10423,Aditya Reddy,aditya423@example.com,07-Nov-2023,Sports & Outdoors,Dumbbell Set,3,197.34,592.02,Cash on Delivery,UK,22.0,1.0,28.4
+ORD10215,Pooja Menon,pooja215@example.com,12/01/2024,Electronics,Earbuds,10,482.7,4827.0,Cash on Delivery,United States,25.0,3.0,10.8
+ORD10925,Karthik Rao,karthik925@example.com,10-13-2024,beauty,Shampoo,3,362.58,1087.74,Cash on Delivery,USA,-5.0,2.0,19.0
+ORD10027,Vijay Sharma,vijay27@example.com,29/11/2024,Beuty,Moisturizer,1,147.25,147.25,Debit Card,United Kingdom,19.0,3.0,7.3
+ORD11120,Meena Reddy,meena1120@example.com,05-29-2024,Toys,RC Car,-5,401.94,-2009.7,COD,United States,63.0,2.0,22.6
+ORD10937,Aditya Rao,aditya937@example.com,2024-05-19,ELECTRONICS,Power Bank,1,192.66,292.66,UPI ,Canada,43.0,2.0,20.7
+ORD10727,Vijay Singh,vijay727@example.com,20/05/2024,Book,Comic Book,6,474.74,2848.44,UPI ,usa,53.0,2.0,21.2
+ORD10638,Aditya Nair,aditya638@example.com,2023-01-29,Beauty,Face Wash,2,$267.4,534.8,COD,India,48.0,1.0,28.4
+ORD10809,Rahul Gupta,rahul809@example.com,24-Jan-2023,GROCERY,Honey,5,420.46,2102.3,Cash on Delivery,India,66.0,4.0,0.8
+ORD10691,Manoj Singh,manoj691@example.com,04-07-2023,Electronic,Wireless Mouse,5,451.39,2256.95,,Germany,30.0,2.0,2.7
+ORD11102,Rahul Kumar,rahul1102@example.com,09-30-2023,toys,RC Car,5,70.93,354.65,UPI ,United States,69.0,2.0,13.8
+ORD10624,Rahul Gupta,rahul624@example.com,2023-04-01,TOYS,Board Game,9,396.63,3569.67,Credit Card,india,51.0,1.0,24.6
+ORD11432,Suresh Reddy,suresh1432@example.com,01/08/2024,Toy,Board Game,9,221.29,1991.61,Cash on Delivery,india,25.0,2.0,25.8
+ORD10256,Karthik Nair,karthik256@example.com,02/08/2024,Grocery,Green Tea,3,7.07,21.21,UPI ,Germany,42.0,5.0,29.8
+ORD10025,Karthik Rao,karthik25@example.com,10-Jul-2024,Groceries,Olive Oil,8,256.58,2052.64,Cash on Delivery,United Kingdom,64.0,4.0,14.5
+ORD10336,Aditya Nair,aditya336@example.com,2023-10-13,Electronics,Earbuds,9 units,17.76,159.84,COD,USA,63.0,4.0,2.6
+ORD10572,Manoj Rao,manoj572example.com,2023-06-28,BOOKS,Fiction Novel,9 units,113.78,1024.02,Net Banking,Australia,60.0,,9.6
+ORD10047,Karthik Rao,karthik47@example.com,14-Oct-2024,Cloths,Cotton T-Shirt,7,164.0,1148.0,COD,India,64.0,4.0,28.4
+ORD10106,Aditya Pillai,aditya106@example.com,14-Mar-2023,Home and Kitchen,Non-stick Pan,8,382.64,3061.12,Cash on Delivery,Germany,41.0,1.0,17.5
+ORD10349,Arun Nair,arun349@example.com,2024-12-28,Sports & Outdoors,Football,1,317.96,317.96,Credit Card,usa,63.0,2.0,3.6
+ORD10055,Sneha Pillai,sneha55@example.com,01/06/2023,Beuty,Moisturizer,5 units,59.25,296.25,COD,usa,54.0,4.0,18.6
+ORD10874,Pooja Kumar,pooja874@example.com,07-18-2024,ELECTRONICS,Wireless Mouse,7,61.81,432.67,COD,India,55.0,4.0,11.7
+ORD10213,Suresh Nair,suresh213@example.com,05-07-2023,Home and Kitchen,Storage Box,3,222.79,668.37,COD,Australia,20.0,5.0,25.4
+ORD10120,Karthik Singh,karthik120@example.com,19-Jan-2024,BEAUTY,Sunscreen,5,,,Net Banking,Germany,42.0,4.0,0.7
+ORD10940,  Divya Gupta  ,divya940@example.com,2023-01-05,BEAUTY,Shampoo,7,242.41,1696.87,UPI ,Australia,39.0,,7.8
+ORD10792,  Arun Nair  ,arun792@example.com,21-Sep-2024,Cloths,Denim Jeans,3,100.33,300.99,Credit Card,Australia,39.0,5.0,14.3
+ORD10072,Priya Menon,priya72@example.com,02-10-2024,Toys,Board Game,4,73.73,294.92,COD,Germany,34.0,4.0,3.2
+ORD11352,Manoj Gupta,manoj1352@example.com,29-Jun-2024,Sports,Yoga Mat,2,310.74,621.48,credit card,Germany,70.0,3.0,12.9
+ORD10841,Karthik Gupta,karthik841@example.com,20-Jun-2024,TOYS,Action Figure,8,332.39,2659.12,,Canada,59.0,,4.4
+ORD11116,Divya Reddy,divya1116@example.com,03-06-2024,CLOTHING,Jacket,6,75.91,455.46,Cash on Delivery,Germany,58.0,3.0,13.1
+ORD10045,,,2024-11-03,books,Cookbook,-7,97.72,-684.04,Credit Card,Australia,20.0,3.0,2.0
+ORD11315,Suresh Kumar,suresh1315@example.com,28/12/2024,clothing,Running Shorts,1,82.58,82.58,Credit Card,UK,62.0,2.0,0.8
+ORD10523,Vijay Kumar,vijay523@example.com,2023-06-05,BOOKS,Biography,6,430.2,2581.2,UPI ,United Kingdom,57.0,3.0,8.0
+ORD10939,Lakshmi Pillai,lakshmi939@example.com,12/10/2024,BEAUTY,Sunscreen,6,,,UPI,UK,45.0,2.0,11.9
+ORD11321,  Aditya Sharma  ,aditya1321example.com,24/03/2023,Home and Kitchen,LED Lamp,1,334.18,,Cash on Delivery,India,68.0,3.0,27.5
+ORD10976,Ravi Iyer,ravi976@example.com,29-Apr-2024,BEAUTY,Sunscreen,3,38.47,65.41,Net Banking,Germany,32.0,5.0,29.6
+ORD10993,Rahul Pillai,rahul993@example.com,09-04-2024,HOME & KITCHEN,Non-stick Pan,7,237.87,1665.09,UPI,UK,64.0,2.0,14.8
+ORD10533,Karthik Rao,karthik533@example.com,2023-09-10,Grocery,Almonds,8,333.93,2671.44,UPI ,USA,,5.0,18.2
+ORD11181,,,07/03/2023,Beuty,Lipstick,5,450.4,2252.0,UPI,india,30.0,3.0,13.9
+ORD10603,Vijay Rao,vijay603@example.com,2023-11-17,Home & Kitchen,Cutlery Set,1,$331.65,331.65,Cash on Delivery,Germany,41.0,3.0,24.5
+ORD10465,Manoj Kumar,manoj465@example.com,18/07/2024,sports & outdoors,Cricket Bat,5,382.5,1912.5,Cash on Delivery,Canada,35.0,0.0,11.5
+ORD10881,Karthik Sharma,karthik881@example.com,02-26-2023,Beuty,Shampoo,5,155.0,775.0,Net Banking,USA,,2.0,27.2
+ORD11329,Karthik Kumar,karthik1329@example.com,10-24-2024,BOOKS,Cookbook,2,397.78,795.56,Debit Card,india,52.0,4.0,0.6
+ORD10838,Rahul Rao,rahul838@example.com,2023-06-20,beauty,Shampoo,1,474.55,474.55,Debit Card,india,66.0,5.0,20.2
+ORD11023,Sneha Menon,sneha1023@example.com,08-04-2023,BOOKS,Biography,10,178.58,1785.8,Cash on Delivery,usa,25.0,1.0,28.9
+ORD10060,Priya Singh,priya60@example.com,15/08/2023,Books,Cookbook,7,$154.46,1081.22,Debit Card,United States,43.0,3.0,28.2
+ORD11125,Suresh Singh,suresh1125@example.com,07/04/2023,Beuty,Face Wash,2,482.84,965.68,credit card,Canada,26.0,2.0,26.2
+ORD10092,Meena Iyer,meena92@example.com,05/03/2024,Grocery,Olive Oil,10,194.45,1944.5,,usa,57.0,4.0,2.6
+ORD10666,Karthik Rao,karthik666@example.com,2023-08-05,Sports,Yoga Mat,8,148.58,,Credit Card,UK,46.0,,14.5
+ORD10757,Lakshmi Kumar,lakshmi757@example.com,04-16-2023,Beauty,Moisturizer,1,$321.27,321.27,Cash on Delivery,Germany,43.0,1.0,5.7
+ORD10194,Priya Menon,priya194@example.com,06-21-2023,Grocery,Green Tea,9 units,292.92,2636.28,credit card,Germany,21.0,1.0,5.5
+ORD10280,Suresh Iyer,suresh280@example.com,02/05/2023,Book,Biography,9,376.61,3389.49,UPI,usa,0.0,5.0,8.9
+ORD10695,Arun Iyer,arun695@example.com,2024-02-03,Electronics,Power Bank,10,143.06,1430.6,UPI,India,69.0,3.0,8.1
+ORD10359,Arun Gupta,arun359@example.com,06-Nov-2023,HOME & KITCHEN,Storage Box,5,459.79,2298.95,credit card,United States,56.0,1.0,2.4
+ORD10519,Vijay Menon,vijay519@example.com,09-01-2024,Groceries,Basmati Rice,7,208.39,1458.73,COD,UK,32.0,4.0,29.0
+ORD11303,Priya Gupta,priya1303@example.com,29/09/2024,toys,RC Car,5,135.66,678.3,Net Banking,Germany,,1.0,12.1
+ORD11493,Arun Rao,arun1493@example.com,15/05/2023,Toys,Action Figure,10,54.79,547.9,credit card,Germany,55.0,2.0,20.8
+ORD10182,Manoj Rao,manoj182@example.com,24/02/2023,toys,RC Car,10,307.96,3079.6,Net Banking,india,24.0,5.0,18.8
+ORD11065,Sneha Sharma,sneha1065@example.com,05-31-2023,Toy,RC Car,7,121.89,853.23,Debit Card,United Kingdom,54.0,4.0,20.1
+ORD11074,Sneha Singh,sneha1074@example.com,08-11-2024,Sports,Cycling Helmet,9,288.08,2592.72,credit card,Canada,45.0,2.0,25.2
+ORD10110,Aditya Sharma,aditya110@example.com,2023-04-03,Clothing,Hoodie,2,390.09,780.18,COD,Australia,,1.0,20.1
+ORD10898,Sneha Rao,sneha898@example.com,,sports & outdoors,Dumbbell Set,10,167.6,1676.0,credit card,Germany,54.0,4.0,2.6
+ORD10042,Karthik Iyer,karthik42@example.com,07-18-2023,ELECTRONICS,Earbuds,3,347.96,,credit card,UK,46.0,4.0,29.0
+ORD10746,Sneha Iyer,sneha746@example.com,20-Aug-2023,Electronic,Bluetooth Speaker,3,64.95,194.85,,United States,20.0,1.0,7.3
+ORD10990,Ravi Reddy,ravi990@example.com,25-May-2023,Home & Kitchen,Blender,7,,,Cash on Delivery,India,64.0,3.0,1.4
+ORD10204,Sneha Gupta,sneha204@example.com,2024-03-20,Sports,Cycling Helmet,9,260.11,2340.99,UPI,UK,60.0,4.0,24.3
+ORD10888,Aditya Singh,aditya888@example.com,2023-04-29,Book,Comic Book,5,430.74,2153.7,Cash on Delivery,United Kingdom,66.0,4.0,13.1
+ORD10052,Ravi Nair,ravi52@example.com,02-21-2023,TOYS,Action Figure,2,234.9,469.8,credit card,United States,66.0,3.0,13.5
+ORD11169,Arun Gupta,arun1169@example.com,19/04/2023,ELECTRONICS,Earbuds,1,,,Credit Card,UK,39.0,4.0,1.1
+ORD10545,  Karthik Reddy  ,karthik545@example.com,2024-04-28,Electronics,Power Bank,5,439.24,2196.2,UPI,india,47.0,2.0,3.9
+ORD10068,Karthik Kumar,karthik68@example.com,20-Feb-2024,Groceries,Basmati Rice,,362.49,,UPI,USA,51.0,5.0,23.8
+ORD10968,Sneha Menon,sneha968@example.com,2023-06-17,grocery,Basmati Rice,7,408.92,2862.44,Debit Card,usa,63.0,,8.6
+ORD10926,Anjali Singh,anjali926@example.com,06-06-2023,Groceries,Basmati Rice,1,354.33,354.33,UPI,Germany,70.0,1.0,7.6
+ORD10812,Pooja Rao,pooja812@example.com,2024-06-23,SPORTS & OUTDOORS,Cycling Helmet,7,$207.14,1449.98,UPI ,United States,63.0,2.0,18.0
+ORD10183,Karthik Rao,karthik183@example.com,27/02/2024,BEAUTY,Lipstick,7,229.31,1555.17,Debit Card,Australia,55.0,3.0,6.8
+ORD10137,Vijay Pillai,vijay137@example.com,2024-10-06,Books,Cookbook,4,,,credit card,United Kingdom,34.0,4.0,6.5
+ORD10132,Aditya Kumar,aditya132@example.com,26/08/2023,Clothing,Hoodie,4,465.69,1862.76,UPI,Australia,18.0,,18.0
+ORD10080,Karthik Reddy,karthik80@example.com,08-14-2024,Home and Kitchen,LED Lamp,5,450.58,2252.9,Cash on Delivery,United States,62.0,3.0,20.3
+ORD11262,Vijay Kumar,vijay1262@example.com,2023-11-03,Clothing,Cotton T-Shirt,8,145.55,1164.4,COD,Canada,45.0,5.0,5.3
+ORD10105,Priya Rao,priya105@example.com,15-Oct-2024,Sports,Dumbbell Set,3,429.37,1388.11,Cash on Delivery,Canada,,5.0,21.4
+ORD11209,Anjali Singh,anjali1209@example.com,03-20-2024,Home & Kitchen,Storage Box,3,156.89,470.67,Net Banking,Australia,28.0,4.0,21.6
+ORD10541,,,03/04/2023,TOYS,Action Figure,9,,,credit card,USA,68.0,3.0,14.6
+ORD10796,Anjali Pillai,anjali796@example.com,08-01-2023,Home and Kitchen,Cutlery Set,2,416.58,833.16,UPI,Canada,69.0,4.0,10.7
+ORD10480,Arun Menon,arun480@example.com,2023-10-21,electronics,Power Bank,6,145.41,822.46,UPI ,Germany,26.0,5.0,15.8
+ORD10165,Karthik Reddy,karthik165@example.com,10-21-2023,beauty,Face Wash,9,,,Debit Card,India,24.0,6.0,6.3
+ORD10248,Arun Iyer,arun248@example.com,06-11-2023,Beuty,Shampoo,8,441.09,3528.72,UPI,United States,57.0,,21.0
+ORD10307,Manoj Kumar,manoj307@example.com,06/09/2023,TOYS,RC Car,3,78.26,234.78,Net Banking,Australia,35.0,2.0,21.3
+ORD10446,Ravi Gupta,ravi446@example.com,24-Mar-2024,BEAUTY,Lipstick,5,,,Credit Card,Germany,69.0,,15.5
+ORD11429,,,20-Oct-2023,Cloths,Running Shorts,2,232.83,465.66,UPI,India,19.0,1.0,7.5
+ORD10334,Pooja Gupta,pooja334@example.com,25/03/2024,Beauty,Face Wash,2,207.39,414.78,UPI,usa,70.0,1.0,19.5
+ORD10097,Arun Singh,arun97@example.com,31-Aug-2024,TOYS,Board Game,7,327.23,2290.61,credit card,USA,22.0,2.0,26.9
+ORD10819,,,2024-12-26,home & kitchen,LED Lamp,3,211.61,634.83,UPI ,Canada,57.0,2.0,8.1
+ORD10737,,,2024-11-10,Beuty,Shampoo,6,185.21,1111.26,Debit Card,Canada,43.0,4.0,26.2
+ORD10948,Suresh Nair,suresh948@example.com,2024-04-14,Books,Comic Book,8,154.48,1235.84,credit card,United States,33.0,4.0,25.2
+ORD10905,Karthik Reddy,karthik905@example.com,2023-06-13,Beauty,Moisturizer,4,228.48,,Debit Card,USA,30.0,3.0,24.0
+ORD11018,Aditya Gupta,aditya1018@example.com,01-20-2024,Beauty,Sunscreen,10,$346.26,3462.6,credit card,usa,23.0,5.0,2.2
+ORD10102,Manoj Nair,manoj102@example.com,27/06/2023,books,Cookbook,8,304.46,2435.68,credit card,india,68.0,5.0,15.7
+ORD10434,Lakshmi Nair,lakshmi434@example.com,2023-05-30,Toys,RC Car,6,375.56,2253.36,UPI,india,36.0,,2.5
+ORD10074,Divya Rao,divya74@example.com,2024-09-19,Toy,RC Car,5,395.59,1977.95,UPI ,Germany,62.0,1.0,19.9
+ORD11395,Priya Rao,priya1395@example.com,26/02/2023,SPORTS & OUTDOORS,Cycling Helmet,7,483.42,3383.94,Debit Card,India,53.0,1.0,26.9
+ORD11041,Divya Reddy,divya1041example.com,27/05/2024,toys,RC Car,1,,,Debit Card,India,33.0,3.0,27.5
+ORD11414,Divya Menon,divya1414@example.com,,Beuty,Shampoo,6,42.13,252.78,UPI,india,24.0,1.0,6.2
+ORD10302,Aditya Menon,aditya302@example.com,07-18-2024,Beuty,Moisturizer,10,,,credit card,UK,19.0,2.0,28.6
+ORD11345,Sneha Menon,sneha1345@example.com,28-Jul-2024,toys,Board Game,2,123.48,246.96,Cash on Delivery,United Kingdom,47.0,4.0,10.3
+ORD11314,Lakshmi Nair,lakshmi1314@example.com,2024-08-02,Toys,Board Game,10,23371.0,233710.0,credit card,Canada,58.0,1.0,28.6
+ORD11273,Vijay Kumar,vijay1273@example.com,04-22-2024,Toy,RC Car,7,245.34,1717.38,Net Banking,India,54.0,5.0,15.0
+ORD10762,Ravi Nair,ravi762@example.com,29-Dec-2024,toys,Building Blocks,10,41.23,412.3,COD,India,40.0,,18.6
+ORD10733,,,2024-08-02,Toy,Building Blocks,7,$40.82,285.74,Net Banking,Germany,37.0,1.0,12.8
+ORD10388,Aditya Gupta,aditya388@example.com,19-Nov-2024,Electronics,Power Bank,4,136.55,546.2,,USA,55.0,1.0,22.9
+ORD10235,Suresh Menon,suresh235@example.com,22-Apr-2024,Home & Kitchen,Cutlery Set,3,428.46,1385.38,,Canada,59.0,3.0,8.2
+ORD11296,,,13-Mar-2023,toys,Building Blocks,5,419.74,2098.7,Net Banking,India,38.0,3.0,28.5
+ORD10267,Manoj Sharma,manoj267@example.com,04/07/2024,GROCERY,Basmati Rice,2,454.7,909.4,Debit Card,United States,42.0,4.0,9.8
+ORD10305,Rahul Sharma,rahul305@example.com,2023-01-17,beauty,Lipstick,1,213.51,213.51,,usa,18.0,4.0,15.8
+ORD11100,Lakshmi Iyer,lakshmi1100@example.com,2023-09-19,Home & Kitchen,Cutlery Set,6,137.55,825.3,COD,usa,56.0,3.0,18.8
+ORD10117,Aditya Iyer,aditya117@example.com,30/10/2023,Beuty,Moisturizer,10,447.46,,,United States,21.0,2.0,4.4
+ORD11261,Karthik Nair,karthik1261@example.com,2023-02-08,Home & Kitchen,Storage Box,7,26.83,187.81,Net Banking,Australia,43.0,1.0,13.8
+ORD10673,,,07-08-2023,Cloths,Cotton T-Shirt,3,280.95,842.85,UPI,Canada,30.0,3.0,17.8
+ORD10249,Ravi Nair,ravi249@example.com,01-Dec-2023,Groceries,Honey,2,384.44,768.88,Debit Card,Australia,42.0,,3.4
+ORD11133,Vijay Iyer,vijay1133@example.com,13-Nov-2023,ELECTRONICS,Earbuds,1,196.12,196.12,Debit Card,India,20.0,3.0,22.7
+ORD11117,Divya Nair,divya1117@example.com,2024-09-09,grocery,Basmati Rice,3,413.4,1240.2,credit card,UK,47.0,3.0,15.9
+ORD10071,Manoj Rao,manoj71@example.com,2023-01-27,Toys,Board Game,5,81.34,406.7,Credit Card,Australia,41.0,1.0,16.6
+ORD10094,Manoj Singh,manoj94@example.com,15/12/2023,BEAUTY,Moisturizer,1,75.34,75.34,UPI,USA,21.0,5.0,18.4
+ORD10917,,,2024-12-10,Beuty,Lipstick,5,6822.0,34110.0,Net Banking,Australia,65.0,1.0,27.3
+ORD10033,Karthik Iyer,karthik33@example.com,16-Feb-2024,Home & Kitchen,LED Lamp,4 units,67.75,271.0,Debit Card,UK,57.0,5.0,0.9
+ORD10799,Rahul Kumar,rahul799@example.com,08-12-2024,sports & outdoors,Cricket Bat,9,335.74,3121.66,COD,USA,25.0,1.0,8.2
+ORD11295,Priya Pillai,,2024-09-21,Clothing,Denim Jeans,7,155.53,1088.71,COD,United States,55.0,,0.1
+ORD10448,Suresh Rao,suresh448@example.com,2023-08-20,Grocery,Basmati Rice,8,189.2,1513.6,credit card,Germany,51.0,5.0,17.8
+ORD10445,Aditya Iyer,aditya445@example.com,03-21-2023,SPORTS & OUTDOORS,Dumbbell Set,-3,245.95,-737.85,Credit Card,United States,58.0,1.0,26.6
+ORD10771,Vijay Pillai,vijay771@example.com,12-28-2024,Electronic,USB-C Cable,10,57.56,575.6,COD,India,53.0,3.0,9.5
+ORD10716,Arun Rao,arun716@example.com,10-23-2024,SPORTS & OUTDOORS,Dumbbell Set,2,145.3,290.6,Debit Card,Australia,18.0,2.0,12.1
+ORD10958,Aditya Rao,aditya958@example.com,25-Jan-2024,Sports,Football,-5,395.0,-1975.0,COD,Australia,31.0,0.0,28.3
+ORD11188,Karthik Pillai,karthik1188@example.com,10-Jul-2024,Groceries,Green Tea,6,187.46,1224.76,,United States,67.0,2.0,7.1
+ORD11199,Lakshmi Iyer,lakshmi1199@example.com,07-May-2023,Home & Kitchen,LED Lamp,10,12116.0,121160.0,credit card,India,44.0,5.0,23.4
+ORD11356,,,11-27-2024,CLOTHING,Running Shorts,9,267.03,2403.27,Net Banking,india,-5.0,5.0,19.3
+ORD10077,Ravi Iyer,ravi77@example.com,28-Jan-2024,GROCERY,Honey,7,423.53,2964.71,Debit Card,Germany,25.0,3.0,12.5
+ORD10084,Sneha Singh,sneha84@example.com,01-13-2023,clothing,Jacket,10,346.79,3467.9,UPI ,India,68.0,4.0,19.1
+ORD10903,Anjali Rao,anjali903@example.com,01/07/2024,Cloths,Running Shorts,9,340.21,3061.89,Debit Card,Australia,47.0,,18.8
+ORD10082,  Aditya Rao  ,aditya82@example.com,,toys,RC Car,5,329.02,1645.1,Cash on Delivery,UK,45.0,,17.8
+ORD10457,  Aditya Reddy  ,aditya457@example.com,04/10/2023,Grocery,Basmati Rice,3,149.7,449.1,Cash on Delivery,india,62.0,2.0,0.1
+ORD10994,Priya Reddy,priya994@example.com,2023-07-20,ELECTRONICS,Earbuds,1,402.31,,UPI ,Australia,20.0,5.0,15.9
+ORD10676,Meena Menon,meena676@example.com,22/02/2024,Home and Kitchen,Cutlery Set,5,444.3,2221.5,UPI ,Canada,,4.0,28.5
+ORD11498,Anjali Sharma,anjali1498@example.com,,Book,Comic Book,3,170.66,511.98,Cash on Delivery,USA,23.0,,4.1
+ORD11192,Priya Nair,priya1192@example.com,12-21-2023,Toy,Building Blocks,10,61.85,618.5,UPI ,usa,46.0,5.0,22.4
+ORD10436,Rahul Pillai,rahul436@example.com,07-Jul-2023,Beuty,Sunscreen,5,308.46,1542.3,credit card,Australia,55.0,3.0,23.7
+ORD10770,Priya Singh,priya770@example.com,03-Apr-2024,Groceries,Almonds,3,207.54,722.62,UPI,Canada,29.0,4.0,-10.0
+ORD10644,Meena Rao,,23-Dec-2024,Books,Comic Book,8,327.91,2623.28,Debit Card,United Kingdom,32.0,,9.1
+ORD11040,Lakshmi Iyer,lakshmi1040@example.com,03-31-2023,Grocery,Honey,10,472.54,4725.4,Debit Card,United States,46.0,4.0,26.7
+ORD11340,,,01-06-2024,Toys,Action Figure,2,9617.0,19234.0,COD,USA,50.0,4.0,9.8
+ORD11421,Divya Nair,divya1421@example.com,26-Feb-2023,Sports,Cricket Bat,2,262.83,525.66,Credit Card,United Kingdom,32.0,2.0,1.8
+ORD11163,Anjali Nair,anjali1163@example.com,09-Jul-2023,CLOTHING,Jacket,5,171.05,855.25,Credit Card,Canada,57.0,1.0,10.5
+ORD10404,Priya Kumar,priya404@example.com,25/02/2024,SPORTS & OUTDOORS,Cycling Helmet,4,494.05,1976.2,UPI,United States,42.0,3.0,9.0
+ORD11355,Rahul Pillai,rahul1355@example.com,23/08/2023,sports & outdoors,Dumbbell Set,,168.76,,UPI ,india,37.0,3.0,20.7
+ORD11009,Suresh Gupta,suresh1009@example.com,10-16-2024,BEAUTY,Moisturizer,7,388.9,2722.3,COD,india,150.0,2.0,14.4
+ORD11240,Priya Nair,priya1240@example.com,11/03/2024,Sports & Outdoors,Yoga Mat,,358.04,,Cash on Delivery,india,69.0,-1.0,4.3
+ORD10104,Suresh Singh,suresh104@example.com,01-19-2024,grocery,Olive Oil,10,471.79,4717.9,COD,Australia,37.0,,30.0
+ORD10609,Vijay Gupta,vijay609@example.com,2024-10-08,SPORTS & OUTDOORS,Football,6,412.82,2476.92,Debit Card,India,29.0,5.0,19.8
+ORD10900,Ravi Menon,,11-23-2024,GROCERY,Almonds,2,288.26,576.52,Debit Card,Germany,,2.0,22.4
+ORD10688,Anjali Rao,anjali688example.com,2023-08-31,Toys,Puzzle Set,1,$10991.0,10991.0,UPI ,India,57.0,2.0,29.7
+ORD11024,Arun Reddy,arun1024@example.com,11/11/2024,ELECTRONICS,Power Bank,9,241.33,2171.97,UPI,United Kingdom,67.0,4.0,16.8
+ORD10826,Priya Rao,priya826@example.com,02-Oct-2023,HOME & KITCHEN,LED Lamp,9,344.49,3100.41,UPI,Germany,66.0,1.0,12.7
+ORD11189,Meena Sharma,meena1189@example.com,11-14-2023,TOYS,Action Figure,3,251.92,755.76,Net Banking,India,25.0,,16.2
+ORD11007,Meena Menon,meena1007@example.com,2024-08-20,Groceries,Green Tea,5,225.7,1128.5,credit card,Germany,39.0,2.0,28.2
+ORD10062,Arun Gupta,arun62@example.com,22-Jan-2024,electronics,Earbuds,2,497.09,,UPI ,United States,67.0,4.0,13.5
+ORD10281,Ravi Reddy,ravi281@example.com,2023-01-17,Home and Kitchen,Non-stick Pan,4,326.08,1304.32,Cash on Delivery,Canada,57.0,1.0,29.0
+ORD10852,Anjali Nair,anjali852example.com,30-Nov-2023,Groceries,Green Tea,3,430.52,1291.56,,usa,26.0,,27.0
+ORD10778,Anjali Gupta,anjali778example.com,09-02-2023,ELECTRONICS,USB-C Cable,1,108.81,108.81,Net Banking,Australia,57.0,2.0,27.2
+ORD11053,Suresh Menon,,03-Dec-2024,books,Self-help Guide,6,258.03,1548.18,UPI,India,39.0,3.0,20.0
+ORD10238,  Manoj Menon  ,manoj238@example.com,10-29-2024,CLOTHING,Cotton T-Shirt,8,11.08,88.64,Cash on Delivery,Australia,64.0,,9.4
+ORD10223,Manoj Rao,manoj223@example.com,18-Jun-2023,TOYS,RC Car,3,73.31,219.93,credit card,Australia,27.0,,9.4
+ORD10145,Vijay Pillai,vijay145example.com,27/09/2024,SPORTS & OUTDOORS,Dumbbell Set,10,141.29,1412.9,Cash on Delivery,india,41.0,5.0,0.6
+ORD11453,Karthik Menon,karthik1453@example.com,09/07/2023,ELECTRONICS,USB-C Cable,6,426.38,2558.28,UPI ,United States,66.0,4.0,4.1
+ORD10373,Pooja Pillai,pooja373@example.com,2023-10-08,Toys,Action Figure,1,$487.62,487.62,Cash on Delivery,India,38.0,5.0,6.4
+ORD11278,Karthik Kumar,karthik1278@example.com,28/06/2023,SPORTS & OUTDOORS,Cricket Bat,1,206.11,206.11,UPI ,United States,38.0,3.0,23.6
+ORD10118,Arun Pillai,arun118@example.com,25/08/2024,Book,Self-help Guide,9,333.92,3005.28,,United Kingdom,30.0,4.0,21.1
+ORD11327,Divya Rao,divya1327@example.com,2024-03-17,ELECTRONICS,Power Bank,7,462.34,,COD,UK,27.0,4.0,2.6
+ORD11168,Karthik Iyer,karthik1168@example.com,,Electronics,Wireless Mouse,2,361.67,723.34,Cash on Delivery,United Kingdom,53.0,1.0,15.5
+ORD10250,Priya Sharma,priya250@example.com,16-Apr-2023,sports & outdoors,Dumbbell Set,1,,,UPI,India,61.0,1.0,19.2
+ORD11368,  Aditya Reddy  ,aditya1368@example.com,,clothing,Hoodie,4,164.26,657.04,Net Banking,United States,36.0,4.0,24.0
+ORD11258,Pooja Sharma,pooja1258@example.com,23/06/2023,Toys,RC Car,8,352.88,2823.04,,Germany,34.0,3.0,10.5
+ORD10965,Ravi Kumar,ravi965@example.com,28/07/2023,clothing,Running Shorts,6,51.97,311.82,COD,Canada,68.0,1.0,18.3
+ORD10009,Priya Gupta,priya9@example.com,2023-05-11,SPORTS & OUTDOORS,Cricket Bat,1,6.76,6.76,UPI ,USA,22.0,2.0,17.5
+ORD10449,Suresh Pillai,suresh449@example.com,2023-11-18,ELECTRONICS,USB-C Cable,2,113.38,226.76,credit card,Canada,44.0,2.0,27.9
+ORD11268,Anjali Nair,,24-Mar-2024,sports & outdoors,Cycling Helmet,-5,8306.0,-41530.0,UPI,Germany,22.0,1.0,7.6
+ORD10708,Vijay Singh,vijay708@example.com,02-May-2023,CLOTHING,Cotton T-Shirt,9,272.74,2454.66,Cash on Delivery,india,55.0,2.0,4.3
+ORD10255,Priya Singh,priya255@example.com,04/11/2023,home & kitchen,LED Lamp,5,431.9,2159.5,UPI ,Canada,66.0,6.0,2.5
+ORD10882,Manoj Menon,manoj882@example.com,28/09/2024,Toys,Board Game,8,229.94,1839.52,COD,United States,30.0,3.0,9.9
+ORD10593,  Pooja Sharma  ,pooja593@example.com,,CLOTHING,Running Shorts,9,433.59,3902.31,Cash on Delivery,india,24.0,2.0,1.7
+ORD10389,Pooja Kumar,pooja389@example.com,14/06/2023,Electronic,Power Bank,1,,,credit card,Germany,40.0,4.0,21.0
+ORD11228,Karthik Gupta,karthik1228@example.com,08/02/2024,Electronic,Bluetooth Speaker,10,215.88,2158.8,UPI ,Australia,50.0,1.0,22.1
+ORD11290,,,02-Nov-2023,Beauty,Sunscreen,10,145.61,1456.1,credit card,UK,31.0,5.0,23.8
+ORD10557,Ravi Iyer,ravi557@example.com,2024-10-04,BOOKS,Comic Book,3,332.93,998.79,Net Banking,india,65.0,3.0,21.0
+ORD11339,  Sneha Nair  ,sneha1339@example.com,08-04-2023,Home and Kitchen,Non-stick Pan,2,185.62,371.24,Credit Card,Australia,,3.0,10.1
+ORD10909,Karthik Menon,karthik909@example.com,14/07/2024,beauty,Face Wash,8,433.62,3468.96,Cash on Delivery,India,38.0,4.0,13.3
+ORD10460,Manoj Kumar,manoj460@example.com,2024-06-21,TOYS,Building Blocks,2,72.78,145.56,Debit Card,Germany,22.0,6.0,21.4
+ORD10723,,,28-Jan-2023,books,Fiction Novel,6,11.06,66.36,credit card,Germany,150.0,2.0,2.9
+ORD11436,Lakshmi Pillai,lakshmi1436@example.com,2023-02-04,Electronics,Wireless Mouse,7 units,173.46,1214.22,Cash on Delivery,United Kingdom,41.0,3.0,150.0
+ORD10144,Divya Singh,divya144@example.com,,Books,Fiction Novel,10,188.84,1888.4,Credit Card,United States,62.0,4.0,23.7
+ORD10501,Ravi Sharma,ravi501@example.com,12-24-2024,HOME & KITCHEN,Non-stick Pan,5,281.11,1405.55,UPI ,Germany,67.0,4.0,25.9
+ORD11230,Divya Pillai,divya1230@example.com,08-11-2024,CLOTHING,Denim Jeans,1,123.04,123.04,Cash on Delivery,India,60.0,3.0,19.2
+ORD10739,Karthik Gupta,,29/03/2024,SPORTS & OUTDOORS,Cricket Bat,3,,,Debit Card,USA,63.0,1.0,9.4
+ORD11439,Divya Menon,divya1439example.com,2024-04-14,Home and Kitchen,Cutlery Set,6,,,Debit Card,Germany,53.0,3.0,1.8
+ORD10868,Manoj Singh,manoj868@example.com,2023-01-02,Toy,Board Game,6,213.13,1278.78,UPI ,india,66.0,5.0,4.7
+ORD10731,Priya Iyer,priya731@example.com,2023-02-04,Grocery,Honey,7,445.06,,UPI ,Germany,,4.0,18.0
+ORD10539,Lakshmi Nair,lakshmi539@example.com,25-Sep-2024,CLOTHING,Cotton T-Shirt,1,$213.93,213.93,Debit Card,UK,150.0,1.0,27.5
+ORD10177,Priya Rao,priya177@example.com,2023-04-16,BEAUTY,Lipstick,2,498.0,996.0,Net Banking,United States,59.0,4.0,27.4
+ORD10413,Aditya Menon,aditya413@example.com,2024-11-25,Sports,Dumbbell Set,-9,144.32,-1298.88,UPI ,Australia,18.0,3.0,10.8
+ORD10697,  Pooja Rao  ,pooja697example.com,02/06/2024,electronics,Power Bank,1,399.09,,COD,United Kingdom,64.0,-1.0,14.2
+ORD11313,Pooja Reddy,pooja1313@example.com,25-Jan-2023,GROCERY,Almonds,1,70.8,,UPI,United States,49.0,,9.5
+ORD11448,Arun Pillai,arun1448@example.com,11-11-2023,Grocery,Green Tea,3,363.86,1091.58,Cash on Delivery,USA,44.0,4.0,18.6
+ORD10946,Meena Gupta,meena946@example.com,04-28-2024,Beuty,Shampoo,2,437.61,875.22,Cash on Delivery,UK,38.0,5.0,5.1
+ORD10973,Anjali Gupta,anjali973@example.com,,Home & Kitchen,LED Lamp,1,454.56,454.56,Cash on Delivery,Canada,19.0,5.0,7.3
+ORD11140,Ravi Reddy,ravi1140@example.com,11-21-2023,SPORTS & OUTDOORS,Cricket Bat,1,217.02,217.02,Net Banking,india,54.0,3.0,13.6
+ORD10007,Suresh Reddy,suresh7@example.com,07-29-2023,Electronics,Earbuds,8,480.59,3844.72,Debit Card,usa,,1.0,15.7
+ORD10963,Suresh Singh,suresh963@example.com,2024-12-19,Groceries,Green Tea,8,65.65,525.2,Credit Card,UK,64.0,3.0,12.3
+ORD10667,Meena Sharma,meena667@example.com,,GROCERY,Basmati Rice,-10,256.0,-2560.0,UPI ,UK,54.0,2.0,26.1
+ORD11206,Rahul Reddy,rahul1206@example.com,02-29-2024,Toys,Puzzle Set,3,417.97,1253.91,Cash on Delivery,Germany,29.0,3.0,19.0
+ORD10357,Aditya Gupta,aditya357@example.com,2024-01-09,Cloths,Cotton T-Shirt,3,230.07,690.21,Cash on Delivery,USA,56.0,5.0,10.1
+ORD10783,Aditya Nair,aditya783@example.com,07-Mar-2023,sports & outdoors,Cycling Helmet,10,23.88,238.8,Debit Card,Canada,27.0,4.0,23.5
+ORD10735,Rahul Rao,rahul735@example.com,19/03/2023,Toy,Board Game,6,304.57,1827.42,Debit Card,Canada,25.0,2.0,10.5
+ORD10329,Vijay Kumar,vijay329@example.com,23-Sep-2023,Electronics,USB-C Cable,10,,,Net Banking,usa,23.0,3.0,7.7
+ORD11157,Manoj Sharma,manoj1157@example.com,2024-08-23,TOYS,Board Game,8,39.72,317.76,UPI ,USA,27.0,,29.1
+ORD11402,Anjali Iyer,anjali1402@example.com,10-25-2023,CLOTHING,Running Shorts,9,447.16,4024.44,credit card,Canada,35.0,5.0,19.5
+ORD11161,Sneha Iyer,sneha1161@example.com,2024-05-06,Groceries,Basmati Rice,,319.41,,UPI,India,20.0,1.0,14.8
+ORD10258,Divya Singh,divya258@example.com,22-Jul-2023,TOYS,Action Figure,2,408.04,766.08,,USA,67.0,3.0,11.2
+ORD11364,Divya Reddy,divya1364@example.com,08-Apr-2023,Sports & Outdoors,Football,9,$87.3,785.7,credit card,Australia,48.0,4.0,3.2
+ORD11222,Rahul Kumar,rahul1222@example.com,2023-04-03,Beauty,Moisturizer,6,8.68,52.08,Debit Card,Canada,24.0,1.0,6.4
+ORD10372,Ravi Iyer,ravi372@example.com,15/01/2024,Sports,Football,8,287.65,2301.2,UPI,india,48.0,3.0,28.0
+ORD11146,Divya Singh,divya1146@example.com,2024-11-06,BEAUTY,Sunscreen,2 units,229.59,459.18,Debit Card,USA,150.0,1.0,23.2
+ORD11001,Meena Rao,meena1001@example.com,14-Nov-2023,Groceries,Green Tea,6,355.48,2132.88,Net Banking,Australia,57.0,3.0,18.0
+ORD10142,Pooja Gupta,pooja142@example.com,2024-04-19,Sports & Outdoors,Cycling Helmet,10,,,UPI,India,,2.0,24.0
+ORD10525,Divya Sharma,divya525@example.com,2024-10-27,home & kitchen,Storage Box,2,5.21,10.42,UPI ,India,28.0,3.0,18.5
+ORD11182,Lakshmi Nair,lakshmi1182@example.com,06/10/2024,GROCERY,Almonds,8,394.57,3156.56,Credit Card,USA,18.0,4.0,14.1
+ORD10232,Karthik Reddy,karthik232@example.com,07-23-2024,Electronic,Earbuds,5,461.3,2306.5,Net Banking,india,36.0,,21.0
+ORD11165,Rahul Sharma,rahul1165example.com,06-10-2023,books,Fiction Novel,4,379.82,1519.28,UPI ,USA,19.0,3.0,0.3
+ORD11492,Aditya Nair,,14-Jan-2024,sports & outdoors,Yoga Mat,9,97.55,877.95,COD,Germany,20.0,3.0,1.4
+ORD10440,Suresh Reddy,suresh440@example.com,30/07/2024,Beauty,Shampoo,9,189.62,1706.58,Net Banking,Germany,43.0,2.0,28.8
+ORD10531,  Arun Gupta  ,arun531@example.com,05-05-2024,grocery,Olive Oil,2,$224.82,449.64,UPI ,United States,58.0,,15.9
+ORD11251,Sneha Sharma,sneha1251@example.com,03-19-2024,Sports & Outdoors,Dumbbell Set,2,496.78,993.56,Debit Card,India,69.0,1.0,11.5
+ORD10226,Divya Menon,divya226@example.com,14-Jan-2024,BOOKS,Cookbook,5,74.29,371.45,credit card,United States,63.0,1.0,14.3
+ORD11073,Manoj Rao,manoj1073@example.com,05-17-2023,electronics,Bluetooth Speaker,2,349.67,699.34,Debit Card,india,34.0,3.0,15.7
+ORD10228,Meena Kumar,,02-Apr-2023,Sports,Dumbbell Set,3,177.58,532.74,UPI ,usa,26.0,4.0,4.5
+ORD11331,Manoj Singh,manoj1331@example.com,2024-02-21,clothing,Running Shorts,3,18674.5,,Net Banking,USA,59.0,4.0,14.3
+ORD11349,  Vijay Iyer  ,vijay1349example.com,20/11/2023,home & kitchen,LED Lamp,,$338.68,,credit card,Canada,,1.0,5.6
+ORD10212,Divya Rao,divya212@example.com,10-15-2023,Electronics,USB-C Cable,9,188.6,1697.4,credit card,United States,23.0,2.0,29.4
+ORD10885,,,2024-01-20,Clothing,Cotton T-Shirt,6,232.54,1395.24,Debit Card,USA,0.0,5.0,15.9
+ORD10079,Karthik Rao,karthik79@example.com,26-Dec-2023,CLOTHING,Jacket,6,223.48,1340.88,Credit Card,Germany,70.0,1.0,24.3
+ORD10148,Karthik Iyer,karthik148@example.com,2023-11-06,GROCERY,Green Tea,9,383.27,3449.43,Cash on Delivery,Australia,,1.0,15.5
+ORD10814,Pooja Gupta,pooja814@example.com,08/04/2023,Home & Kitchen,Blender,,449.11,,Net Banking,USA,52.0,4.0,25.9
+ORD10979,Suresh Reddy,suresh979@example.com,04/08/2023,Beuty,Face Wash,9,258.31,2324.79,UPI,United Kingdom,31.0,2.0,8.7
+ORD10988,Anjali Gupta,anjali988@example.com,2024-03-29,sports & outdoors,Dumbbell Set,7,194.43,1361.01,credit card,United Kingdom,65.0,4.0,17.5
+ORD10671,Manoj Sharma,manoj671@example.com,28-Apr-2023,Electronic,Power Bank,5,324.37,1621.85,Cash on Delivery,usa,64.0,,28.2
+ORD11201,Ravi Pillai,ravi1201@example.com,11-Jan-2024,Sports,Cycling Helmet,3,61.5,184.5,Cash on Delivery,USA,43.0,1.0,3.4
+ORD10555,Meena Rao,meena555@example.com,25-Apr-2023,Clothing,Hoodie,,98.58,,Debit Card,india,68.0,4.0,17.0
+ORD10983,Pooja Kumar,pooja983@example.com,13-Aug-2024,Sports & Outdoors,Yoga Mat,7,370.37,2592.59,Debit Card,Australia,54.0,2.0,27.3
+ORD10133,Anjali Reddy,anjali133@example.com,2023-12-15,TOYS,Action Figure,7,38.97,272.79,Cash on Delivery,UK,47.0,3.0,16.8
+ORD11151,Pooja Gupta,pooja1151example.com,14/05/2024,Electronic,USB-C Cable,2,68.38,136.76,Cash on Delivery,india,49.0,1.0,3.8
+ORD10933,Meena Menon,meena933@example.com,31/03/2023,Home and Kitchen,LED Lamp,-7,477.63,-3343.41,Cash on Delivery,Germany,48.0,5.0,13.9
+ORD11324,Arun Menon,,2023-07-30,BEAUTY,Face Wash,5,343.32,1716.6,UPI ,usa,25.0,5.0,23.4
+ORD10823,Arun Nair,arun823@example.com,08-27-2023,Clothing,Denim Jeans,-9,366.49,-3298.41,UPI,usa,36.0,1.0,21.9
+ORD10408,Suresh Reddy,suresh408@example.com,2023-06-03,electronics,Power Bank,,345.62,,COD,usa,40.0,3.0,9.0
+ORD10368,Arun Nair,arun368@example.com,01-Jan-2024,grocery,Green Tea,3,192.1,576.3,,USA,39.0,2.0,23.7
+ORD10507,Suresh Nair,suresh507@example.com,10-Sep-2023,grocery,Olive Oil,7,134.21,939.47,UPI,usa,70.0,1.0,2.1
+ORD11229,Priya Iyer,priya1229@example.com,23-May-2024,home & kitchen,Blender,4,$245.59,982.36,credit card,Canada,25.0,1.0,5.7
+ORD10504,Suresh Reddy,suresh504@example.com,12-Nov-2024,clothing,Denim Jeans,2,324.35,648.7,Net Banking,Australia,28.0,0.0,12.1
+ORD11384,Ravi Sharma,ravi1384@example.com,18-Jul-2023,BEAUTY,Sunscreen,10,56.08,560.8,COD,Australia,64.0,1.0,20.9
+ORD10347,Arun Reddy,arun347@example.com,06-20-2023,HOME & KITCHEN,Non-stick Pan,6,404.58,2427.48,UPI ,Canada,63.0,,18.2
+ORD11379,Ravi Kumar,,02-Oct-2023,Electronics,USB-C Cable,8,146.19,1169.52,UPI,usa,26.0,3.0,0.7
+ORD10386,Pooja Menon,pooja386@example.com,16-Apr-2023,grocery,Olive Oil,7,100.72,705.04,Debit Card,usa,61.0,,3.5
+ORD10000,  Aditya Sharma  ,aditya0@example.com,12-19-2023,Cloths,Cotton T-Shirt,1,282.82,282.82,Credit Card,United States,62.0,2.0,2.8
+ORD11037,Sneha Menon,sneha1037@example.com,07-22-2023,Home & Kitchen,Blender,6,176.36,,COD,india,53.0,5.0,18.4
+ORD10360,Karthik Nair,karthik360@example.com,20-Jan-2023,clothing,Jacket,5,$397.89,1989.45,Cash on Delivery,United States,,4.0,8.2
+ORD10894,Arun Iyer,arun894example.com,10/01/2023,sports & outdoors,Cricket Bat,4,61.79,247.16,Debit Card,Canada,32.0,4.0,14.1
+ORD10828,Manoj Reddy,manoj828@example.com,07-Oct-2023,ELECTRONICS,Power Bank,1,485.56,585.56,Net Banking,UK,41.0,4.0,27.9
+ORD11470,Aditya Gupta,aditya1470@example.com,06-30-2023,toys,RC Car,1,324.26,324.26,Cash on Delivery,USA,61.0,1.0,15.4
+ORD10475,Ravi Reddy,ravi475@example.com,2024-07-23,HOME & KITCHEN,Non-stick Pan,9,107.92,971.28,Credit Card,india,29.0,1.0,7.6
+ORD11336,  Lakshmi Menon  ,lakshmi1336@example.com,01/06/2024,TOYS,RC Car,7,240.44,1683.08,credit card,Australia,46.0,5.0,18.3
+ORD10057,Pooja Reddy,pooja57@example.com,23/08/2024,Sports,Yoga Mat,10,410.1,4101.0,credit card,United Kingdom,65.0,5.0,8.1
+ORD10637,Meena Gupta,,02-22-2023,CLOTHING,Cotton T-Shirt,1,62.8,62.8,,USA,58.0,2.0,20.5
+ORD11358,Arun Singh,arun1358@example.com,02-09-2024,books,Fiction Novel,3,19531.0,58593.0,Credit Card,United States,21.0,4.0,29.1
+ORD11090,  Suresh Nair  ,suresh1090@example.com,2023-06-13,Books,Comic Book,4,99.35,397.4,Net Banking,Australia,56.0,,23.3
+ORD10652,Arun Sharma,,2023-12-19,Home & Kitchen,LED Lamp,,$133.23,,Net Banking,United States,18.0,1.0,27.2
+ORD10172,Ravi Menon,ravi172@example.com,08-10-2024,Cloths,Cotton T-Shirt,3,376.54,1129.62,Debit Card,india,69.0,,13.6
+ORD10450,Lakshmi Singh,lakshmi450example.com,05/04/2023,CLOTHING,Denim Jeans,8,296.27,2370.16,UPI,usa,42.0,,16.2
+ORD10125,Sneha Sharma,sneha125@example.com,02-11-2024,Sports & Outdoors,Yoga Mat,1,,,COD,United States,41.0,5.0,13.9
+ORD10038,Rahul Sharma,rahul38@example.com,12-24-2023,TOYS,Building Blocks,-7,310.97,-2176.79,UPI ,Canada,37.0,2.0,15.9
+ORD10530,Vijay Pillai,,15-Sep-2023,toys,RC Car,2,400.1,800.2,credit card,Canada,19.0,1.0,25.6
+ORD10857,Sneha Sharma,sneha857@example.com,30/01/2024,Beauty,Face Wash,7,46.22,323.54,COD,USA,68.0,3.0,7.1
+ORD10713,Arun Pillai,arun713@example.com,2024-02-07,BOOKS,Cookbook,5,108.57,542.85,Debit Card,UK,59.0,2.0,3.4
+ORD10090,Arun Singh,arun90@example.com,2024-09-09,TOYS,Puzzle Set,8,391.07,3128.56,credit card,UK,46.0,1.0,9.1
+ORD10741,Vijay Rao,,2024-09-02,clothing,Cotton T-Shirt,7,$281.83,1972.81,Debit Card,USA,32.0,4.0,7.2
+ORD10181,Divya Singh,divya181@example.com,08-30-2024,clothing,Hoodie,4,64.77,259.08,Credit Card,usa,,,27.8
+ORD10875,Karthik Kumar,karthik875@example.com,,SPORTS & OUTDOORS,Dumbbell Set,2,153.6,307.2,Credit Card,Canada,61.0,1.0,18.1
+ORD11389,  Aditya Singh  ,aditya1389@example.com,22-Jul-2023,books,Cookbook,7,,,credit card,USA,35.0,2.0,2.9
+ORD10786,Priya Gupta,priya786@example.com,2023-07-21,Clothing,Cotton T-Shirt,4,40.48,161.92,Cash on Delivery,India,24.0,2.0,0.9
+ORD10414,Pooja Pillai,pooja414@example.com,02-Jun-2023,GROCERY,Honey,4,207.82,831.28,COD,United States,65.0,1.0,11.4
+ORD10251,,,2024-03-14,books,Cookbook,,12.21,,UPI,India,44.0,3.0,6.2
+ORD10069,Pooja Reddy,pooja69@example.com,2024-07-10,Electronics,Power Bank,7,352.91,2470.37,Debit Card,India,32.0,,2.2
+ORD10803,Rahul Rao,rahul803@example.com,20-Mar-2024,TOYS,Puzzle Set,4,205.4,921.6,Cash on Delivery,india,47.0,3.0,12.1
+ORD10131,Priya Iyer,priya131@example.com,2024-09-20,BEAUTY,Shampoo,4,188.26,753.04,UPI,USA,65.0,2.0,23.6
+ORD10300,Priya Iyer,priya300@example.com,09-Sep-2023,sports & outdoors,Cricket Bat,,386.17,,Credit Card,United States,47.0,2.0,8.9
+ORD11210,Manoj Gupta,manoj1210@example.com,26-Oct-2024,Groceries,Green Tea,10,305.51,3055.1,UPI,Canada,44.0,,20.6
+ORD10326,Aditya Sharma,aditya326@example.com,05-06-2023,beauty,Shampoo,5,328.55,1642.75,UPI ,usa,49.0,2.0,9.1
+ORD11249,Anjali Kumar,anjali1249@example.com,2024-02-02,TOYS,RC Car,8,131.74,1053.92,Debit Card,Canada,55.0,4.0,5.3
+ORD11156,Anjali Menon,anjali1156@example.com,02-Dec-2024,electronics,USB-C Cable,1,273.01,273.01,Cash on Delivery,Australia,38.0,2.0,27.4
+ORD10499,Vijay Pillai,vijay499@example.com,2023-02-08,TOYS,Building Blocks,10,413.31,4133.1,Debit Card,USA,48.0,2.0,17.5
+ORD10341,,,25-Aug-2024,Cloths,Running Shorts,1,387.34,387.34,UPI,United Kingdom,23.0,-1.0,18.1
+ORD10832,Manoj Singh,manoj832@example.com,09-21-2024,home & kitchen,Non-stick Pan,10,246.0,2460.0,COD,India,60.0,3.0,25.8
+ORD10364,Vijay Singh,vijay364@example.com,2023-03-08,Cloths,Cotton T-Shirt,6,$343.76,2062.56,Net Banking,United States,47.0,2.0,6.0
+ORD10495,Manoj Kumar,manoj495@example.com,,TOYS,Board Game,5,423.84,2119.2,COD,India,62.0,2.0,13.4
+ORD11449,Vijay Menon,vijay1449@example.com,20-Oct-2023,Beauty,Face Wash,2,123.74,247.48,,Canada,37.0,2.0,23.9
+ORD10338,Aditya Sharma,,22-Oct-2023,Cloths,Jacket,10,135.22,1352.2,UPI,UK,36.0,4.0,8.9
+ORD10421,Arun Reddy,arun421@example.com,09-29-2024,BEAUTY,Shampoo,-7,336.47,-2355.29,,USA,55.0,2.0,0.2
+ORD10164,Rahul Pillai,rahul164@example.com,26-Jan-2023,toys,Board Game,10,,,Net Banking,United Kingdom,31.0,3.0,27.4
+ORD10028,Priya Menon,priya28@example.com,01-03-2024,home & kitchen,Storage Box,5,235.3,1176.5,Cash on Delivery,Canada,62.0,2.0,3.2
+ORD10516,  Karthik Menon  ,karthik516@example.com,11-23-2024,Grocery,Olive Oil,9,233.66,2102.94,Cash on Delivery,UK,69.0,-1.0,10.5
+ORD10193,Ravi Rao,ravi193@example.com,11-Oct-2023,TOYS,Board Game,8,,,Cash on Delivery,Australia,25.0,4.0,19.3
+ORD11035,  Karthik Sharma  ,karthik1035@example.com,13/11/2024,Electronics,Bluetooth Speaker,4,41.16,164.64,UPI,Australia,69.0,2.0,1.9
+ORD11416,Vijay Iyer,vijay1416@example.com,02-15-2024,grocery,Almonds,-2,,,Cash on Delivery,Canada,40.0,1.0,11.5
+ORD10945,Karthik Rao,karthik945@example.com,2023-02-24,Cloths,Denim Jeans,5,350.07,1750.35,Net Banking,United States,45.0,,28.7
+ORD10169,Meena Pillai,meena169@example.com,08-Nov-2023,Clothing,Jacket,7,112.72,789.04,UPI,United Kingdom,42.0,2.0,17.1
+ORD10912,Manoj Singh,manoj912example.com,26/09/2023,Grocery,Honey,7,13683.0,95781.0,Cash on Delivery,usa,41.0,5.0,26.4
+ORD10491,Ravi Pillai,ravi491@example.com,2024-04-26,clothing,Denim Jeans,8,135.98,1087.84,UPI ,India,70.0,1.0,7.5
+ORD10953,Meena Pillai,meena953@example.com,21/11/2024,Electronics,USB-C Cable,4,465.7,1862.8,credit card,United States,67.0,4.0,25.6
+ORD10587,Anjali Gupta,anjali587@example.com,,Cloths,Cotton T-Shirt,8,116.64,933.12,UPI,USA,49.0,4.0,7.5
+ORD10750,Anjali Singh,anjali750@example.com,10-May-2023,sports & outdoors,Yoga Mat,-1,171.64,-171.64,Net Banking,USA,31.0,5.0,11.4
+ORD10657,Pooja Kumar,pooja657@example.com,08/07/2024,toys,RC Car,4,217.85,871.4,Cash on Delivery,United Kingdom,21.0,5.0,15.8
+ORD10234,Lakshmi Rao,lakshmi234@example.com,20-Jul-2023,Beuty,Lipstick,1,9.63,9.63,Cash on Delivery,UK,32.0,1.0,21.2
+ORD10732,Divya Nair,divya732@example.com,2023-01-26,grocery,Green Tea,9,275.02,2475.18,,United Kingdom,52.0,3.0,19.9
+ORD11335,  Priya Iyer  ,priya1335@example.com,03-Sep-2023,GROCERY,Honey,6,325.04,1950.24,COD,Canada,19.0,2.0,10.0
+ORD11277,Rahul Sharma,rahul1277@example.com,23-Sep-2024,clothing,Running Shorts,4,485.38,1941.52,Cash on Delivery,United Kingdom,33.0,5.0,24.2
+ORD10934,Suresh Iyer,suresh934example.com,09/06/2024,clothing,Jacket,2,430.35,860.7,Debit Card,Canada,37.0,1.0,17.3
+ORD10108,Vijay Singh,vijay108example.com,17-Dec-2023,Beauty,Sunscreen,9,128.17,1153.53,UPI,India,37.0,5.0,26.6
+ORD10568,Divya Singh,divya568@example.com,01/06/2023,electronics,Wireless Mouse,4,,,COD,Germany,26.0,3.0,20.5
+ORD10890,Vijay Iyer,,20/10/2024,home & kitchen,LED Lamp,,313.13,,COD,usa,30.0,4.0,10.4
+ORD10947,Aditya Rao,,03-19-2023,HOME & KITCHEN,LED Lamp,7,52.45,367.15,COD,india,68.0,1.0,3.5
+ORD11052,Anjali Reddy,anjali1052@example.com,2024-01-13,Cloths,Cotton T-Shirt,6,158.99,953.94,credit card,Australia,66.0,5.0,3.8
+ORD10884,Anjali Nair,anjali884@example.com,2023-12-04,Grocery,Basmati Rice,5,245.57,1227.85,Debit Card,Canada,43.0,2.0,25.0
+ORD11316,  Anjali Sharma  ,anjali1316@example.com,07-26-2023,Cloths,Denim Jeans,1,365.97,,UPI ,India,55.0,,9.3
+ORD10850,Priya Kumar,priya850@example.com,01-22-2024,toys,RC Car,1,88.12,88.12,UPI,usa,32.0,4.0,25.0
+ORD10734,Rahul Menon,rahul734@example.com,10-09-2024,Grocery,Basmati Rice,8,53.39,427.12,COD,India,28.0,1.0,25.2
+ORD10717,Priya Reddy,priya717@example.com,29/01/2024,ELECTRONICS,Earbuds,4,369.29,1477.16,Net Banking,India,69.0,3.0,17.3
+ORD10454,Karthik Nair,karthik454@example.com,08-Oct-2023,home & kitchen,Cutlery Set,10,$94.35,943.5,,Australia,67.0,2.0,25.7
+ORD10264,Sneha Menon,sneha264@example.com,04/08/2023,Home and Kitchen,Blender,8,,,Debit Card,usa,48.0,3.0,29.4
+ORD10075,Aditya Singh,aditya75@example.com,23-Dec-2023,CLOTHING,Denim Jeans,9,114.41,1029.69,Credit Card,United Kingdom,44.0,2.0,23.5
+ORD10444,Meena Gupta,meena444@example.com,17/01/2023,Toy,Board Game,6,205.57,1233.42,Credit Card,usa,41.0,4.0,0.7
+ORD10395,Pooja Iyer,pooja395@example.com,2024-10-24,home & kitchen,Non-stick Pan,8,204.76,1638.08,credit card,United Kingdom,40.0,3.0,12.0
+ORD10176,,,29-Oct-2023,Cloths,Hoodie,,311.6,,Debit Card,USA,23.0,5.0,3.3
+ORD11042,  Pooja Nair  ,pooja1042@example.com,14-Feb-2023,Toys,Action Figure,9,99.82,898.38,Credit Card,United States,19.0,4.0,9.2
+ORD11362,Divya Singh,divya1362@example.com,01-26-2023,SPORTS & OUTDOORS,Football,2,310.9,621.8,Cash on Delivery,Canada,38.0,6.0,5.8
+ORD11093,Sneha Sharma,sneha1093@example.com,06/09/2024,Grocery,Olive Oil,8,422.66,3381.28,Net Banking,usa,59.0,2.0,0.4
+ORD11173,Divya Menon,divya1173example.com,28-Jun-2023,Sports,Dumbbell Set,8,$257.42,2059.36,UPI,usa,44.0,4.0,12.4
+ORD10595,Vijay Iyer,vijay595@example.com,25/07/2023,home & kitchen,Cutlery Set,10,105.9,1059.0,UPI ,Australia,24.0,0.0,19.9
+ORD10061,Meena Iyer,meena61@example.com,16-May-2023,grocery,Olive Oil,10,353.36,3533.6,UPI,india,46.0,5.0,13.4
+ORD10872,Meena Singh,meena872@example.com,02-Aug-2024,Toys,Action Figure,-4,,,credit card,United Kingdom,57.0,4.0,3.2
+ORD11164,  Divya Nair  ,divya1164@example.com,2024-07-17,home & kitchen,Non-stick Pan,7,7340.5,51383.5,Debit Card,Canada,54.0,2.0,13.0
+ORD11461,Divya Gupta,divya1461@example.com,07/06/2024,Toys,Action Figure,7,132.89,930.23,Net Banking,India,49.0,3.0,24.4
+ORD10278,,,19/04/2023,beauty,Sunscreen,8,129.87,1038.96,UPI,Germany,65.0,3.0,17.5
+ORD10036,  Aditya Nair  ,aditya36@example.com,29-Mar-2024,Beauty,Lipstick,3,318.42,955.26,credit card,Germany,67.0,1.0,1.5
+ORD10662,Suresh Nair,suresh662@example.com,22/09/2024,TOYS,Action Figure,7,347.81,2434.67,UPI ,Australia,38.0,5.0,25.1
+ORD11406,Anjali Menon,anjali1406@example.com,15-Jul-2024,TOYS,Building Blocks,5,,,UPI,Australia,,3.0,5.3
+ORD11213,Suresh Rao,suresh1213@example.com,2024-06-20,Beauty,Moisturizer,3,54.15,162.45,,Germany,48.0,,4.1
+ORD10977,Vijay Kumar,vijay977@example.com,2023-08-14,Grocery,Olive Oil,1,421.79,421.79,UPI,USA,60.0,3.0,7.7
+ORD10738,Lakshmi Nair,lakshmi738@example.com,06/11/2024,toys,Puzzle Set,1,2789.5,2789.5,Credit Card,USA,49.0,4.0,21.6
+ORD10191,Pooja Rao,,02-27-2023,CLOTHING,Cotton T-Shirt,7,166.55,1165.85,,india,46.0,5.0,18.1
+ORD10919,Anjali Nair,anjali919@example.com,03-24-2023,Grocery,Honey,3,237.89,713.67,Cash on Delivery,UK,47.0,5.0,29.6
+ORD10456,Arun Gupta,arun456@example.com,07-28-2024,Electronic,Wireless Mouse,2,275.54,551.08,Cash on Delivery,India,49.0,5.0,7.0
+ORD10675,  Karthik Nair  ,karthik675@example.com,09-Feb-2023,Cloths,Hoodie,5,414.4,2072.0,COD,UK,51.0,4.0,28.8
+ORD10760,Sneha Gupta,sneha760@example.com,24/10/2024,Groceries,Green Tea,9,137.5,1237.5,,india,39.0,4.0,12.9
+ORD11407,Arun Menon,arun1407@example.com,24/04/2023,Book,Fiction Novel,2,329.17,658.34,Cash on Delivery,India,69.0,1.0,18.7
+ORD10728,Anjali Rao,anjali728@example.com,21-Mar-2023,toys,Board Game,4,208.36,833.44,Debit Card,india,27.0,2.0,22.8
+ORD10412,Manoj Reddy,manoj412@example.com,26/11/2023,Book,Self-help Guide,8,339.7,,UPI,United Kingdom,27.0,2.0,2.3
+ORD10825,Rahul Kumar,rahul825@example.com,08-25-2023,Books,Biography,9,342.35,3181.15,Cash on Delivery,india,32.0,3.0,14.2
+ORD10616,Manoj Reddy,,04-09-2024,Groceries,Green Tea,,90.98,,Cash on Delivery,Germany,25.0,3.0,4.1
+ORD10114,Meena Kumar,,06-18-2024,CLOTHING,Jacket,9,184.85,1663.65,COD,Germany,63.0,6.0,28.9
+ORD10417,Rahul Iyer,rahul417@example.com,01-04-2023,books,Biography,10 units,52.31,523.1,Cash on Delivery,Canada,67.0,2.0,14.2
+ORD11483,Sneha Pillai,sneha1483@example.com,01-06-2024,beauty,Moisturizer,-2,113.99,-227.98,Cash on Delivery,India,29.0,4.0,5.1
+ORD10969,Manoj Kumar,manoj969example.com,08-27-2024,Sports & Outdoors,Football,1,420.72,420.72,Credit Card,india,33.0,3.0,0.9
+ORD10604,Priya Iyer,priya604@example.com,29/11/2023,Electronics,Bluetooth Speaker,7,435.12,3045.84,COD,Canada,67.0,2.0,21.4
+ORD11489,Karthik Rao,karthik1489@example.com,2023-11-19,home & kitchen,LED Lamp,3,282.73,848.19,UPI,Canada,33.0,3.0,25.6
+ORD10089,  Rahul Singh  ,rahul89@example.com,2024-02-08,ELECTRONICS,Wireless Mouse,7,267.26,1870.82,,UK,51.0,,2.9
+ORD10848,Pooja Nair,pooja848@example.com,06-25-2024,Groceries,Almonds,5,178.79,893.95,Net Banking,Germany,35.0,2.0,7.7
+ORD11190,Pooja Pillai,,11-Oct-2023,Electronic,Power Bank,10,220.44,2204.4,UPI ,Canada,68.0,3.0,9.0
+ORD11488,Lakshmi Pillai,lakshmi1488@example.com,02-02-2023,Home and Kitchen,Storage Box,9,134.86,1213.74,Cash on Delivery,Canada,18.0,2.0,24.9
+ORD10753,Manoj Iyer,manoj753@example.com,2024-11-15,BOOKS,Fiction Novel,10,439.28,4392.8,credit card,United States,27.0,4.0,20.7
+ORD10498,Divya Reddy,divya498@example.com,2024-05-31,toys,Puzzle Set,2,381.94,763.88,UPI,usa,32.0,5.0,3.1
+ORD10011,Divya Singh,divya11@example.com,17/11/2024,TOYS,Building Blocks,2,491.86,983.72,Debit Card,usa,30.0,1.0,20.6
+ORD10396,,,01-Jul-2023,ELECTRONICS,Wireless Mouse,,166.8,,UPI,usa,49.0,3.0,4.6
+ORD10284,Meena Menon,meena284@example.com,23/04/2023,Books,Comic Book,5,55.89,279.45,Credit Card,Canada,27.0,4.0,27.0
+ORD11066,Rahul Rao,,16/03/2023,Book,Cookbook,2,394.25,788.5,Net Banking,United States,48.0,4.0,26.7
+ORD10690,Pooja Gupta,pooja690@example.com,,Clothing,Jacket,1,197.7,197.7,credit card,Canada,28.0,3.0,14.9
+ORD11280,Vijay Singh,vijay1280@example.com,03-19-2023,Sports & Outdoors,Football,5,156.18,780.9,,USA,27.0,3.0,1.1
+ORD11458,Divya Iyer,divya1458@example.com,2024-01-25,Toys,Puzzle Set,2,201.03,402.06,COD,USA,37.0,4.0,1.0
+ORD10689,Karthik Kumar,karthik689@example.com,2023-05-21,GROCERY,Honey,8,289.37,2314.96,Credit Card,Australia,40.0,3.0,8.2
+ORD10851,Aditya Kumar,aditya851@example.com,01-11-2023,TOYS,RC Car,10,$243.79,2437.9,credit card,Australia,67.0,1.0,22.9
+ORD10159,Priya Sharma,priya159@example.com,2024-05-25,toys,Action Figure,9,284.92,2564.28,UPI ,Australia,36.0,,150.0
+ORD10895,Arun Nair,,01-07-2023,Cloths,Running Shorts,5 units,,,COD,United States,55.0,2.0,8.9
+ORD11237,Anjali Gupta,anjali1237@example.com,25-Jan-2023,SPORTS & OUTDOORS,Cricket Bat,3,125.7,377.1,UPI,usa,19.0,4.0,18.7
+ORD10257,Vijay Nair,vijay257@example.com,2024-08-23,Beauty,Shampoo,,407.5,,COD,United States,34.0,0.0,27.5
+ORD10335,Sneha Nair,sneha335@example.com,2024-09-12,TOYS,Puzzle Set,7,407.92,2855.44,credit card,United Kingdom,28.0,4.0,28.2
+ORD11462,Aditya Sharma,aditya1462@example.com,03-31-2023,Toy,Board Game,1,$211.45,211.45,Credit Card,Canada,60.0,1.0,7.0
+ORD11039,  Pooja Sharma  ,pooja1039@example.com,27/12/2024,Book,Self-help Guide,,427.48,,UPI,United Kingdom,26.0,5.0,28.8
+ORD10515,Sneha Pillai,sneha515@example.com,11-17-2024,Grocery,Olive Oil,5 units,34.4,172.0,UPI ,USA,46.0,1.0,-10.0
+ORD11015,Priya Gupta,priya1015@example.com,2023-08-21,home & kitchen,LED Lamp,4,119.52,478.08,Debit Card,Canada,39.0,4.0,25.8
+ORD10768,Suresh Sharma,suresh768@example.com,12-15-2024,electronics,Wireless Mouse,5,48.82,244.1,Debit Card,United States,61.0,3.0,17.2
+ORD11368,  Aditya Reddy  ,aditya1368@example.com,,clothing,Hoodie,4,164.26,657.04,Net Banking,United States,36.0,4.0,24.0
+ORD10761,Priya Pillai,priya761@example.com,2023-04-29,BEAUTY,Shampoo,2 units,$410.0,820.0,Credit Card,UK,53.0,4.0,27.6
+ORD11145,,,2024-12-31,toys,Board Game,1,159.24,159.24,Debit Card,Canada,69.0,2.0,6.9
+ORD10521,Rahul Sharma,rahul521example.com,04-30-2024,Sports & Outdoors,Yoga Mat,9,73.43,660.87,Net Banking,Australia,50.0,5.0,7.8
+ORD10022,Divya Nair,divya22@example.com,03-18-2024,sports & outdoors,Cycling Helmet,2,414.18,828.36,Cash on Delivery,Australia,62.0,3.0,2.4
+ORD10356,Ravi Sharma,,07/03/2024,home & kitchen,LED Lamp,6,377.08,2262.48,UPI ,Canada,59.0,3.0,1.0
+ORD11323,Vijay Pillai,vijay1323@example.com,06-08-2023,TOYS,Action Figure,5,191.13,955.65,Cash on Delivery,India,65.0,3.0,28.9
+ORD10340,Arun Nair,arun340@example.com,01-18-2024,CLOTHING,Denim Jeans,,192.7,,Credit Card,Germany,52.0,5.0,8.7
+ORD10431,Anjali Singh,anjali431@example.com,01-22-2023,grocery,Basmati Rice,7,387.37,2711.59,Net Banking,USA,24.0,5.0,11.0
+ORD10473,  Suresh Pillai  ,suresh473@example.com,10-27-2023,Electronics,Wireless Mouse,6,45.13,270.78,credit card,usa,19.0,3.0,27.4
+ORD10217,Ravi Sharma,ravi217@example.com,11/07/2023,GROCERY,Green Tea,,371.56,,UPI ,United Kingdom,38.0,4.0,29.0
+ORD10911,Meena Reddy,meena911@example.com,2024-02-15,Sports & Outdoors,Cycling Helmet,1,162.45,162.45,COD,United States,52.0,1.0,23.9
+ORD11385,,,12-Nov-2024,beauty,Shampoo,2,385.98,771.96,UPI ,india,52.0,4.0,2.7
+ORD11011,Aditya Sharma,aditya1011@example.com,21-Mar-2023,CLOTHING,Denim Jeans,3,464.92,1394.76,Credit Card,United States,31.0,4.0,24.0
+ORD11491,Suresh Menon,suresh1491@example.com,16/06/2024,toys,RC Car,7,,,UPI ,USA,57.0,3.0,10.9
+ORD10093,Manoj Gupta,,27/02/2023,TOYS,Action Figure,9,$164.19,,Cash on Delivery,Australia,51.0,2.0,19.7
+ORD11008,Sneha Singh,sneha1008@example.com,28-Jul-2023,Clothing,Jacket,3,125.28,375.84,COD,India,32.0,,11.6
+ORD11070,Karthik Iyer,karthik1070@example.com,20-Apr-2024,Home & Kitchen,LED Lamp,10 units,65.85,658.5,Cash on Delivery,Germany,44.0,1.0,8.0
+ORD11092,Divya Sharma,divya1092@example.com,19-Oct-2023,Electronics,Wireless Mouse,2,44.2,88.4,UPI,United Kingdom,51.0,5.0,11.2
+ORD10696,Meena Pillai,meena696@example.com,12-Feb-2024,Books,Fiction Novel,1,126.7,126.7,UPI,Australia,46.0,1.0,21.0
+ORD10365,Meena Rao,meena365@example.com,25-Jan-2023,Grocery,Honey,6,362.41,2174.46,COD,USA,68.0,5.0,19.4
+ORD10996,Ravi Gupta,ravi996@example.com,19/06/2023,electronics,Bluetooth Speaker,1,423.15,423.15,credit card,India,26.0,5.0,0.6
+ORD10153,  Aditya Gupta  ,aditya153@example.com,2023-01-23,Sports & Outdoors,Cycling Helmet,1,456.87,456.87,UPI ,USA,38.0,1.0,13.7
+ORD11099,Anjali Singh,anjali1099@example.com,08-24-2023,CLOTHING,Denim Jeans,5,24.31,121.55,COD,Australia,66.0,2.0,7.5
+ORD11351,Vijay Sharma,vijay1351@example.com,2023-05-11,Beauty,Shampoo,5,36.18,180.9,UPI ,United States,31.0,3.0,8.4
+ORD10490,Karthik Menon,karthik490@example.com,13-Aug-2023,TOYS,Building Blocks,4,70.67,282.68,UPI ,india,23.0,,4.9
+ORD10789,Meena Sharma,meena789@example.com,24/05/2023,toys,Board Game,6,415.44,,credit card,Australia,24.0,5.0,29.8
+ORD10580,Arun Nair,arun580@example.com,10/08/2024,home & kitchen,Cutlery Set,1,181.11,181.11,credit card,usa,43.0,4.0,12.9
+ORD10703,Arun Kumar,arun703@example.com,22-Nov-2023,Home and Kitchen,Non-stick Pan,6,57.72,346.32,COD,India,27.0,2.0,-10.0
+ORD11310,Karthik Menon,karthik1310@example.com,2024-07-14,Toys,Puzzle Set,3,400.39,1201.17,credit card,Canada,,5.0,4.2
+ORD10487,Ravi Singh,ravi487@example.com,2023-02-11,Books,Comic Book,8,441.73,3533.84,Debit Card,UK,67.0,2.0,25.5
+ORD10559,Rahul Menon,rahul559@example.com,2024-08-04,electronics,Earbuds,2,372.44,744.88,Net Banking,India,34.0,,11.6
+ORD11141,Lakshmi Gupta,lakshmi1141@example.com,12-01-2024,electronics,Bluetooth Speaker,5,234.67,1173.35,UPI ,Australia,65.0,2.0,19.0
+ORD11119,Anjali Pillai,anjali1119@example.com,2024-12-29,Groceries,Honey,6,191.0,1146.0,UPI,Germany,20.0,1.0,20.0
+ORD10801,Vijay Singh,vijay801@example.com,21/11/2024,Home and Kitchen,Blender,4,418.21,1622.84,Cash on Delivery,United States,150.0,5.0,5.7
+ORD10512,  Priya Nair  ,priya512@example.com,20-Aug-2024,Beauty,Moisturizer,6,68.76,412.56,UPI ,USA,69.0,2.0,10.4
+ORD10633,Vijay Gupta,vijay633@example.com,09-30-2024,HOME & KITCHEN,Blender,7 units,212.06,1484.42,UPI,USA,57.0,4.0,25.7
+ORD11387,Sneha Pillai,sneha1387@example.com,27/02/2023,Beauty,Lipstick,7,124.68,872.76,Cash on Delivery,UK,66.0,5.0,24.3
+ORD11392,Arun Rao,arun1392@example.com,29/12/2024,ELECTRONICS,Wireless Mouse,5,$55.78,278.9,credit card,usa,,4.0,26.0
+ORD10790,Rahul Nair,rahul790@example.com,01-28-2023,toys,Action Figure,7,341.59,2391.13,Debit Card,United Kingdom,50.0,5.0,27.7
+ORD10116,Manoj Iyer,manoj116@example.com,19/11/2024,Beuty,Shampoo,10,481.98,4819.8,Cash on Delivery,india,38.0,2.0,8.7
+ORD10740,Aditya Gupta,aditya740example.com,09-26-2023,Sports & Outdoors,Cricket Bat,8,,,Debit Card,Germany,33.0,2.0,27.2
+ORD11081,Pooja Menon,pooja1081@example.com,10-01-2023,BEAUTY,Shampoo,2,371.0,,UPI ,Germany,,3.0,7.5
+ORD10830,Lakshmi Reddy,lakshmi830@example.com,2024-01-15,beauty,Face Wash,3,305.63,866.89,COD,USA,60.0,5.0,1.9
+ORD10119,Divya Nair,divya119@example.com,2023-07-08,Cloths,Cotton T-Shirt,7,21189.0,,credit card,usa,60.0,5.0,9.5
+ORD10656,Pooja Reddy,pooja656@example.com,2024-12-18,Home & Kitchen,Cutlery Set,2,426.42,852.84,UPI,United Kingdom,26.0,5.0,18.8
+ORD11480,Priya Singh,priya1480@example.com,02/10/2024,Sports & Outdoors,Dumbbell Set,6,148.88,893.28,Net Banking,UK,,4.0,4.6
+ORD10635,  Sneha Iyer  ,sneha635@example.com,02-19-2024,Clothing,Cotton T-Shirt,10,$267.94,2679.4,Cash on Delivery,india,69.0,5.0,16.1
+ORD10369,Rahul Kumar,rahul369@example.com,12/04/2024,books,Cookbook,1,38.26,38.26,Credit Card,india,33.0,2.0,7.4
+ORD10268,Pooja Kumar,pooja268@example.com,09-12-2023,Clothing,Denim Jeans,2,279.59,559.18,Cash on Delivery,India,23.0,3.0,29.3
+ORD10655,Meena Sharma,meena655@example.com,2023-06-20,HOME & KITCHEN,LED Lamp,8,459.32,3674.56,UPI ,UK,0.0,5.0,4.1
+ORD10935,Divya Reddy,divya935@example.com,2023-11-25,Cloths,Denim Jeans,4,247.08,988.32,COD,UK,62.0,5.0,22.9
+ORD10822,Pooja Nair,pooja822@example.com,11/04/2023,Beuty,Lipstick,4,257.67,1030.68,Net Banking,Canada,60.0,2.0,17.7
+ORD10866,Pooja Rao,pooja866@example.com,03-16-2023,Toy,RC Car,3,142.45,427.35,Debit Card,india,60.0,4.0,150.0
+ORD10046,Pooja Pillai,pooja46@example.com,26-Mar-2024,Groceries,Olive Oil,3,150.25,450.75,COD,UK,36.0,3.0,13.1
+ORD11342,Priya Iyer,priya1342@example.com,15-Feb-2024,Grocery,Olive Oil,3,15.9,47.7,Debit Card,United Kingdom,63.0,,1.2
+ORD10991,Divya Gupta,divya991@example.com,2023-03-13,Toy,Puzzle Set,7,450.9,3156.3,COD,usa,57.0,,28.6
+ORD10876,Priya Kumar,priya876@example.com,2024-07-29,Clothing,Jacket,10,478.42,4784.2,Net Banking,India,32.0,2.0,3.3
+ORD10773,Meena Kumar,meena773@example.com,2023-02-12,Electronics,Wireless Mouse,3 units,198.76,696.28,UPI,United States,32.0,2.0,0.5
+ORD10904,Karthik Iyer,karthik904@example.com,2024-12-07,books,Biography,10,169.85,1698.5,UPI ,United States,47.0,3.0,13.5
+ORD10004,Priya Pillai,priya4@example.com,21/07/2024,Clothing,Running Shorts,2,331.58,663.16,Net Banking,Canada,60.0,5.0,1.9
+ORD11003,Divya Nair,,07-27-2024,BEAUTY,Sunscreen,6,313.13,1878.78,UPI ,UK,31.0,4.0,12.4
+ORD11353,Aditya Kumar,aditya1353@example.com,24-Jan-2023,SPORTS & OUTDOORS,Cricket Bat,2,234.28,468.56,UPI,India,66.0,3.0,3.9
+ORD10263,Rahul Menon,rahul263@example.com,26/11/2024,Toy,RC Car,4,173.42,693.68,credit card,usa,-5.0,2.0,9.6
+ORD11231,Lakshmi Gupta,lakshmi1231@example.com,07-12-2023,TOYS,RC Car,8,115.15,921.2,UPI,Germany,24.0,1.0,3.2
+ORD11424,Meena Gupta,meena1424@example.com,05-05-2024,TOYS,Puzzle Set,1,382.14,382.14,UPI,United States,44.0,4.0,6.7
+ORD10443,Ravi Pillai,ravi443@example.com,,ELECTRONICS,Bluetooth Speaker,5,$33.14,165.7,credit card,United Kingdom,47.0,1.0,18.2
+ORD11002,Suresh Sharma,suresh1002@example.com,2024-01-12,Toy,Building Blocks,3,19.79,59.37,UPI ,United States,67.0,4.0,1.9
+ORD11077,Rahul Pillai,rahul1077@example.com,11-18-2023,SPORTS & OUTDOORS,Dumbbell Set,3,112.45,337.35,Cash on Delivery,United States,42.0,5.0,7.1
+ORD10837,Priya Reddy,priya837@example.com,2024-11-14,Electronics,USB-C Cable,4,86.66,346.64,Net Banking,usa,44.0,1.0,28.9
+ORD11394,Pooja Iyer,pooja1394@example.com,06-15-2023,home & kitchen,LED Lamp,-4,17636.0,-70544.0,UPI,UK,39.0,4.0,7.0
+ORD10304,Suresh Menon,suresh304@example.com,04-16-2023,Electronics,Bluetooth Speaker,6,111.52,,Credit Card,UK,47.0,2.0,18.1
+ORD11221,Priya Pillai,priya1221@example.com,2023-09-28,Cloths,Jacket,4,478.76,1915.04,Cash on Delivery,United Kingdom,44.0,2.0,14.1
+ORD10313,Vijay Sharma,vijay313@example.com,24/10/2023,grocery,Green Tea,6,$497.0,2982.0,UPI ,usa,68.0,1.0,14.0
+ORD10149,,,13-Aug-2024,sports & outdoors,Yoga Mat,1,445.36,445.36,Net Banking,Germany,68.0,,19.3
+ORD11148,Sneha Reddy,,04-11-2024,Clothing,Cotton T-Shirt,8,$88.62,708.96,UPI ,USA,34.0,2.0,15.0
+ORD10574,Priya Reddy,priya574@example.com,11-Jul-2024,Toy,Board Game,10,263.99,2639.9,UPI,Canada,61.0,3.0,16.0
+ORD10050,Ravi Iyer,ravi50@example.com,08-19-2023,Groceries,Almonds,10,227.74,2277.4,UPI,United States,45.0,1.0,4.9
+ORD11274,,,24-Jan-2023,toys,Action Figure,8,326.21,2709.68,Debit Card,United States,49.0,2.0,8.0
+ORD10726,Suresh Iyer,suresh726@example.com,2023-09-10,Toy,Action Figure,4,183.46,733.84,UPI,Canada,41.0,1.0,11.7
+ORD10833,Priya Nair,priya833@example.com,08-19-2024,GROCERY,Almonds,5,366.96,1834.8,Net Banking,Germany,27.0,3.0,0.5
+ORD11115,Pooja Singh,pooja1115@example.com,04/07/2024,TOYS,Action Figure,7,443.38,3103.66,Cash on Delivery,USA,24.0,5.0,6.2
+ORD11166,Vijay Gupta,vijay1166@example.com,04-02-2024,BOOKS,Comic Book,10,219.84,2198.4,Net Banking,India,20.0,,24.0
+ORD10470,Rahul Nair,rahul470@example.com,04-Dec-2023,HOME & KITCHEN,Storage Box,1,422.24,422.24,UPI ,United States,35.0,5.0,27.0
+ORD10971,Manoj Singh,manoj971@example.com,07-Jul-2024,Cloths,Hoodie,8,237.36,1898.88,UPI,Canada,26.0,4.0,11.6
+ORD10653,Rahul Reddy,rahul653@example.com,06/05/2023,electronics,Power Bank,10,349.1,3491.0,Net Banking,United States,,-1.0,16.2
+ORD10399,Arun Reddy,arun399@example.com,2024-10-17,Home and Kitchen,Non-stick Pan,-9,179.12,-1612.08,UPI,India,31.0,,6.1
+ORD10511,Vijay Singh,vijay511@example.com,06-03-2023,Electronic,Bluetooth Speaker,6,466.54,,Net Banking,Germany,31.0,4.0,9.0
+ORD10320,Priya Rao,priya320@example.com,2024-03-06,sports & outdoors,Cricket Bat,10,204.87,2048.7,COD,UK,67.0,2.0,21.8
+ORD10019,Rahul Menon,rahul19example.com,07-17-2023,clothing,Running Shorts,8,$357.36,2858.88,credit card,india,40.0,3.0,9.2
+ORD10684,Divya Kumar,divya684@example.com,06-11-2023,electronics,Earbuds,9,342.08,3078.72,Net Banking,india,53.0,1.0,0.4
+ORD10035,Lakshmi Sharma,lakshmi35@example.com,2024-07-28,ELECTRONICS,Wireless Mouse,7,434.71,3042.97,Net Banking,Australia,32.0,5.0,17.2
+ORD10902,Lakshmi Kumar,lakshmi902@example.com,03-15-2024,HOME & KITCHEN,LED Lamp,5,,,credit card,india,31.0,5.0,18.2
+ORD10827,Anjali Sharma,anjali827@example.com,05-10-2023,Toy,Board Game,,405.43,,Debit Card,UK,20.0,5.0,5.2
+ORD11399,Arun Menon,arun1399@example.com,10-07-2024,Beauty,Moisturizer,3,,,UPI ,USA,53.0,5.0,13.7
+ORD10407,  Priya Kumar  ,priya407@example.com,05-Oct-2024,BEAUTY,Lipstick,3,313.5,940.5,Cash on Delivery,india,28.0,4.0,12.3
+ORD10920,Meena Iyer,meena920@example.com,20/05/2023,home & kitchen,Storage Box,8,254.21,2033.68,credit card,Germany,50.0,3.0,0.1
+ORD10537,Rahul Iyer,rahul537@example.com,2024-07-14,electronics,Bluetooth Speaker,,$118.86,,,India,50.0,5.0,21.4
+ORD10758,Divya Rao,divya758@example.com,04-20-2023,Electronics,Power Bank,9,,,UPI,USA,43.0,5.0,21.1
+ORD11062,Karthik Reddy,karthik1062@example.com,02-Oct-2024,GROCERY,Basmati Rice,,4392.0,,Credit Card,United Kingdom,,3.0,0.7
+ORD11199,Lakshmi Iyer,lakshmi1199@example.com,07-May-2023,Home & Kitchen,LED Lamp,10,12116.0,121160.0,credit card,India,44.0,5.0,23.4
+ORD10245,Manoj Kumar,manoj245@example.com,12-30-2023,toys,RC Car,4,380.02,1520.08,UPI ,Australia,53.0,2.0,15.0
+ORD11127,Divya Pillai,divya1127@example.com,09-29-2024,Home and Kitchen,LED Lamp,3,210.2,630.6,Net Banking,Canada,50.0,1.0,11.9
+ORD10784,Karthik Gupta,karthik784@example.com,2024-09-25,Electronic,Bluetooth Speaker,10,201.55,2015.5,COD,India,40.0,4.0,8.8
+ORD10489,Karthik Gupta,karthik489@example.com,30-Apr-2024,Home & Kitchen,LED Lamp,4,223.12,892.48,UPI ,Canada,60.0,,26.2
+ORD10154,Ravi Nair,ravi154@example.com,03/03/2024,BEAUTY,Sunscreen,4,35.69,142.76,Cash on Delivery,Germany,43.0,4.0,26.2
+ORD10961,Pooja Reddy,pooja961@example.com,02-17-2024,beauty,Moisturizer,-10,459.6,-4596.0,COD,india,66.0,4.0,10.6
+ORD10853,Rahul Reddy,rahul853@example.com,,Groceries,Olive Oil,9,129.54,1165.86,Debit Card,usa,43.0,1.0,16.3
+ORD10625,Meena Nair,meena625@example.com,11-23-2023,Electronic,Earbuds,9,104.79,943.11,Net Banking,United Kingdom,50.0,1.0,17.2
+ORD10685,Rahul Singh,rahul685@example.com,2024-12-17,BOOKS,Biography,3,$236.87,710.61,UPI ,india,64.0,,20.4
+ORD10569,Pooja Rao,pooja569@example.com,04/05/2023,Home & Kitchen,LED Lamp,6,391.95,2351.7,credit card,Australia,,4.0,18.2
+ORD11481,Vijay Kumar,vijay1481@example.com,21/11/2023,Cloths,Running Shorts,9,18.5,166.5,Net Banking,usa,,2.0,10.7
+ORD10017,Aditya Sharma,aditya17@example.com,,Home & Kitchen,Blender,5,340.29,1701.45,Net Banking,United Kingdom,61.0,5.0,12.9
+ORD10127,Ravi Nair,ravi127@example.com,24-Aug-2023,TOYS,Board Game,2,260.6,521.2,UPI,UK,22.0,2.0,21.5
+ORD11284,Priya Pillai,priya1284@example.com,05-25-2024,home & kitchen,Non-stick Pan,2,15.13,30.26,Cash on Delivery,United Kingdom,32.0,2.0,20.4
+ORD10927,Suresh Singh,suresh927@example.com,11-18-2024,Groceries,Basmati Rice,5,271.03,1355.15,UPI ,Australia,32.0,,28.9
+ORD10980,Karthik Iyer,,04-Jan-2023,Grocery,Green Tea,8,471.19,3769.52,COD,Australia,-5.0,4.0,22.9
+ORD11234,Priya Reddy,priya1234@example.com,06-13-2024,toys,Puzzle Set,6,22087.5,132525.0,UPI,United Kingdom,53.0,-1.0,16.9
+ORD10190,Anjali Menon,anjali190@example.com,13/11/2024,ELECTRONICS,USB-C Cable,3,154.27,462.81,credit card,india,50.0,4.0,22.6
+ORD11139,Anjali Iyer,anjali1139@example.com,2024-06-28,Electronics,Earbuds,6,60.55,363.3,Debit Card,Canada,36.0,,12.4
+ORD10992,Arun Iyer,arun992@example.com,2023-12-16,Beauty,Shampoo,5,240.51,1202.55,UPI ,United Kingdom,31.0,3.0,15.8
+ORD11128,Sneha Sharma,sneha1128@example.com,11-02-2024,books,Fiction Novel,2,250.84,501.68,COD,Germany,26.0,2.0,11.6
+ORD11302,Vijay Sharma,vijay1302@example.com,02/03/2023,sports & outdoors,Yoga Mat,7,19.75,138.25,Credit Card,Australia,49.0,3.0,30.0
+ORD10606,Manoj Rao,manoj606@example.com,2023-06-29,grocery,Green Tea,,$119.53,,Debit Card,UK,70.0,,14.2
+ORD10180,,,01/09/2024,grocery,Honey,4,328.65,1314.6,UPI,United Kingdom,70.0,,24.5
+ORD10301,Aditya Kumar,aditya301@example.com,2023-11-02,Clothing,Running Shorts,10,94.41,944.1,Credit Card,Australia,58.0,4.0,13.5
+ORD10496,Sneha Rao,sneha496@example.com,02-23-2023,Groceries,Honey,9,289.42,2604.78,Net Banking,India,68.0,-1.0,18.8
+ORD11343,Lakshmi Gupta,lakshmi1343@example.com,28-Jan-2024,TOYS,Action Figure,9,342.1,3078.9,COD,Australia,56.0,2.0,4.0
+ORD11307,Meena Reddy,meena1307@example.com,15-Dec-2024,HOME & KITCHEN,Blender,4,$496.84,1987.36,COD,UK,37.0,3.0,27.7
+ORD11287,Ravi Kumar,ravi1287@example.com,03-22-2023,BEAUTY,Lipstick,6,458.61,2751.66,Debit Card,United States,22.0,2.0,2.8
+ORD10517,Pooja Singh,pooja517@example.com,2023-12-05,beauty,Lipstick,10,222.54,2225.4,Debit Card,United States,,1.0,12.8
+ORD11069,Rahul Rao,rahul1069@example.com,03/12/2024,GROCERY,Basmati Rice,6,217.4,1304.4,UPI,Germany,32.0,5.0,12.5
+ORD10476,Pooja Nair,pooja476@example.com,11-14-2023,books,Biography,4,81.66,326.64,Cash on Delivery,United States,19.0,2.0,15.8
+ORD10157,Rahul Rao,rahul157@example.com,2024-06-12,Book,Biography,1,200.1,200.1,Credit Card,Australia,,2.0,22.1
+ORD11243,Rahul Sharma,rahul1243@example.com,19/02/2024,Home and Kitchen,LED Lamp,8,391.66,3133.28,Cash on Delivery,usa,,3.0,25.9
+ORD11195,Rahul Kumar,rahul1195@example.com,19-Dec-2024,BOOKS,Comic Book,8,273.14,2185.12,UPI ,india,49.0,3.0,25.8
+ORD10016,Sneha Menon,sneha16@example.com,06/06/2023,Home & Kitchen,LED Lamp,7,440.42,3082.94,Credit Card,Germany,32.0,1.0,6.0
+ORD11072,Suresh Pillai,suresh1072@example.com,2023-10-10,SPORTS & OUTDOORS,Football,3,236.67,710.01,credit card,Canada,56.0,4.0,15.8
+ORD10339,Anjali Reddy,anjali339@example.com,08-13-2023,CLOTHING,Running Shorts,3,247.14,741.42,UPI ,Germany,34.0,4.0,1.6
+ORD10546,Pooja Sharma,pooja546@example.com,05-Jun-2023,grocery,Green Tea,9,$40.01,360.09,Net Banking,USA,47.0,3.0,26.4
+ORD10658,Anjali Singh,anjali658@example.com,20/02/2024,SPORTS & OUTDOORS,Cycling Helmet,3,462.37,1387.11,UPI ,United States,29.0,1.0,23.9
+ORD11276,Meena Iyer,meena1276@example.com,,Electronic,Power Bank,7,442.65,,COD,India,62.0,3.0,13.2
+ORD11019,Arun Gupta,,17/08/2024,BEAUTY,Sunscreen,3,421.26,1263.78,Credit Card,Canada,29.0,3.0,21.6
+ORD11308,Meena Sharma,meena1308@example.com,10-23-2023,Electronics,USB-C Cable,4,370.61,1482.44,UPI ,Germany,46.0,2.0,22.8
+ORD10959,Pooja Iyer,pooja959@example.com,11-13-2023,home & kitchen,Blender,5,,,Credit Card,india,45.0,1.0,25.8
+ORD11464,Sneha Pillai,sneha1464@example.com,28-Dec-2024,Clothing,Jacket,9,363.3,3269.7,Cash on Delivery,Germany,26.0,3.0,23.9
+ORD10283,Aditya Menon,aditya283@example.com,2024-12-25,Toys,Board Game,3,9602.5,28807.5,Net Banking,United Kingdom,27.0,1.0,22.1
+ORD10797,Priya Pillai,,2023-12-03,Groceries,Honey,6,217.18,1303.08,Cash on Delivery,India,53.0,2.0,19.1
+ORD10225,Anjali Singh,anjali225@example.com,2023-11-02,sports & outdoors,Yoga Mat,9,4210.5,37894.5,UPI ,USA,64.0,,19.5
+ORD10026,Anjali Reddy,anjali26@example.com,09-29-2023,Toys,Puzzle Set,8,333.53,,credit card,Australia,24.0,2.0,4.6
+ORD10437,Vijay Rao,vijay437@example.com,2023-07-05,Sports & Outdoors,Cricket Bat,2,6.62,13.24,Cash on Delivery,Canada,30.0,4.0,11.6
+ORD10076,Pooja Rao,pooja76@example.com,2023-03-06,Beauty,Lipstick,4,216.05,864.2,,usa,30.0,1.0,22.6
+ORD10229,,,09-Sep-2023,GROCERY,Basmati Rice,3,355.16,1065.48,Credit Card,india,30.0,1.0,-10.0
+ORD10037,Meena Singh,meena37@example.com,,SPORTS & OUTDOORS,Football,5,8.81,44.05,Credit Card,Canada,29.0,2.0,24.2
+ORD10749,Manoj Menon,manoj749@example.com,01-23-2024,Electronic,Wireless Mouse,10,61.37,,COD,UK,39.0,4.0,4.7
+ORD11045,Manoj Rao,manoj1045@example.com,10/11/2023,Electronic,Earbuds,7,315.06,2205.42,Net Banking,USA,67.0,2.0,1.0
+ORD10469,Sneha Reddy,sneha469@example.com,07-29-2023,Beuty,Moisturizer,-3,15.57,-46.71,Net Banking,UK,26.0,4.0,3.5
+ORD11330,Divya Kumar,divya1330@example.com,12-Jul-2024,Cloths,Hoodie,-7,340.52,-2383.64,UPI,Canada,69.0,2.0,7.9
+ORD10610,Suresh Gupta,suresh610@example.com,2024-07-03,Cloths,Cotton T-Shirt,6,135.03,810.18,UPI,Canada,51.0,2.0,15.1
+ORD10687,Suresh Rao,suresh687@example.com,,home & kitchen,Non-stick Pan,8,412.32,3298.56,UPI ,United States,44.0,,150.0
+ORD11433,Vijay Kumar,vijay1433@example.com,29/08/2024,Home & Kitchen,Non-stick Pan,10,110.18,1101.8,UPI,usa,65.0,1.0,6.5
+ORD10639,Meena Iyer,meena639@example.com,06-23-2023,TOYS,Action Figure,8,419.56,3356.48,UPI,india,18.0,3.0,29.1
+ORD11346,Sneha Pillai,sneha1346@example.com,21-May-2024,Electronic,USB-C Cable,2,130.01,260.02,Credit Card,Canada,51.0,,19.6
+ORD11218,Sneha Reddy,,08-19-2024,toys,RC Car,7,196.93,1378.51,UPI ,India,53.0,,13.5
+ORD11158,Meena Gupta,meena1158@example.com,,Home and Kitchen,Cutlery Set,,267.26,,credit card,UK,21.0,4.0,15.9
+ORD11301,Anjali Gupta,anjali1301@example.com,15-Mar-2024,HOME & KITCHEN,Cutlery Set,10,488.63,4886.3,Credit Card,Canada,61.0,5.0,8.7
+ORD11418,Meena Singh,meena1418@example.com,2023-04-01,Home & Kitchen,Non-stick Pan,3,270.92,812.76,Debit Card,United States,25.0,4.0,27.9
+ORD10800,Meena Pillai,meena800@example.com,06/02/2023,Grocery,Green Tea,5,495.11,2475.55,Debit Card,USA,19.0,3.0,17.3
+ORD10160,Meena Reddy,meena160@example.com,29/07/2024,electronics,Earbuds,5,,,Cash on Delivery,USA,21.0,2.0,20.7
+ORD10956,Meena Reddy,meena956@example.com,12-20-2023,beauty,Sunscreen,3,288.22,864.66,Net Banking,USA,62.0,1.0,17.4
+ORD11186,Lakshmi Kumar,lakshmi1186@example.com,24-Aug-2024,beauty,Shampoo,4,461.35,1845.4,COD,India,39.0,,2.7
+ORD10821,Ravi Kumar,ravi821@example.com,05-Dec-2023,Electronic,Wireless Mouse,5,4752.5,23762.5,UPI ,usa,39.0,3.0,29.2
+ORD11322,Priya Rao,priya1322@example.com,10/07/2024,BEAUTY,Face Wash,8,127.43,1019.44,Debit Card,usa,31.0,4.0,0.8
+ORD10877,Anjali Sharma,anjali877@example.com,06-Jun-2023,ELECTRONICS,USB-C Cable,,373.7,,COD,USA,19.0,3.0,9.4
+ORD10913,Anjali Reddy,anjali913@example.com,20/08/2023,Electronics,Earbuds,10,$280.3,2803.0,UPI ,USA,41.0,,24.8
+ORD10152,Rahul Reddy,rahul152@example.com,19-Jan-2023,Clothing,Denim Jeans,10,11.8,,Net Banking,UK,31.0,5.0,4.2
+ORD11428,Pooja Rao,pooja1428@example.com,05-09-2023,Clothing,Running Shorts,7,88.96,622.72,UPI ,Canada,29.0,2.0,29.2
+ORD10509,Anjali Iyer,anjali509@example.com,2024-11-10,electronics,Wireless Mouse,5,45.59,227.95,UPI,usa,23.0,5.0,28.3
+ORD11135,Anjali Menon,anjali1135@example.com,14/03/2023,Sports & Outdoors,Dumbbell Set,6,296.87,1781.22,COD,Australia,,4.0,15.7
+ORD11250,Sneha Rao,sneha1250@example.com,11-19-2024,Grocery,Basmati Rice,9,$157.4,1416.6,UPI,Canada,54.0,,0.1
+ORD11309,Aditya Pillai,,25/06/2024,BOOKS,Biography,5,285.06,1425.3,,Canada,54.0,5.0,1.1
+ORD10103,Divya Kumar,divya103@example.com,15/08/2023,Sports,Cycling Helmet,9,124.76,1122.84,credit card,United Kingdom,65.0,1.0,17.2
+ORD10586,Aditya Rao,aditya586@example.com,2024-04-13,Home and Kitchen,Cutlery Set,1,195.71,195.71,Net Banking,UK,46.0,,29.4
+ORD11380,  Pooja Kumar  ,pooja1380@example.com,11/05/2024,Book,Self-help Guide,5,,,Credit Card,Australia,26.0,4.0,24.3
+ORD11143,Ravi Menon,ravi1143@example.com,30-May-2024,Books,Cookbook,1,18.86,18.86,Cash on Delivery,India,37.0,5.0,3.0
+ORD10053,Lakshmi Menon,lakshmi53@example.com,09-28-2023,beauty,Lipstick,8,251.2,2009.6,Credit Card,Australia,56.0,,3.2
+ORD10151,Vijay Gupta,vijay151@example.com,28/03/2024,Book,Biography,10,126.89,1268.9,UPI ,Germany,30.0,1.0,10.5
+ORD10403,Aditya Reddy,aditya403example.com,2024-10-05,BOOKS,Comic Book,3,343.96,1031.88,,USA,61.0,5.0,17.0
+ORD10712,Sneha Rao,sneha712@example.com,22-Nov-2023,Beuty,Moisturizer,10,116.52,,COD,USA,67.0,2.0,19.0
+ORD10207,Pooja Singh,pooja207@example.com,25/02/2023,clothing,Denim Jeans,5,247.73,1238.65,Cash on Delivery,United States,41.0,,22.2
+ORD11472,Rahul Pillai,rahul1472@example.com,,Sports & Outdoors,Cycling Helmet,10,225.92,2259.2,Debit Card,USA,59.0,4.0,16.7
+ORD11122,Anjali Singh,anjali1122@example.com,11/03/2024,clothing,Hoodie,7,474.65,3322.55,UPI ,india,37.0,5.0,22.2
+ORD11370,Manoj Gupta,manoj1370@example.com,03/11/2024,Sports & Outdoors,Football,8,493.72,3949.76,UPI ,Germany,66.0,,3.1
+ORD10008,Vijay Iyer,vijay8@example.com,05-18-2023,Clothing,Running Shorts,10,110.51,1105.1,UPI,india,63.0,-1.0,19.9
+ORD11014,  Anjali Gupta  ,anjali1014@example.com,2023-03-19,beauty,Shampoo,8,205.57,1644.56,Credit Card,Germany,65.0,,17.4
+ORD11398,Lakshmi Menon,lakshmi1398@example.com,01-23-2023,Beauty,Sunscreen,7,98.64,690.48,Net Banking,india,46.0,,27.2
+ORD11060,Pooja Gupta,pooja1060@example.com,14-May-2023,beauty,Shampoo,2,$484.95,969.9,,usa,41.0,2.0,27.1
+ORD10452,Pooja Gupta,,2023-06-02,beauty,Shampoo,8,354.3,2834.4,credit card,Australia,,1.0,3.2
+ORD10253,Aditya Pillai,,03-30-2024,Groceries,Honey,,15.5,,Debit Card,Germany,49.0,2.0,21.8
+ORD10896,Aditya Menon,aditya896@example.com,19/02/2024,clothing,Cotton T-Shirt,6,350.57,2103.42,Net Banking,Australia,58.0,3.0,25.5
+ORD11360,Meena Nair,meena1360@example.com,18-May-2024,sports & outdoors,Yoga Mat,9,429.38,3864.42,UPI ,United Kingdom,,,13.6
+ORD10880,Meena Kumar,,02-07-2023,Electronic,Power Bank,1,383.78,383.78,Net Banking,India,46.0,1.0,22.8
+ORD11468,Priya Rao,priya1468@example.com,,home & kitchen,Non-stick Pan,3,405.99,1217.97,Credit Card,United Kingdom,46.0,1.0,27.8
+ORD10623,Karthik Kumar,karthik623@example.com,2023-04-19,grocery,Almonds,-10,314.63,-3146.3,Cash on Delivery,India,61.0,3.0,11.5
+ORD10345,Sneha Pillai,sneha345@example.com,2023-06-10,BEAUTY,Shampoo,8,498.11,3984.88,UPI,USA,18.0,1.0,1.8
+ORD11338,Vijay Reddy,vijay1338example.com,2023-07-31,ELECTRONICS,Bluetooth Speaker,8,$446.51,3572.08,Credit Card,USA,57.0,1.0,22.4
+ORD10262,Aditya Gupta,aditya262@example.com,12-09-2024,grocery,Olive Oil,4,$57.21,228.84,Cash on Delivery,United Kingdom,60.0,1.0,19.0
+ORD10150,Arun Pillai,arun150@example.com,15-Jul-2024,Books,Biography,1,79.04,79.04,COD,usa,50.0,4.0,14.3
+ORD10472,Ravi Reddy,ravi472@example.com,26-Nov-2023,clothing,Jacket,9,134.26,1208.34,UPI,UK,62.0,5.0,19.0
+ORD10640,Suresh Reddy,suresh640@example.com,2023-02-26,Home & Kitchen,Storage Box,10,382.89,3928.9,credit card,usa,62.0,3.0,28.3
+ORD11080,Sneha Iyer,sneha1080@example.com,15-Aug-2023,CLOTHING,Cotton T-Shirt,2,320.11,640.22,credit card,United Kingdom,69.0,5.0,25.9
+ORD11465,Rahul Iyer,rahul1465@example.com,2024-03-12,Electronics,Power Bank,10,285.52,2855.2,Debit Card,india,43.0,5.0,6.7
+ORD10550,Rahul Menon,rahul550@example.com,01-04-2023,Cloths,Denim Jeans,3,,,,Canada,36.0,,20.7
+ORD10928,Vijay Rao,vijay928@example.com,08-31-2024,clothing,Hoodie,9,17314.5,155830.5,Cash on Delivery,usa,55.0,,12.4
+ORD10488,,,25-Feb-2023,Toy,Action Figure,2,196.66,393.32,,USA,42.0,3.0,2.2
+ORD11485,Arun Reddy,arun1485@example.com,2024-12-19,grocery,Honey,2,300.74,601.48,Debit Card,UK,47.0,5.0,19.7
+ORD11171,Lakshmi Iyer,lakshmi1171@example.com,2024-10-26,CLOTHING,Running Shorts,6,451.25,2707.5,Debit Card,United Kingdom,54.0,3.0,20.3
+ORD10146,Priya Gupta,priya146@example.com,02-Aug-2023,Home and Kitchen,LED Lamp,7,38.01,266.07,,Canada,60.0,5.0,18.2
+ORD10402,Divya Kumar,divya402@example.com,2024-06-01,Book,Comic Book,6,25.32,151.92,Credit Card,Germany,34.0,,11.4
+ORD10954,,,2024-05-13,Grocery,Basmati Rice,9,129.24,1163.16,Net Banking,india,69.0,3.0,2.5
+ORD11460,Rahul Pillai,rahul1460@example.com,13/09/2024,Beuty,Lipstick,3,40.28,120.84,UPI,United States,68.0,5.0,4.4
+ORD10659,Suresh Rao,suresh659@example.com,08-17-2024,Home & Kitchen,Non-stick Pan,3,147.3,441.9,UPI ,Australia,20.0,3.0,24.8
+ORD10463,Suresh Pillai,suresh463@example.com,08-12-2023,sports & outdoors,Football,2,5.72,11.44,Debit Card,UK,26.0,2.0,20.5
+ORD10186,  Divya Sharma  ,divya186@example.com,2023-12-10,Electronic,Power Bank,3,188.36,565.08,credit card,United Kingdom,45.0,5.0,23.6
+ORD11147,Vijay Kumar,vijay1147@example.com,06/06/2023,beauty,Moisturizer,10,411.22,4112.2,Cash on Delivery,Australia,32.0,,5.3
+ORD11224,Suresh Rao,suresh1224@example.com,06-Dec-2024,sports & outdoors,Dumbbell Set,4,496.43,1985.72,UPI ,india,69.0,3.0,18.4
+ORD10608,Sneha Singh,sneha608@example.com,2023-04-08,toys,Board Game,10,217.86,2178.6,Credit Card,india,56.0,0.0,20.5
+ORD10143,Lakshmi Iyer,lakshmi143@example.com,23/02/2023,BOOKS,Biography,1,,,Net Banking,United Kingdom,38.0,5.0,19.2
+ORD10751,Ravi Nair,ravi751@example.com,10-14-2023,TOYS,Board Game,2,264.28,528.56,credit card,Canada,43.0,2.0,24.2
+ORD10981,Pooja Iyer,pooja981@example.com,06/08/2024,home & kitchen,Non-stick Pan,10,210.59,2105.9,UPI ,UK,56.0,3.0,17.6
+ORD10197,,,09-Jul-2023,Sports,Cricket Bat,3,254.93,764.79,Cash on Delivery,india,18.0,2.0,14.2
+ORD10883,Aditya Singh,aditya883@example.com,24/07/2024,BOOKS,Comic Book,4,,,COD,Germany,47.0,1.0,11.8
+ORD10279,  Sneha Sharma  ,sneha279@example.com,2024-05-30,Book,Fiction Novel,2,239.73,479.46,Cash on Delivery,india,40.0,,12.6
+ORD10293,  Sneha Rao  ,sneha293@example.com,02-Feb-2024,HOME & KITCHEN,LED Lamp,9,342.69,3084.21,Credit Card,UK,,1.0,12.0
+ORD11419,Rahul Singh,rahul1419@example.com,22-Jan-2024,Home and Kitchen,Blender,6,290.43,1742.58,Cash on Delivery,Germany,19.0,5.0,27.2
+ORD10400,Vijay Reddy,vijay400@example.com,2023-09-17,beauty,Shampoo,4,75.13,300.52,Cash on Delivery,United Kingdom,44.0,4.0,5.7
+ORD10122,  Vijay Pillai  ,vijay122@example.com,10-25-2024,Clothing,Cotton T-Shirt,6,154.17,925.02,COD,UK,26.0,5.0,8.9
+ORD11207,Anjali Nair,anjali1207@example.com,03-23-2024,Book,Comic Book,1,71.84,71.84,credit card,United Kingdom,29.0,1.0,19.8
+ORD10202,Suresh Pillai,suresh202@example.com,2024-08-25,ELECTRONICS,Power Bank,2,32.94,65.88,Cash on Delivery,United States,,4.0,8.0
+ORD10835,Manoj Reddy,manoj835@example.com,2023-10-04,Beauty,Moisturizer,4,$204.2,916.8,credit card,India,60.0,4.0,13.8
+ORD10246,Vijay Singh,vijay246@example.com,2024-05-15,electronics,Bluetooth Speaker,6,289.07,1734.42,COD,usa,46.0,2.0,1.0
+ORD11477,  Arun Nair  ,arun1477@example.com,,Groceries,Basmati Rice,4,467.29,1869.16,COD,usa,49.0,1.0,19.7
+ORD11463,Priya Reddy,priya1463@example.com,2024-06-11,books,Self-help Guide,7,437.65,3063.55,Net Banking,UK,43.0,5.0,0.9
+ORD11153,Arun Nair,arun1153@example.com,18/01/2024,Clothing,Denim Jeans,7,181.02,1267.14,Cash on Delivery,UK,67.0,2.0,9.9
+ORD10384,Aditya Pillai,aditya384@example.com,2024-07-30,electronics,Wireless Mouse,4,357.78,1431.12,UPI,india,30.0,1.0,15.8
+ORD11374,Sneha Menon,,,Book,Biography,5,279.77,1398.85,credit card,Canada,20.0,,26.1
+ORD10854,Priya Kumar,priya854@example.com,28-Nov-2024,electronics,Bluetooth Speaker,1,186.45,186.45,Debit Card,United Kingdom,43.0,,2.9
+ORD10219,Aditya Gupta,aditya219@example.com,09-Jun-2024,Electronics,Bluetooth Speaker,3,14.72,44.16,,Canada,44.0,5.0,1.1
+ORD10641,Rahul Nair,rahul641example.com,2023-03-18,books,Cookbook,1,384.59,384.59,Net Banking,United Kingdom,52.0,6.0,22.2
+ORD10001,Pooja Rao,pooja1@example.com,04/10/2023,beauty,Face Wash,1,428.38,428.38,credit card,United Kingdom,62.0,5.0,7.3
+ORD10112,Meena Nair,meena112@example.com,11-16-2024,Home & Kitchen,Blender,1,456.06,456.06,Credit Card,United States,48.0,,-10.0
+ORD10698,Vijay Iyer,vijay698@example.com,24-Aug-2024,Home & Kitchen,Non-stick Pan,4,491.15,1964.6,UPI ,United Kingdom,54.0,4.0,15.7
+ORD11486,Karthik Pillai,karthik1486@example.com,08-03-2024,Home & Kitchen,Blender,8,110.97,887.76,credit card,Germany,43.0,2.0,25.3
+ORD10951,Pooja Singh,pooja951@example.com,11/02/2023,HOME & KITCHEN,LED Lamp,1,138.17,138.17,Cash on Delivery,usa,50.0,5.0,10.5
+ORD11190,Pooja Pillai,,11-Oct-2023,Electronic,Power Bank,10,220.44,2204.4,UPI ,Canada,68.0,3.0,9.0
+ORD11291,Vijay Sharma,vijay1291@example.com,07/03/2024,Beauty,Lipstick,2,89.91,179.82,COD,India,40.0,3.0,1.6
+ORD11408,Lakshmi Iyer,lakshmi1408@example.com,19-May-2023,BEAUTY,Moisturizer,3,355.31,1065.93,UPI ,Canada,45.0,,23.0
+ORD10441,,,2023-06-12,Beuty,Face Wash,8,221.49,1771.92,Net Banking,india,56.0,1.0,22.8
+ORD11136,  Lakshmi Nair  ,lakshmi1136@example.com,03-23-2023,Book,Cookbook,,54.46,,COD,United States,42.0,2.0,10.4
+ORD11256,,,23/09/2024,Books,Self-help Guide,2,487.81,975.62,Credit Card,India,24.0,5.0,24.8
+ORD10663,  Pooja Iyer  ,pooja663@example.com,05-Dec-2024,Sports,Yoga Mat,8,170.94,1367.52,Credit Card,United Kingdom,67.0,4.0,16.8
+ORD11427,Vijay Gupta,vijay1427@example.com,29/03/2023,Electronic,Power Bank,4,91.18,364.72,COD,india,23.0,4.0,6.3
+ORD11257,,,20/11/2023,TOYS,Puzzle Set,10,326.91,3269.1,Cash on Delivery,USA,22.0,,9.1
+ORD11383,Arun Kumar,arun1383@example.com,2023-12-09,beauty,Lipstick,5,136.43,,Debit Card,United Kingdom,41.0,4.0,1.2
+ORD10317,Lakshmi Kumar,lakshmi317@example.com,2024-02-05,books,Comic Book,8,81.61,652.88,Net Banking,India,27.0,1.0,0.7
+ORD10648,Priya Rao,priya648@example.com,2024-02-28,Grocery,Almonds,3,273.88,821.64,credit card,USA,,5.0,0.9
+ORD10709,Sneha Kumar,sneha709@example.com,2024-07-11,Electronics,Power Bank,6,315.71,1894.26,credit card,USA,58.0,3.0,2.3
+ORD11282,Lakshmi Reddy,lakshmi1282@example.com,21/09/2023,TOYS,Action Figure,10,315.46,3154.6,Debit Card,United Kingdom,18.0,1.0,29.4
+ORD10972,Manoj Reddy,manoj972@example.com,,Toy,Building Blocks,2,374.28,748.56,COD,UK,23.0,2.0,10.2
+ORD10627,Arun Menon,arun627@example.com,22-Sep-2023,home & kitchen,Blender,8,338.26,2706.08,Credit Card,Germany,37.0,1.0,16.4
+ORD10632,Pooja Singh,pooja632@example.com,25-Dec-2023,Sports,Cycling Helmet,1,76.44,76.44,Credit Card,USA,39.0,2.0,25.4
+ORD11306,Arun Rao,arun1306example.com,06-11-2023,Sports,Cricket Bat,9,$89.49,805.41,UPI,Germany,51.0,2.0,0.7
+ORD11248,Meena Iyer,meena1248@example.com,09-06-2024,Beuty,Face Wash,9,83.01,,UPI ,usa,52.0,4.0,7.9
+ORD10051,Ravi Nair,ravi51@example.com,01-Feb-2023,Home and Kitchen,Cutlery Set,9,292.42,2631.78,Credit Card,India,23.0,5.0,17.2
+ORD11254,Priya Kumar,priya1254@example.com,2024-04-12,HOME & KITCHEN,Cutlery Set,7,373.11,2611.77,Cash on Delivery,India,47.0,2.0,7.5
+ORD11371,Suresh Pillai,suresh1371@example.com,05-11-2023,Electronics,USB-C Cable,8,26.55,212.4,Net Banking,Australia,45.0,2.0,16.2
+ORD11354,Sneha Pillai,sneha1354@example.com,27-Jul-2024,Books,Self-help Guide,2,483.13,966.26,credit card,India,21.0,2.0,27.7
+ORD11496,Meena Sharma,meena1496@example.com,11-Apr-2023,Book,Comic Book,1,474.02,474.02,Cash on Delivery,United Kingdom,60.0,3.0,23.3
+ORD11438,Arun Pillai,arun1438@example.com,2024-01-23,Sports & Outdoors,Yoga Mat,10,5.73,57.3,COD,India,57.0,2.0,25.0
+ORD10795,Priya Reddy,priya795@example.com,09/10/2024,Electronics,USB-C Cable,10,302.68,3026.8,UPI ,UK,61.0,1.0,30.0
+ORD10645,Vijay Kumar,vijay645@example.com,10/09/2024,toys,Action Figure,3,227.1,681.3,UPI,USA,63.0,5.0,12.5
+ORD11012,Anjali Iyer,anjali1012@example.com,07/05/2023,SPORTS & OUTDOORS,Cricket Bat,10,14.38,143.8,Net Banking,india,70.0,1.0,26.9
+ORD10556,Anjali Pillai,anjali556@example.com,2023-11-15,Groceries,Olive Oil,2,376.45,752.9,Net Banking,Canada,56.0,5.0,15.3
+ORD10681,Karthik Pillai,karthik681@example.com,04-Aug-2023,Beuty,Face Wash,1,88.93,88.93,UPI,United States,62.0,,5.9
+ORD10577,Pooja Singh,pooja577@example.com,06-21-2024,Grocery,Basmati Rice,10,115.26,1152.6,credit card,india,28.0,4.0,25.6
+ORD11109,Vijay Kumar,vijay1109@example.com,2024-02-07,BOOKS,Comic Book,2,118.79,187.58,credit card,Canada,57.0,1.0,10.7
+ORD11266,Rahul Gupta,rahul1266@example.com,14-Dec-2024,Sports & Outdoors,Yoga Mat,1,149.97,149.97,Net Banking,India,35.0,3.0,0.0
+ORD11183,Arun Singh,,21-Jul-2023,SPORTS & OUTDOORS,Cycling Helmet,7,239.91,1679.37,UPI,UK,41.0,2.0,6.5
+ORD10524,Karthik Gupta,karthik524@example.com,2023-03-06,Book,Cookbook,9 units,480.28,4322.52,Credit Card,United States,34.0,5.0,12.7
+ORD11059,Rahul Singh,rahul1059@example.com,10-05-2024,BEAUTY,Lipstick,4,367.05,1468.2,UPI,Germany,25.0,1.0,2.0
+ORD10540,Sneha Kumar,sneha540@example.com,06-Aug-2024,BOOKS,Comic Book,3,,,Debit Card,Australia,68.0,3.0,10.9
+ORD11194,Lakshmi Gupta,lakshmi1194@example.com,12/07/2023,Electronics,Wireless Mouse,6,61.09,,Debit Card,United Kingdom,37.0,2.0,14.1
+ORD10748,Priya Singh,priya748@example.com,2024-03-04,CLOTHING,Hoodie,7,224.75,1573.25,Debit Card,Australia,49.0,4.0,19.8
+ORD11441,Karthik Pillai,karthik1441@example.com,12/11/2023,Beuty,Face Wash,5,359.67,1798.35,Credit Card,United States,25.0,1.0,3.3
+ORD10484,Sneha Menon,sneha484@example.com,16-Aug-2024,Electronic,USB-C Cable,10,288.53,2885.3,Cash on Delivery,usa,66.0,4.0,4.4
+ORD10095,Lakshmi Pillai,lakshmi95@example.com,11-11-2023,CLOTHING,Cotton T-Shirt,6,171.6,1029.6,COD,United States,63.0,5.0,17.7
+ORD11020,Manoj Iyer,manoj1020@example.com,20/02/2024,Clothing,Jacket,7,18.06,126.42,Debit Card,usa,18.0,4.0,29.8
+ORD10563,,,07-Mar-2023,Sports,Cycling Helmet,7,168.76,1181.32,credit card,Germany,33.0,3.0,17.8
+ORD11264,Aditya Iyer,aditya1264@example.com,05-Feb-2024,Toys,Building Blocks,9,330.8,2977.2,UPI ,Australia,21.0,3.0,18.7
+ORD10742,Anjali Gupta,anjali742@example.com,2023-02-14,Sports & Outdoors,Football,,212.46,,,USA,64.0,4.0,8.2
+ORD10863,Lakshmi Reddy,lakshmi863@example.com,06-06-2023,beauty,Moisturizer,8,127.82,1022.56,Net Banking,UK,58.0,1.0,9.3
+ORD10891,Meena Nair,meena891@example.com,04/06/2024,Toy,Building Blocks,4,199.51,798.04,Cash on Delivery,United States,31.0,5.0,7.5
+ORD11038,Ravi Singh,ravi1038@example.com,2023-12-29,ELECTRONICS,Earbuds,6,143.34,860.04,Debit Card,UK,63.0,,12.4
+ORD10206,Karthik Kumar,karthik206example.com,11-17-2023,CLOTHING,Jacket,5,184.9,924.5,Debit Card,india,25.0,5.0,7.1
+ORD10392,Lakshmi Reddy,lakshmi392@example.com,10/12/2024,ELECTRONICS,Bluetooth Speaker,1,280.38,280.38,UPI ,Germany,69.0,3.0,9.6
+ORD10794,Manoj Singh,manoj794@example.com,08/12/2024,Clothing,Jacket,4,292.48,1169.92,Net Banking,India,49.0,3.0,5.2
+ORD10870,Vijay Gupta,vijay870@example.com,08/08/2023,Beuty,Face Wash,2,336.07,672.14,Debit Card,Australia,31.0,1.0,28.8
+ORD10397,Rahul Iyer,rahul397@example.com,02-12-2023,CLOTHING,Hoodie,2,450.61,901.22,UPI ,USA,60.0,3.0,14.7
+ORD10766,Lakshmi Singh,lakshmi766@example.com,28-Apr-2023,BEAUTY,Moisturizer,3,6.29,118.87,Credit Card,Canada,-5.0,5.0,24.7
+ORD11431,Arun Reddy,arun1431@example.com,2023-07-11,Home & Kitchen,Non-stick Pan,2,228.32,456.64,COD,UK,24.0,3.0,3.8
+ORD11241,Vijay Kumar,vijay1241example.com,14-Mar-2023,Beauty,Face Wash,9,408.14,3673.26,credit card,United Kingdom,33.0,4.0,2.1
+ORD11028,Karthik Menon,karthik1028@example.com,14-Sep-2023,Sports & Outdoors,Yoga Mat,2,153.29,306.58,UPI,United Kingdom,39.0,0.0,24.9
+ORD10642,Divya Kumar,divya642@example.com,05-06-2023,Beuty,Sunscreen,7,468.18,3277.26,Debit Card,United Kingdom,49.0,2.0,17.6
+ORD10612,Arun Pillai,arun612example.com,05-19-2023,clothing,Jacket,-2,427.15,-854.3,,India,62.0,1.0,1.3
+ORD10960,Meena Gupta,meena960@example.com,19-Sep-2023,BEAUTY,Sunscreen,2,408.96,817.92,credit card,india,150.0,2.0,28.8
+ORD10725,Suresh Gupta,suresh725@example.com,08-Jun-2024,Home and Kitchen,Blender,9,83.37,750.33,UPI,United States,50.0,3.0,0.1
+ORD10683,Divya Iyer,divya683@example.com,,BOOKS,Fiction Novel,10,5.72,57.2,COD,usa,43.0,,14.8
+ORD10098,Vijay Iyer,vijay98@example.com,12-Feb-2024,Book,Comic Book,9,29.57,266.13,Cash on Delivery,usa,,2.0,14.2
+ORD10804,Ravi Menon,ravi804@example.com,2023-01-21,Electronic,Earbuds,1,2280.5,2280.5,COD,Canada,48.0,,21.8
+ORD10406,Divya Pillai,divya406@example.com,2023-02-06,HOME & KITCHEN,Non-stick Pan,4,374.26,1497.04,UPI ,UK,65.0,3.0,15.9
+ORD10502,Pooja Nair,pooja502@example.com,04-29-2023,BEAUTY,Lipstick,9,483.98,4355.82,,United Kingdom,41.0,2.0,19.3
+ORD11071,Suresh Pillai,suresh1071@example.com,18/10/2024,Cloths,Hoodie,6,410.52,2463.12,UPI ,United Kingdom,,3.0,22.1
+ORD11056,Sneha Iyer,sneha1056@example.com,06-Sep-2023,Cloths,Hoodie,4,70.19,280.76,Cash on Delivery,usa,50.0,3.0,17.2
+ORD10929,,,13-May-2023,Books,Fiction Novel,4,380.81,1523.24,,India,25.0,4.0,9.8
+ORD10779,Suresh Iyer,suresh779@example.com,11-08-2023,Toy,RC Car,6,115.61,693.66,Cash on Delivery,Canada,20.0,1.0,2.4
+ORD10200,Vijay Rao,vijay200@example.com,2024-07-07,Groceries,Olive Oil,-3,12579.0,-37737.0,Debit Card,india,67.0,3.0,7.8
+ORD10134,Suresh Gupta,suresh134@example.com,19/03/2023,grocery,Green Tea,8,243.58,1948.64,credit card,Germany,51.0,,20.2
+ORD11051,Anjali Sharma,anjali1051@example.com,31/10/2024,BEAUTY,Face Wash,2,$16092.0,32184.0,Net Banking,India,41.0,3.0,12.7
+ORD10040,Priya Sharma,priya40@example.com,2024-09-04,Electronic,Earbuds,4,35.63,142.52,,Australia,46.0,3.0,12.3
+ORD11017,,,04-Oct-2024,Sports & Outdoors,Cycling Helmet,,325.15,,Debit Card,Germany,63.0,5.0,6.7
+ORD10230,Ravi Menon,ravi230@example.com,26-May-2023,Beuty,Lipstick,-7,50.06,-350.42,UPI,Canada,61.0,3.0,8.9
+ORD10378,Rahul Reddy,rahul378@example.com,05/05/2023,books,Cookbook,1,417.91,417.91,COD,UK,31.0,1.0,27.4
+ORD10288,Priya Rao,priya288example.com,09-Mar-2024,clothing,Cotton T-Shirt,1,95.3,95.3,credit card,India,36.0,1.0,4.8
+ORD10418,Sneha Rao,sneha418@example.com,02-Oct-2024,beauty,Lipstick,10,442.96,4429.6,Credit Card,UK,,4.0,27.3
+ORD10391,Divya Menon,divya391@example.com,2023-10-08,HOME & KITCHEN,Cutlery Set,2,439.08,878.16,UPI ,United Kingdom,57.0,,16.4
+ORD10592,Suresh Iyer,suresh592@example.com,,Groceries,Honey,8,369.69,2957.52,Debit Card,United States,31.0,5.0,24.3
+ORD11162,Karthik Rao,karthik1162@example.com,2024-03-24,toys,Puzzle Set,1,499.79,,Cash on Delivery,india,58.0,4.0,25.9
+ORD11086,Priya Reddy,priya1086@example.com,25-Feb-2023,electronics,USB-C Cable,3,80.65,241.95,Cash on Delivery,United States,53.0,4.0,24.3
+ORD10647,Anjali Reddy,anjali647@example.com,2024-05-08,Groceries,Almonds,6,295.41,1772.46,COD,Canada,65.0,2.0,5.3
+ORD11152,Sneha Kumar,sneha1152@example.com,13-Aug-2023,Clothing,Running Shorts,2,19.63,39.26,UPI ,Australia,66.0,3.0,28.4
+ORD11367,,,13-Dec-2024,grocery,Green Tea,10,482.43,4824.3,Cash on Delivery,United States,66.0,1.0,22.9
+ORD10520,Rahul Sharma,rahul520example.com,21-Sep-2024,sports & outdoors,Cycling Helmet,-3,410.81,-1232.43,Credit Card,United Kingdom,24.0,5.0,7.1
+ORD10064,Arun Singh,arun64@example.com,01-26-2024,Home and Kitchen,Blender,10,163.73,1637.3,Credit Card,usa,65.0,,10.3
+ORD10014,Priya Rao,priya14@example.com,28/01/2024,Beuty,Moisturizer,9,83.78,754.02,COD,United Kingdom,46.0,3.0,2.4
+ORD11180,Sneha Sharma,sneha1180@example.com,12-Feb-2024,Home & Kitchen,Non-stick Pan,9,53.22,478.98,UPI,Germany,49.0,3.0,22.8
+ORD11064,Anjali Kumar,anjali1064@example.com,01-04-2024,Groceries,Green Tea,4,289.13,1156.52,UPI ,India,46.0,4.0,25.9
+ORD10492,Rahul Rao,rahul492@example.com,2023-09-06,Clothing,Denim Jeans,2,414.52,829.04,credit card,Australia,68.0,2.0,6.9
+ORD10379,Priya Rao,priya379@example.com,10-24-2024,Books,Comic Book,6,12.99,77.94,Cash on Delivery,Canada,59.0,1.0,150.0
+ORD10187,Rahul Pillai,rahul187@example.com,2024-06-23,BEAUTY,Lipstick,9,73.51,661.59,Net Banking,UK,38.0,,10.4
+ORD10763,Aditya Menon,aditya763@example.com,20-Jul-2023,TOYS,Action Figure,7,306.65,2146.55,Credit Card,Germany,27.0,3.0,11.4
+ORD10216,Rahul Singh,rahul216@example.com,03-13-2024,beauty,Shampoo,7,339.84,2378.88,Debit Card,Canada,23.0,2.0,9.0
+ORD10791,Vijay Gupta,vijay791@example.com,04/12/2023,electronics,Power Bank,,142.76,,Debit Card,usa,29.0,5.0,14.5
+ORD11076,Meena Menon,meena1076@example.com,2023-03-19,Electronics,Wireless Mouse,3,407.53,1222.59,UPI,UK,52.0,1.0,25.8
+ORD10878,,,12-Mar-2024,electronics,Bluetooth Speaker,8,$460.95,3687.6,Net Banking,usa,36.0,,-10.0
+ORD10337,Manoj Sharma,manoj337@example.com,05-23-2024,BEAUTY,Shampoo,9,446.67,4020.03,Credit Card,India,33.0,2.0,4.5
+ORD10719,Sneha Kumar,sneha719@example.com,01-Jan-2024,Sports,Cycling Helmet,2,126.43,252.86,Cash on Delivery,Canada,70.0,2.0,6.5
+ORD10295,Lakshmi Kumar,lakshmi295@example.com,30-Dec-2023,clothing,Cotton T-Shirt,5,436.29,2181.45,UPI ,United Kingdom,28.0,4.0,4.8
+ORD11016,Karthik Singh,karthik1016@example.com,12-26-2024,Beauty,Moisturizer,1,388.53,388.53,,UK,30.0,2.0,150.0
+ORD11275,Priya Rao,priya1275@example.com,22-Nov-2023,Groceries,Basmati Rice,4,135.88,543.52,Cash on Delivery,Australia,53.0,3.0,5.8
+ORD10455,Sneha Menon,sneha455@example.com,08-23-2023,Electronic,Earbuds,9,7291.0,65619.0,UPI ,usa,54.0,5.0,26.7
+ORD10049,Divya Menon,divya49@example.com,08-09-2024,Cloths,Denim Jeans,8,493.35,3946.8,UPI,United States,68.0,2.0,14.8
+ORD10815,Divya Pillai,divya815example.com,19/03/2023,beauty,Sunscreen,7,108.97,762.79,COD,Germany,39.0,1.0,21.2
+ORD10269,Ravi Nair,ravi269@example.com,27/05/2023,beauty,Face Wash,1,417.15,417.15,UPI ,United Kingdom,34.0,4.0,20.3
+ORD10995,Ravi Pillai,ravi995@example.com,09-25-2023,ELECTRONICS,USB-C Cable,10,9.9,99.0,UPI ,United Kingdom,33.0,4.0,18.7
+ORD10201,Arun Singh,arun201@example.com,09-23-2024,Groceries,Basmati Rice,1,442.93,442.93,COD,india,54.0,2.0,14.8
+ORD10161,,,22-Oct-2023,BEAUTY,Shampoo,2,238.05,476.1,Net Banking,USA,54.0,1.0,28.0
+ORD10729,Lakshmi Reddy,lakshmi729@example.com,01/05/2023,Book,Fiction Novel,1,69.75,69.75,Cash on Delivery,Canada,70.0,1.0,22.0
+ORD10401,Vijay Kumar,vijay401@example.com,25-Apr-2024,Clothing,Denim Jeans,8,371.35,2970.8,Cash on Delivery,USA,43.0,1.0,3.8
+ORD10702,Lakshmi Rao,lakshmi702@example.com,26-Apr-2024,electronics,Power Bank,2,164.71,329.42,COD,india,43.0,3.0,29.7
+ORD11129,,,2024-08-19,Home and Kitchen,Cutlery Set,5,373.62,1868.1,UPI ,UK,52.0,-1.0,27.5
+ORD10565,Lakshmi Nair,lakshmi565@example.com,2023-05-04,books,Self-help Guide,7,157.93,1105.51,Net Banking,India,19.0,1.0,10.7
+ORD11413,Lakshmi Sharma,lakshmi1413@example.com,26-Jul-2024,Cloths,Running Shorts,8,335.6,2684.8,Debit Card,Australia,40.0,2.0,1.6
+ORD11021,Anjali Gupta,anjali1021@example.com,30/08/2024,CLOTHING,Jacket,8,479.63,3837.04,UPI ,India,49.0,5.0,16.9
+ORD11025,Anjali Sharma,anjali1025@example.com,05/11/2023,Books,Biography,8,397.64,3181.12,Credit Card,Australia,62.0,5.0,2.2
+ORD11411,  Divya Singh  ,divya1411@example.com,2024-08-27,BOOKS,Fiction Novel,7,,,credit card,India,61.0,1.0,10.8
+ORD11104,Karthik Nair,karthik1104@example.com,12-Oct-2023,grocery,Green Tea,8,312.78,2502.24,Net Banking,India,47.0,3.0,23.9
+ORD10205,Anjali Rao,anjali205@example.com,09-22-2023,Toy,Puzzle Set,2,147.09,294.18,Credit Card,United Kingdom,47.0,,4.8
+ORD10034,Meena Rao,meena34@example.com,06-Jun-2023,Sports,Cycling Helmet,10,54.09,540.9,Net Banking,UK,44.0,4.0,9.4
+ORD10775,Meena Reddy,meena775@example.com,21/05/2024,Beauty,Sunscreen,7,333.02,2331.14,Net Banking,india,65.0,3.0,18.9
+ORD10508,Rahul Rao,rahul508@example.com,08-04-2023,home & kitchen,Blender,-3,71.68,-215.04,Credit Card,United Kingdom,66.0,4.0,17.1
+ORD11451,Arun Nair,arun1451@example.com,2024-06-12,Clothing,Jacket,9,247.44,2226.96,COD,United Kingdom,41.0,2.0,19.0
+ORD11478,Karthik Reddy,karthik1478@example.com,26/11/2023,Sports & Outdoors,Yoga Mat,8,31.06,198.48,,USA,37.0,4.0,21.2
+ORD10220,  Arun Gupta  ,arun220@example.com,28/04/2024,Toy,Building Blocks,8,220.93,1767.44,credit card,Australia,26.0,4.0,20.2
+ORD11390,Anjali Kumar,anjali1390@example.com,27/06/2024,HOME & KITCHEN,Non-stick Pan,3,,,credit card,UK,20.0,1.0,0.1
+ORD10091,Lakshmi Pillai,lakshmi91@example.com,08/03/2023,ELECTRONICS,USB-C Cable,3,375.3,1075.9,UPI,Canada,41.0,1.0,24.4
+ORD11363,  Ravi Iyer  ,,01/05/2024,Toy,Puzzle Set,6,389.03,2334.18,UPI,USA,48.0,2.0,10.5
+ORD10897,,,2024-06-03,CLOTHING,Denim Jeans,6,234.19,,Debit Card,United Kingdom,52.0,1.0,24.1
+ORD10564,Suresh Iyer,suresh564@example.com,05-Jul-2023,ELECTRONICS,Earbuds,5,202.55,1012.75,COD,UK,18.0,2.0,17.7
+ORD11369,Vijay Nair,vijay1369@example.com,2024-06-17,BOOKS,Comic Book,-8,293.93,-2351.44,Cash on Delivery,india,68.0,4.0,25.8
+ORD10776,Vijay Nair,vijay776example.com,03-03-2023,Groceries,Green Tea,9,148.91,1340.19,Cash on Delivery,Canada,56.0,1.0,23.7
+ORD10241,Karthik Reddy,karthik241@example.com,14/05/2023,home & kitchen,Non-stick Pan,,340.34,,Net Banking,Germany,60.0,5.0,2.0
+ORD10013,Aditya Menon,aditya13@example.com,24/07/2024,books,Self-help Guide,1,385.4,385.4,UPI ,India,66.0,4.0,20.9
+ORD10315,Rahul Sharma,rahul315@example.com,22-Apr-2024,TOYS,Board Game,3,279.37,838.11,UPI ,Canada,24.0,3.0,10.7
+ORD10600,Meena Kumar,meena600@example.com,,Home and Kitchen,Cutlery Set,5,280.36,1401.8,Cash on Delivery,india,53.0,4.0,29.8
+ORD10387,Meena Nair,meena387@example.com,10-14-2023,BEAUTY,Face Wash,7,215.83,1510.81,Debit Card,usa,56.0,4.0,12.7
+ORD11297,Divya Kumar,divya1297@example.com,27-Feb-2024,Electronic,Wireless Mouse,1,114.03,114.03,COD,usa,58.0,5.0,17.8
+ORD10166,Manoj Rao,manoj166@example.com,07-Dec-2024,clothing,Jacket,6,402.98,2417.88,Credit Card,Australia,61.0,1.0,17.9
+ORD10840,Vijay Rao,vijay840@example.com,2023-04-10,Books,Comic Book,4,153.95,615.8,UPI ,United States,19.0,5.0,8.0
+ORD10020,Ravi Iyer,ravi20@example.com,08-Mar-2023,Sports & Outdoors,Dumbbell Set,,269.4,,COD,India,54.0,,28.2
+ORD10646,Ravi Singh,ravi646@example.com,03-15-2024,ELECTRONICS,Earbuds,9,33.48,,Credit Card,usa,67.0,4.0,9.8
+ORD11272,,,11-Feb-2023,books,Self-help Guide,9,,,,India,19.0,5.0,12.9
+ORD11154,Vijay Singh,vijay1154@example.com,19-May-2023,Cloths,Denim Jeans,7,134.5,941.5,UPI,india,32.0,2.0,10.7
+ORD10831,Aditya Nair,aditya831@example.com,08-04-2023,Books,Biography,5,381.18,1905.9,UPI ,Germany,55.0,3.0,7.9
+ORD11267,Vijay Nair,vijay1267@example.com,05-02-2023,ELECTRONICS,USB-C Cable,8,473.87,3790.96,Credit Card,Australia,45.0,0.0,18.9
+ORD10562,Sneha Menon,sneha562@example.com,2023-03-21,Sports & Outdoors,Football,10,172.72,1727.2,UPI,India,41.0,3.0,1.0
+ORD10433,Arun Gupta,arun433@example.com,02-28-2024,ELECTRONICS,Bluetooth Speaker,6,98.39,590.34,Debit Card,United States,50.0,4.0,17.0
+ORD10686,Pooja Nair,pooja686@example.com,10-07-2023,HOME & KITCHEN,Storage Box,2,282.63,565.26,,Australia,69.0,0.0,150.0
+ORD10957,,,27-Dec-2023,Toys,Action Figure,8,51.34,410.72,credit card,USA,0.0,3.0,5.1
+ORD10189,Anjali Pillai,anjali189@example.com,2023-09-01,GROCERY,Honey,3,117.26,351.78,UPI,United States,63.0,2.0,20.0
+ORD10975,Divya Rao,divya975@example.com,12-20-2024,Clothing,Cotton T-Shirt,1,158.81,158.81,UPI ,Germany,41.0,3.0,26.0
+ORD10699,Lakshmi Gupta,lakshmi699@example.com,2024-06-30,Toys,Board Game,,144.64,,Cash on Delivery,United States,65.0,4.0,21.6
+ORD11499,Lakshmi Singh,lakshmi1499@example.com,08-30-2024,Book,Self-help Guide,10,363.26,3632.6,UPI ,usa,38.0,5.0,8.6
+ORD10510,Divya Rao,divya510@example.com,2024-11-20,Books,Comic Book,7,252.43,1767.01,Debit Card,USA,61.0,4.0,1.6
+ORD11082,Lakshmi Iyer,lakshmi1082@example.com,17/01/2024,sports & outdoors,Dumbbell Set,1,460.32,460.32,Credit Card,india,46.0,4.0,6.5
+ORD10474,Ravi Iyer,ravi474@example.com,27/02/2024,clothing,Denim Jeans,5,237.09,,Cash on Delivery,Canada,40.0,5.0,11.3
+ORD10856,,,08-22-2024,Cloths,Running Shorts,10,18.72,187.2,credit card,UK,63.0,1.0,25.5
+ORD10747,,,11/08/2023,Beuty,Face Wash,7,360.38,2522.66,,Australia,55.0,2.0,23.4
+ORD10252,,,11/12/2024,Electronic,Bluetooth Speaker,8,313.84,2510.72,Debit Card,usa,28.0,3.0,20.3
+ORD10021,Sneha Kumar,sneha21@example.com,06-Dec-2024,Books,Comic Book,7,263.67,1845.69,Credit Card,USA,66.0,1.0,150.0
+ORD11337,Ravi Gupta,ravi1337@example.com,04/01/2023,home & kitchen,Cutlery Set,7,7.15,50.05,COD,United States,57.0,,11.9
+ORD10459,Vijay Sharma,vijay459@example.com,05-21-2024,Grocery,Olive Oil,8,$187.59,1600.72,credit card,India,38.0,1.0,3.5
+ORD11184,Lakshmi Menon,lakshmi1184@example.com,14/09/2024,Toy,RC Car,6,51.34,308.04,COD,United Kingdom,64.0,1.0,7.8
+ORD10276,Manoj Singh,manoj276@example.com,18/12/2024,Clothing,Cotton T-Shirt,3,122.07,366.21,Cash on Delivery,USA,66.0,5.0,3.5
+ORD10955,Divya Rao,divya955@example.com,31/12/2024,Cloths,Running Shorts,10,328.01,3280.1,UPI,Australia,60.0,4.0,8.7
+ORD11215,Arun Pillai,arun1215@example.com,19-May-2023,Electronic,Wireless Mouse,3,259.26,777.78,UPI,United States,47.0,3.0,23.5
+ORD10385,Anjali Gupta,anjali385@example.com,11-15-2024,clothing,Jacket,4,471.39,1885.56,Cash on Delivery,india,44.0,2.0,2.2
+ORD10805,Aditya Nair,aditya805@example.com,20/12/2024,BOOKS,Comic Book,7,,,Net Banking,United Kingdom,20.0,3.0,13.0
+ORD11437,Anjali Reddy,anjali1437@example.com,04/08/2023,Home and Kitchen,Storage Box,3,275.66,926.98,,Canada,35.0,3.0,20.5
+ORD11268,Anjali Nair,,24-Mar-2024,sports & outdoors,Cycling Helmet,-5,8306.0,-41530.0,UPI,Germany,22.0,1.0,7.6
+ORD10343,Sneha Sharma,sneha343@example.com,15-May-2024,clothing,Denim Jeans,8,419.84,3358.72,UPI ,Germany,27.0,,20.7
+ORD10769,Lakshmi Kumar,lakshmi769@example.com,2024-10-25,Clothing,Hoodie,9,9.14,82.26,UPI,usa,25.0,4.0,12.2
+ORD11332,Divya Rao,divya1332@example.com,2023-11-14,Clothing,Hoodie,6,$345.75,2074.5,UPI ,UK,33.0,4.0,0.4
+ORD10130,Manoj Singh,manoj130@example.com,12-05-2024,Book,Biography,6,349.87,2099.22,Cash on Delivery,india,,1.0,0.2
+ORD10871,Pooja Rao,pooja871@example.com,07/02/2023,Groceries,Basmati Rice,10,145.17,1451.7,UPI,United Kingdom,39.0,3.0,15.2
+ORD11123,Karthik Rao,karthik1123@example.com,06-20-2024,home & kitchen,LED Lamp,10,7.14,71.4,Debit Card,UK,24.0,5.0,29.9
+ORD11396,Divya Sharma,divya1396@example.com,17/08/2023,Toys,Action Figure,4,406.77,1627.08,UPI,UK,50.0,2.0,29.7
+ORD10087,Suresh Menon,suresh87@example.com,26/11/2023,Home and Kitchen,Blender,5,$62.09,,Credit Card,Canada,27.0,1.0,22.2
+ORD11482,Vijay Nair,vijay1482@example.com,2024-10-20,BOOKS,Cookbook,8,489.97,3919.76,Cash on Delivery,United States,21.0,3.0,0.3
+ORD10330,Aditya Iyer,aditya330@example.com,16-Jan-2024,electronics,Earbuds,8,35.1,280.8,credit card,India,56.0,5.0,7.1
+ORD11238,Rahul Kumar,rahul1238@example.com,2023-07-09,electronics,USB-C Cable,-6,304.22,-1825.32,Cash on Delivery,Canada,38.0,5.0,13.4
+ORD10466,Pooja Pillai,pooja466@example.com,10-Nov-2023,SPORTS & OUTDOORS,Yoga Mat,2,144.99,289.98,UPI,india,,5.0,14.4
+ORD10121,Suresh Reddy,suresh121@example.com,02-Feb-2024,Electronics,Bluetooth Speaker,4,271.19,1084.76,,Germany,20.0,3.0,6.8
+ORD11044,Rahul Rao,rahul1044@example.com,2024-06-06,clothing,Jacket,8,305.2,2441.6,,india,48.0,1.0,22.2
+ORD11095,Sneha Kumar,sneha1095@example.com,,sports & outdoors,Cycling Helmet,8 units,309.32,2474.56,Credit Card,India,41.0,,19.9
+ORD11130,Sneha Pillai,sneha1130@example.com,17/08/2023,BOOKS,Comic Book,4 units,,,credit card,Canada,20.0,1.0,0.0
+ORD11294,Meena Reddy,meena1294@example.com,15-Apr-2024,ELECTRONICS,Wireless Mouse,9,396.2,3565.8,COD,USA,35.0,4.0,18.6
+ORD10860,Divya Singh,divya860@example.com,06-24-2024,Sports & Outdoors,Yoga Mat,6,61.26,367.56,credit card,India,18.0,2.0,6.5
+ORD11459,Sneha Singh,sneha1459@example.com,01-10-2023,Clothing,Hoodie,4,331.82,1327.28,UPI,Australia,70.0,4.0,29.5
+ORD11126,Priya Rao,priya1126@example.com,01/02/2023,Toy,Action Figure,7,155.34,1087.38,Cash on Delivery,UK,30.0,1.0,18.0
